@@ -1,0 +1,36 @@
+{
+  "name": "video-generator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "fetch-assets": "node scripts/fetch-assets.mjs",
+    "fetch-stock": "node scripts/fetch-stock.mjs",
+    "render": "remotion render src/index.ts AgencyReel out/reel.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@iconify/react": "^6.0.5",
+    "@remotion/captions": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/lottie": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "@remotion/paths": "^4.0.549",
+    "@remotion/transitions": "^4.0.549",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

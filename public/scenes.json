@@ -1,0 +1,290 @@
+{
+  "agencyName": "Alixia Software Agency",
+  "accentColor": "#7c3aed",
+  "audioFile": "voiceover.mp3",
+  "srtFile": "subtitles.srt",
+  "bgMusicFile": "bg-music.mp3",
+  "bgMusicVolume": 0.08,
+  "scenes": [
+    {
+      "id": "hook-google-maps",
+      "startSec": 0,
+      "endSec": 8.3,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "data": {
+        "type": "hook",
+        "badge": "Local SEO",
+        "headline": "Google Maps-এ আপনার দোকান কি Top 3?",
+        "highlightWord": "Top",
+        "subtext": "সার্চ করলে কি আপনার বিজনেস দেখা যায়?",
+        "illustration": "seo-radar"
+      }
+    },
+    {
+      "id": "problem-competitor",
+      "startSec": 8.3,
+      "endSec": 21.9,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "pop",
+      "data": {
+        "type": "comparison",
+        "title": "Top 3-এ না থাকলে কী হচ্ছে?",
+        "left": {
+          "title": "Top 3-এ না থাকা",
+          "badge": "Missed Leads",
+          "accent": "red",
+          "icon": "x",
+          "points": [
+            "নতুন কাস্টমাররা আপনাকে পাচ্ছেন না",
+            "কাজ চলে যাচ্ছে কম্পিটিটরের কাছে",
+            "কল ও ডিরেকশন রিকোয়েস্ট কম"
+          ]
+        },
+        "right": {
+          "title": "Top 3 Results",
+          "badge": "78% Calls",
+          "accent": "green",
+          "icon": "check",
+          "points": [
+            "প্রথম ৩টি রেজাল্টেই বেশিরভাগ কল যায়",
+            "কোনো Paid Ads ছাড়াই কাস্টমার",
+            "বিশ্বাস ও সেলস দ্রুত বাড়ে"
+          ]
+        }
+      }
+    },
+    {
+      "id": "solution-intro",
+      "startSec": 21.9,
+      "endSec": 33.58,
+      "mood": "solution",
+      "transition": "blur-in",
+      "sfx": "notification",
+      "data": {
+        "type": "spotlight",
+        "badge": "Organic Growth",
+        "title": "Paid Ads ছাড়াই ৪টি বাস্তব উপায়",
+        "subtitle": "আজই নিজেই শুরু করতে পারবেন",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 5.8,
+            "illustration": "search-to-profile",
+            "variant": "borderless",
+            "label": "Organic Top 3 Strategy"
+          },
+          {
+            "offsetSec": 5.8,
+            "durationSec": 5.9,
+            "diagram": {
+              "layout": "stack",
+              "nodes": [
+                { "label": "#1 Primary Category", "icon": "lucide:tag", "color": "#7c3aed" },
+                { "label": "#2 Photos & Posts", "icon": "lucide:image", "color": "#ec4899" },
+                { "label": "#3 Reviews & Reply", "icon": "lucide:message-circle", "color": "#f59e0b" },
+                { "label": "#4 NAP Consistency", "icon": "lucide:check-circle-2", "color": "#10b981" }
+              ]
+            },
+            "variant": "borderless",
+            "sfx": "pop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tip-1-category",
+      "startSec": 33.58,
+      "endSec": 50.74,
+      "mood": "solution",
+      "transition": "slide-left",
+      "sfx": "click",
+      "data": {
+        "type": "ui",
+        "uiType": "crm",
+        "header": "#1 Primary Category সঠিক রাখুন",
+        "badge": "Google Profile",
+        "rows": [
+          {
+            "name": "Beauty Salon",
+            "detail": "মূল কাজ অনুযায়ী সঠিক Category",
+            "status": "Draft",
+            "nextStatus": "Selected ✓"
+          },
+          {
+            "name": "Dental Clinic",
+            "detail": "একসাথে অনেক ভুল Category নয়",
+            "status": "Draft",
+            "nextStatus": "Selected ✓"
+          },
+          {
+            "name": "Interior Designer",
+            "detail": "নির্দিষ্ট Primary Category সেট করুন",
+            "status": "Pending",
+            "nextStatus": "Active ✓"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tip-2-photos",
+      "startSec": 50.74,
+      "endSec": 67.34,
+      "mood": "solution",
+      "transition": "slide-up",
+      "sfx": "pop",
+      "data": {
+        "type": "flow",
+        "title": "#2 নিয়মিত আসল ছবি ও আপডেট দিন",
+        "subtitle": "সপ্তাহে অন্তত ২ বার আপলোড করুন",
+        "steps": [
+          {
+            "label": "কাজের আসল ছবি",
+            "description": "Real Work Photos — Profile active থাকে",
+            "icon": "sparkles"
+          },
+          {
+            "label": "অফিসের বাইরের সাইনবোর্ড",
+            "description": "Storefront Photo — কাস্টমার সহজে চিনবে",
+            "icon": "globe"
+          },
+          {
+            "label": "ছোট ছোট অফার পোস্ট",
+            "description": "Weekly Updates — Google বেশি পছন্দ করে",
+            "icon": "trendingUp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tip-3-reviews",
+      "startSec": 67.34,
+      "endSec": 84.7,
+      "mood": "brand",
+      "transition": "blur-in",
+      "sfx": "notification",
+      "data": {
+        "type": "ui",
+        "uiType": "chat",
+        "header": "#3 Review ও Reply-এর খেলা",
+        "badge": "5.0 ★",
+        "device": "phone",
+        "messages": [
+          {
+            "sender": "customer",
+            "text": "★★★★★ দারুণ সার্ভিস, ব্যবহারও খুব ভালো!"
+          },
+          {
+            "sender": "bot",
+            "text": "ধন্যবাদ! Salt Lake-এর সেরা Salon service দিতে পেরে আমরা খুশি।"
+          },
+          {
+            "sender": "bot",
+            "text": "Algorithm Match: 96% ✓ (এলাকার নাম + কাজের নাম)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tip-4-nap",
+      "startSec": 84.7,
+      "endSec": 97.1,
+      "mood": "growth",
+      "transition": "slide-left",
+      "sfx": "success",
+      "data": {
+        "type": "flow",
+        "title": "#4 নাম, ঠিকানা ও নম্বর এক রাখুন",
+        "subtitle": "বানান ও নম্বর যেন হুবহু এক থাকে",
+        "steps": [
+          {
+            "label": "Website",
+            "description": "Alixia Salon · +91 98XXX XXXXX",
+            "icon": "globe"
+          },
+          {
+            "label": "Facebook Page",
+            "description": "Alixia Salon · +91 98XXX XXXXX",
+            "icon": "users"
+          },
+          {
+            "label": "Google Profile",
+            "description": "100% Exact Match ✓",
+            "icon": "check"
+          }
+        ]
+      }
+    },
+    {
+      "id": "result-growth",
+      "startSec": 97.1,
+      "endSec": 105.26,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "data": {
+        "type": "stats",
+        "title": "কয়েক সপ্তাহেই বাড়বে Call ও Direction!",
+        "subtitle": "একটু ধৈর্য ধরে এই ৪টি কাজ করুন",
+        "stats": [
+          {
+            "value": "3x",
+            "label": "বেশি Profile Visits & Calls",
+            "delta": "+210%",
+            "icon": "trendingUp"
+          },
+          {
+            "value": "100%",
+            "label": "Organic — কোনো Paid Ads নয়",
+            "delta": "Free",
+            "icon": "check"
+          }
+        ],
+        "chartBars": [
+          { "label": "Phone Calls ↑", "percent": 88 },
+          { "label": "Direction Requests ↑", "percent": 84 }
+        ]
+      }
+    },
+    {
+      "id": "save-cta",
+      "startSec": 105.26,
+      "endSec": 109.74,
+      "mood": "brand",
+      "transition": "blur-in",
+      "sfx": "click",
+      "data": {
+        "type": "mockup",
+        "title": "ভিডিওটা Save করে রাখুন!",
+        "device": "phone",
+        "urlOrHeader": "Google Maps Checklist",
+        "headline": "সেটআপের সময় দেখে মিলিয়ে নিন",
+        "metricBadge": "4-Step Guide",
+        "bullets": [
+          "#1 Primary Category সঠিক রাখা",
+          "#2 সপ্তাহে ২ বার ছবি ও আপডেট",
+          "#3 এলাকার নামসহ Review Reply",
+          "#4 Website, FB ও Google-এ একই ঠিকানা"
+        ]
+      }
+    },
+    {
+      "id": "follow-cta",
+      "startSec": 109.74,
+      "endSec": 115.0,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "data": {
+        "type": "cta",
+        "agencyName": "Alixia Software Agency",
+        "headline": "এমন বাস্তব আইডিয়া পেতে Follow করুন!",
+        "subtext": "ছোট ও মাঝারি বিজনেস বড় করার সহজ গাইড ও সিস্টেম।",
+        "buttonText": "Follow করুন",
+        "handle": "Alixia Software Agency"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "coffee shop closed": {
+    "file": "stock-coffee-shop-closed.mp4",
+    "mediaType": "video"
+  },
+  "barista coffee shop": {
+    "file": "stock-barista-coffee-shop.mp4",
+    "mediaType": "video"
+  },
+  "business growth office": {
+    "file": "stock-business-growth-office.jpg",
+    "mediaType": "image"
+  },
+  "smartphone": {
+    "file": "stock-smartphone.mp4",
+    "mediaType": "video"
+  },
+  "office": {
+    "file": "stock-office.mp4",
+    "mediaType": "video"
+  }
+}

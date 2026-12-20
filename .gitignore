@@ -1,0 +1,7 @@
+node_modules
+out
+.env
+public/stock/*.mp4
+public/stock/*.jpg
+public/vidssave.com*.mp4
+public/_archive

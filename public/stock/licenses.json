@@ -1,0 +1,47 @@
+[
+  {
+    "query": "coffee shop closed",
+    "file": "stock-coffee-shop-closed.mp4",
+    "source": "Coverr",
+    "author": "Coverr",
+    "url": "https://coverr.co/videos/coverr-making-a-double-espresso-coffee-7468",
+    "license": "Coverr Free License",
+    "downloadedAt": "2026-12-17T05:26:26.915Z"
+  },
+  {
+    "query": "barista coffee shop",
+    "file": "stock-barista-coffee-shop.mp4",
+    "source": "Coverr",
+    "author": "Coverr",
+    "url": "https://coverr.co/videos/coverr-coffee-shop-barista-1901",
+    "license": "Coverr Free License",
+    "downloadedAt": "2026-12-17T05:26:30.915Z"
+  },
+  {
+    "query": "business growth office",
+    "file": "stock-business-growth-office.jpg",
+    "source": "NASA Images API",
+    "author": "HQ",
+    "url": "https://images-assets.nasa.gov/image/NHQ202606290007/NHQ202606290007~large.jpg",
+    "license": "NASA Public Domain",
+    "downloadedAt": "2026-12-17T05:26:34.996Z"
+  },
+  {
+    "query": "smartphone",
+    "file": "stock-smartphone.mp4",
+    "source": "Coverr",
+    "author": "Coverr",
+    "url": "https://coverr.co/videos/coverr-male-hands-typing-on-a-smartphone-3876",
+    "license": "Coverr Free License",
+    "downloadedAt": "2026-12-17T05:27:08.775Z"
+  },
+  {
+    "query": "office",
+    "file": "stock-office.mp4",
+    "source": "Coverr",
+    "author": "Coverr",
+    "url": "https://coverr.co/videos/coverr-colorful-office-space-8142",
+    "license": "Coverr Free License",
+    "downloadedAt": "2026-12-17T05:27:11.550Z"
+  }
+]
