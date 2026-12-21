@@ -1,8 +1,26 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { discoverStyles, parseCliArgs } from './lib/styles.mjs';
 
-const SCENES_PATH = path.join(process.cwd(), 'public', 'scenes.json');
-const ASSETS_DIR = path.join(process.cwd(), 'public', 'assets');
+const { flags, positionals } = parseCliArgs(process.argv.slice(2));
+const project = typeof flags.project === 'string' ? flags.project.trim() : '';
+const requestedStyle = typeof flags.style === 'string' ? flags.style : positionals[0];
+
+if (requestedStyle) {
+  const stylesMap = discoverStyles();
+  const styleInfo = stylesMap.get(String(requestedStyle).toLowerCase());
+  if (styleInfo && !styleInfo.assetCapabilities.needsAutoSvg) {
+    console.log(`Style "${styleInfo.id}" does not use auto SVGs. Skipping.`);
+    process.exit(0);
+  }
+}
+
+const SCENES_PATH = project
+  ? path.join(process.cwd(), 'public', 'projects', project, 'scenes.json')
+  : path.join(process.cwd(), 'public', 'scenes.json');
+const ASSETS_DIR = project
+  ? path.join(process.cwd(), 'public', 'projects', project, 'assets')
+  : path.join(process.cwd(), 'public', 'assets');
 
 function slugify(query) {
   return query.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'icon';
@@ -55,7 +73,7 @@ async function downloadSvg(iconId, outPath) {
 
 async function main() {
   if (!fs.existsSync(SCENES_PATH)) {
-    console.error('Missing public/scenes.json');
+    console.error(`Missing ${SCENES_PATH}`);
     process.exit(1);
   }
 
@@ -89,7 +107,7 @@ async function main() {
     }
 
     await downloadSvg(iconId, outPath);
-    console.log(`Downloaded "${query}" -> public/assets/${filename} (${iconId})`);
+    console.log(`Downloaded "${query}" -> ${path.relative(process.cwd(), outPath)} (${iconId})`);
   }
 }
 

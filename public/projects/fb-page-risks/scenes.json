@@ -1,0 +1,250 @@
+{
+  "agencyName": "Alixia Software Agency",
+  "accentColor": "#38bdf8",
+  "audioFile": "voiceover.mp3",
+  "srtFile": "subtitles.srt",
+  "bgMusicFile": "bg-music.mp3",
+  "bgMusicVolume": 0.08,
+  "scenes": [
+    {
+      "id": "hook-fb-only",
+      "startSec": 0,
+      "endSec": 8.86,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "data": {
+        "type": "hook",
+        "badge": "Business Reality",
+        "headline": "শুধু Facebook Page-এ পুরো Business?",
+        "highlightWord": "Facebook",
+        "subtext": "আজকের কথাগুলো মন দিয়ে শোনা দরকার",
+        "illustration": "secret-crowd"
+      }
+    },
+    {
+      "id": "intro-risky",
+      "startSec": 8.86,
+      "endSec": 18.08,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "pop",
+      "data": {
+        "type": "spotlight",
+        "badge": "Warning",
+        "title": "শুধু Facebook-এর ওপর নির্ভরতা ঝুঁকিপূর্ণ",
+        "subtitle": "ভাড়া করা দোকানের মতো—নিয়ন্ত্রণ আপনার হাতে নয়",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 4.8,
+            "illustration": "icon:lucide:share-2",
+            "variant": "borderless",
+            "label": "Facebook প্রচারের ভালো মাধ্যম"
+          },
+          {
+            "offsetSec": 4.8,
+            "durationSec": 4.42,
+            "illustration": "icon:lucide:shield-alert",
+            "variant": "borderless",
+            "label": "কিন্তু একাই যথেষ্ট নয় ⚠️",
+            "sfx": "notification"
+          }
+        ]
+      }
+    },
+    {
+      "id": "risk-1-control",
+      "startSec": 18.08,
+      "endSec": 32.48,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "notification",
+      "data": {
+        "type": "ui",
+        "uiType": "crm",
+        "header": "ঝুঁকি #১: নিয়ন্ত্রণ হারানোর ভয়",
+        "badge": "High Risk",
+        "rows": [
+          {
+            "name": "Page Hack / Disable",
+            "detail": "Admin Access হারালে সব বন্ধ",
+            "status": "Active",
+            "nextStatus": "Blocked ✕"
+          },
+          {
+            "name": "Customer যোগাযোগ",
+            "detail": "পুরোনো মেসেজ ও ইনবক্স",
+            "status": "Online",
+            "nextStatus": "Lost ✕"
+          },
+          {
+            "name": "Order নেওয়া",
+            "detail": "দৈনিক বিক্রি ও বুকিং",
+            "status": "Running",
+            "nextStatus": "Stopped ✕"
+          }
+        ]
+      }
+    },
+    {
+      "id": "risk-2-reach",
+      "startSec": 32.48,
+      "endSec": 47.7,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "pop",
+      "data": {
+        "type": "comparison",
+        "title": "ঝুঁকি #২: Algorithm ও Reach সীমাবদ্ধতা",
+        "left": {
+          "title": "আগের Organic Reach",
+          "badge": "High",
+          "accent": "blue",
+          "icon": "users",
+          "points": [
+            "পোস্ট দিলেই বেশিরভাগ ফলোয়ার দেখতো",
+            "ফ্রিতে অর্ডার আসতো"
+          ]
+        },
+        "right": {
+          "title": "এখনকার Algorithm",
+          "badge": "Limited",
+          "accent": "red",
+          "icon": "x",
+          "points": [
+            "হাজার ফলোয়ার থাকলেও সবার কাছে পৌঁছায় না",
+            "কে দেখবে তা Algorithm ঠিক করে"
+          ]
+        }
+      }
+    },
+    {
+      "id": "risk-3-google-miss",
+      "startSec": 47.7,
+      "endSec": 61.34,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "pop",
+      "data": {
+        "type": "spotlight",
+        "badge": "ঝুঁকি #৩",
+        "title": "Google থেকে নতুন Customer Miss",
+        "subtitle": "এলাকার সার্ভিস সার্চ করলে সহজে আপনাকে পাওয়া যায় না",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 6.5,
+            "illustration": "seo-radar",
+            "variant": "borderless",
+            "label": "Google Search-এ তথ্য না থাকলে..."
+          },
+          {
+            "offsetSec": 6.5,
+            "durationSec": 7.14,
+            "illustration": "ads-burn",
+            "variant": "borderless",
+            "label": "Customer অন্য ব্যবসার কাছে চলে যায়"
+          }
+        ]
+      }
+    },
+    {
+      "id": "solution-check",
+      "startSec": 61.34,
+      "endSec": 75.36,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "notification",
+      "data": {
+        "type": "spotlight",
+        "badge": "কী করবেন?",
+        "title": "Facebook বন্ধ নয় — সচেতন হোন",
+        "subtitle": "সব তথ্য কি শুধু Facebook-এই আছে?",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 7.0,
+            "illustration": "icon:lucide:check-circle-2",
+            "variant": "borderless",
+            "label": "Facebook চালু রাখুন ✓"
+          },
+          {
+            "offsetSec": 7.0,
+            "durationSec": 7.02,
+            "illustration": "web-layout",
+            "variant": "borderless",
+            "label": "আজই নিজের ব্যাকআপ চেক করুন"
+          }
+        ]
+      }
+    },
+    {
+      "id": "solution-3-steps",
+      "startSec": 75.36,
+      "endSec": 88.36,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "success",
+      "data": {
+        "type": "flow",
+        "title": "নিজের বিকল্প ব্যবস্থা তৈরি করুন",
+        "subtitle": "৩টি সহজ ধাপ",
+        "steps": [
+          {
+            "label": "নিজের একটা Website রাখুন",
+            "description": "আপনার ডিজিটাল ঠিকানা — সম্পূর্ণ আপনার নিয়ন্ত্রণে",
+            "icon": "globe"
+          },
+          {
+            "label": "Google Business Profile তৈরি করুন",
+            "description": "এলাকার কাস্টমার সার্চ করলেই খুঁজে পাবে",
+            "icon": "search"
+          },
+          {
+            "label": "Customer তথ্য নিরাপদে রাখুন",
+            "description": "ফোন নম্বর ও ডেটাবেস নিজের কাছে সংরক্ষণ করুন",
+            "icon": "shield"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ownership-control",
+      "startSec": 88.36,
+      "endSec": 96.94,
+      "mood": "brand",
+      "transition": "blur-in",
+      "sfx": "click",
+      "data": {
+        "type": "mockup",
+        "title": "ব্যবসা আপনার, নিয়ন্ত্রণও আপনার!",
+        "device": "browser",
+        "urlOrHeader": "yourbusiness.com",
+        "headline": "সব ডেটা ও যোগাযোগ নিজের হাতে রাখুন",
+        "metricBadge": "100% Ownership",
+        "bullets": [
+          "নিজের Website ও Brand Identity",
+          "Customer ডেটা ও যোগাযোগের পূর্ণ নিয়ন্ত্রণ",
+          "Facebook ছাড়াও নিয়মিত অর্ডার"
+        ]
+      }
+    },
+    {
+      "id": "cta-safe-business",
+      "startSec": 96.94,
+      "endSec": 104.8,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "data": {
+        "type": "cta",
+        "agencyName": "Alixia Software Agency",
+        "headline": "আপনার ব্যবসাকে আরও নিরাপদ রাখুন!",
+        "subtext": "ভালো থাকুন, নিজের ব্যবসাকে এগিয়ে নিয়ে যান।",
+        "buttonText": "Follow করুন",
+        "handle": "Alixia Software Agency"
+      }
+    }
+  ]
+}

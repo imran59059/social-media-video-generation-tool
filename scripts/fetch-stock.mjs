@@ -1,8 +1,30 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { discoverStyles, parseCliArgs } from './lib/styles.mjs';
 
-const SCENES_PATH = path.join(process.cwd(), 'public', 'scenes.json');
-const STOCK_DIR = path.join(process.cwd(), 'public', 'stock');
+const { flags, positionals } = parseCliArgs(process.argv.slice(2));
+const project = typeof flags.project === 'string' ? flags.project.trim() : '';
+const requestedStyle = typeof flags.style === 'string' ? flags.style : positionals[0];
+
+let stockMode = 'all';
+if (requestedStyle) {
+  const stylesMap = discoverStyles();
+  const styleInfo = stylesMap.get(String(requestedStyle).toLowerCase());
+  if (styleInfo) {
+    stockMode = styleInfo.assetCapabilities.needsStock;
+    if (stockMode === 'none') {
+      console.log(`Style "${styleInfo.id}" does not use stock media. Skipping.`);
+      process.exit(0);
+    }
+  }
+}
+
+const SCENES_PATH = project
+  ? path.join(process.cwd(), 'public', 'projects', project, 'scenes.json')
+  : path.join(process.cwd(), 'public', 'scenes.json');
+const STOCK_DIR = project
+  ? path.join(process.cwd(), 'public', 'projects', project, 'stock')
+  : path.join(process.cwd(), 'public', 'stock');
 const MANIFEST_PATH = path.join(STOCK_DIR, 'manifest.json');
 const LICENSES_PATH = path.join(STOCK_DIR, 'licenses.json');
 
@@ -22,6 +44,24 @@ function loadEnvKey(name) {
 
 function slugify(query) {
   return query.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'clip';
+}
+
+function collectExplicitStockQueries(scenesJson) {
+  const found = new Set();
+  for (const scene of scenesJson.scenes ?? []) {
+    const payload = scene.data ?? scene;
+    if (payload?.type === 'stock' && typeof payload.stockQuery === 'string' && payload.stockQuery.trim()) {
+      found.add(payload.stockQuery.trim());
+    }
+    if (payload?.type === 'composed' && Array.isArray(payload.blocks)) {
+      for (const b of payload.blocks) {
+        if (b?.kind === 'stock' && typeof b.stockQuery === 'string' && b.stockQuery.trim()) {
+          found.add(b.stockQuery.trim());
+        }
+      }
+    }
+  }
+  return found;
 }
 
 function collectStockQueries(node, found = new Set()) {
@@ -118,13 +158,16 @@ async function searchNasa(query) {
 
 async function main() {
   if (!fs.existsSync(SCENES_PATH)) {
-    console.error('Missing public/scenes.json');
+    console.error(`Missing ${SCENES_PATH}`);
     process.exit(1);
   }
 
   fs.mkdirSync(STOCK_DIR, { recursive: true });
   const scenesJson = JSON.parse(fs.readFileSync(SCENES_PATH, 'utf8'));
-  const queries = [...collectStockQueries(scenesJson)];
+  const queries =
+    stockMode === 'explicit'
+      ? [...collectExplicitStockQueries(scenesJson)]
+      : [...collectStockQueries(scenesJson)];
 
   const manifest = fs.existsSync(MANIFEST_PATH) ? JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8')) : {};
   const licenses = fs.existsSync(LICENSES_PATH) ? JSON.parse(fs.readFileSync(LICENSES_PATH, 'utf8')) : [];
@@ -175,7 +218,7 @@ async function main() {
       downloadedAt: new Date().toISOString(),
     });
 
-    console.log(`Downloaded "${query}" -> public/stock/${filename} (${result.source})`);
+    console.log(`Downloaded "${query}" -> ${path.relative(process.cwd(), outPath)} (${result.source})`);
   }
 
   fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2), 'utf8');

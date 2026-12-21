@@ -4,10 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "studio": "remotion studio src/index.ts",
+    "studio": "node scripts/studio.mjs",
     "fetch-assets": "node scripts/fetch-assets.mjs",
     "fetch-stock": "node scripts/fetch-stock.mjs",
-    "render": "remotion render src/index.ts AgencyReel out/reel.mp4",
+    "render": "node scripts/render.mjs",
+    "render:raw": "remotion render src/index.ts LiquidGlass out/reel.mp4",
+    "delete-project": "node scripts/delete-project.mjs",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
