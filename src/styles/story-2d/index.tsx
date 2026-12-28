@@ -46,8 +46,8 @@ export const Story2dReel: React.FC<StyleRuntimeProps> = ({
 
   return (
     <ProjectPathsProvider project={project}>
-      <AbsoluteFill style={{ fontFamily: FONT_FAMILY }}>
-        <StoryBackdrop mood={activeScene?.mood} />
+      <AbsoluteFill style={{ fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
+        <StoryBackdrop mood={activeScene?.mood} bgHint={activeScene?.direction?.bgHint} />
 
         {hasVoiceover ? <Audio src={staticFile(audioFile)} volume={1} /> : null}
         {hasBgMusic && bgMusicFile ? (
@@ -66,12 +66,24 @@ export const Story2dReel: React.FC<StyleRuntimeProps> = ({
           const from = Math.max(0, Math.round(scene.startSec * fps));
           const duration = Math.max(1, Math.round((scene.endSec - scene.startSec) * fps));
           const payload = (scene.data ?? scene) as ScenePayload;
+          const sceneKey = scene.id ?? `scene-${idx + 1}`;
           const sceneAccent = resolveStoryHighlightColor(scene.mood);
+          const projectSeed = `${project ?? 'default'}::${displayAgency}`;
 
           return (
-            <Sequence key={scene.id ?? `story-${idx}`} from={from} durationInFrames={duration}>
+            <Sequence key={sceneKey} from={from} durationInFrames={duration}>
               <SfxCue sfx={scene.sfx} availableSfx={availableSfx} volume={0.22} />
-              <DynamicStoryStage scene={payload} mood={scene.mood} accentColor={sceneAccent} />
+              <DynamicStoryStage
+                scene={payload}
+                sceneKey={sceneKey}
+                sceneIndex={idx}
+                projectSeed={projectSeed}
+                mood={scene.mood}
+                bgHint={scene.direction?.bgHint}
+                keywords={scene.direction?.keywords}
+                accentColor={sceneAccent}
+                transition={scene.transition}
+              />
             </Sequence>
           );
         })}

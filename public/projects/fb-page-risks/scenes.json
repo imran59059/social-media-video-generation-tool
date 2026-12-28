@@ -1,250 +1,471 @@
 {
   "agencyName": "Alixia Software Agency",
-  "accentColor": "#38bdf8",
   "audioFile": "voiceover.mp3",
   "srtFile": "subtitles.srt",
   "bgMusicFile": "bg-music.mp3",
-  "bgMusicVolume": 0.08,
+  "bgMusicVolume": 0.14,
   "scenes": [
     {
-      "id": "hook-fb-only",
+      "id": "fb01-hook",
       "startSec": 0,
       "endSec": 8.86,
-      "mood": "solution",
+      "mood": "brand",
       "transition": "scale-pop",
       "sfx": "whoosh",
-      "data": {
-        "type": "hook",
-        "badge": "Business Reality",
-        "headline": "শুধু Facebook Page-এ পুরো Business?",
-        "highlightWord": "Facebook",
-        "subtext": "আজকের কথাগুলো মন দিয়ে শোনা দরকার",
-        "illustration": "secret-crowd"
-      }
+      "shots": [
+        {
+          "id": "f01-layered-hook",
+          "atSec": 0,
+          "endSec": 4.46,
+          "transition": "zoom-morph",
+          "layers": [
+            { "asset": "f01a-shop-balanced-on-one-pillar.png", "x": 0, "y": -60, "size": 520, "delaySec": 0.1, "enter": "drop-in", "zIndex": 12 },
+            { "asset": "f01c-stacked-order-boxes.png", "x": -240, "y": 190, "size": 300, "rotate": -6, "delaySec": 1.1, "enter": "slide-left", "zIndex": 16 },
+            { "asset": "f01d-floating-social-card.png", "x": 240, "y": 170, "size": 320, "rotate": 5, "delaySec": 2.3, "enter": "slide-right", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.6, "scale": 1.0, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 2.5, "durationSec": 0.55, "scale": 1.24, "y": -20, "rotateX": 2, "rotateY": 5, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 58, "size": 240, "label": "১টা পেজ?", "color": "#f97316", "delaySec": 2.7 }
+        },
+        {
+          "id": "f01-layered-alert",
+          "atSec": 4.46,
+          "endSec": 8.86,
+          "transition": "whip-pan",
+          "layers": [
+            { "asset": "f01b-owner-listening-alert.png", "x": -60, "y": 30, "size": 560, "delaySec": 0.0, "enter": "rise-up", "zIndex": 12 },
+            { "asset": "f01e-amber-warning-beacon.png", "x": 220, "y": -210, "size": 270, "rotate": 8, "delaySec": 1.1, "enter": "zoom-snap", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 1.0, "rotateX": 6, "rotateY": 6 },
+            { "atSec": 1.8, "durationSec": 0.5, "scale": 1.28, "x": -18, "y": -14, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 68, "yPct": 34, "label": "মন দিন!", "color": "#f59e0b", "delaySec": 1.4 }
+        }
+      ],
+      "data": { "type": "hook", "headline": "শুধু একটা Facebook পেজ?" }
     },
     {
-      "id": "intro-risky",
+      "id": "fb02-good-but-risky",
       "startSec": 8.86,
       "endSec": 18.08,
+      "mood": "brand",
+      "transition": "slide-left",
+      "sfx": "pop",
+      "shots": [
+        {
+          "id": "f02-promo-collage",
+          "atSec": 0,
+          "endSec": 4.82,
+          "mood": "solution",
+          "transition": "blur-swap",
+          "layers": [
+            { "asset": "f02a-social-megaphone-promotion.png", "x": -70, "y": 40, "size": 560, "delaySec": 0.0, "enter": "slide-left", "zIndex": 12 },
+            { "asset": "f02c-floating-hearts-thumbs.png", "x": 210, "y": -190, "size": 320, "rotate": 6, "delaySec": 1.3, "enter": "pop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 2.0, "durationSec": 0.5, "scale": 1.24, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 48, "size": 290, "label": "ভালো মাধ্যম", "color": "#38bdf8", "delaySec": 1.6 }
+        },
+        {
+          "id": "f02-risk-crack",
+          "atSec": 4.82,
+          "endSec": 9.22,
+          "mood": "problem",
+          "transition": "flash-cut",
+          "stampLabel": "RISKY",
+          "layers": [
+            { "asset": "f02b-single-pillar-cracking.png", "x": -20, "y": -30, "size": 560, "delaySec": 0.0, "enter": "zoom-snap", "zIndex": 12 },
+            { "asset": "f02d-falling-gold-coins.png", "x": 210, "y": 210, "size": 320, "rotate": -8, "delaySec": 1.4, "enter": "drop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.0, "rotateX": 8, "rotateY": 8 },
+            { "atSec": 1.8, "durationSec": 0.45, "scale": 1.34, "y": -16, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "loupe-zoom", "xPct": 48, "yPct": 54, "size": 230, "label": "ঝুঁকি!", "color": "#ef4444", "delaySec": 1.8 }
+        }
+      ],
+      "data": { "type": "spotlight", "title": "একমাত্র ভরসা ঝুঁকিপূর্ণ" }
+    },
+    {
+      "id": "fb03-risk1-control-lost",
+      "startSec": 18.08,
+      "endSec": 32.0,
       "mood": "problem",
       "transition": "blur-in",
-      "sfx": "pop",
-      "data": {
-        "type": "spotlight",
-        "badge": "Warning",
-        "title": "শুধু Facebook-এর ওপর নির্ভরতা ঝুঁকিপূর্ণ",
-        "subtitle": "ভাড়া করা দোকানের মতো—নিয়ন্ত্রণ আপনার হাতে নয়",
-        "beats": [
-          {
-            "offsetSec": 0,
-            "durationSec": 4.8,
-            "illustration": "icon:lucide:share-2",
-            "variant": "borderless",
-            "label": "Facebook প্রচারের ভালো মাধ্যম"
-          },
-          {
-            "offsetSec": 4.8,
-            "durationSec": 4.42,
-            "illustration": "icon:lucide:shield-alert",
-            "variant": "borderless",
-            "label": "কিন্তু একাই যথেষ্ট নয় ⚠️",
-            "sfx": "notification"
-          }
-        ]
-      }
+      "sfx": "stamp",
+      "shots": [
+        {
+          "id": "f03-hack-collage",
+          "atSec": 0,
+          "endSec": 5.74,
+          "transition": "flash-cut",
+          "heroStat": "RISK 01",
+          "layers": [
+            { "asset": "f03a-page-hacked-lock.png", "x": -40, "y": -10, "size": 540, "delaySec": 0.0, "enter": "drop-in", "zIndex": 12 },
+            { "asset": "f03d-stolen-admin-badge.png", "x": 220, "y": 210, "size": 310, "rotate": 7, "delaySec": 2.9, "enter": "slide-right", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 3.0, "durationSec": 0.45, "scale": 1.32, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "stamp-hit", "xPct": 54, "yPct": 30, "label": "HACKED!", "color": "#ef4444", "delaySec": 0.8 }
+        },
+        {
+          "id": "f03-disabled-solo",
+          "atSec": 5.74,
+          "endSec": 8.54,
+          "asset": "f03b-page-disabled-shutter.png",
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.0, "rotateX": 6, "rotateY": 8 },
+            { "atSec": 1.1, "durationSec": 0.4, "scale": 1.44, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 52, "size": 270, "label": "DISABLED", "color": "#ef4444", "delaySec": 0.25 }
+        },
+        {
+          "id": "f03-broken-contact",
+          "atSec": 8.54,
+          "endSec": 13.92,
+          "transition": "whip-pan",
+          "layers": [
+            { "asset": "f03c-broken-order-chat.png", "x": -100, "y": -90, "size": 460, "delaySec": 0.0, "enter": "slide-left", "zIndex": 12 },
+            { "asset": "f03e-dropped-order-box.png", "x": 160, "y": 170, "size": 380, "rotate": -5, "delaySec": 1.6, "enter": "drop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 2.0, "durationSec": 0.45, "scale": 1.28, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 44, "yPct": 44, "label": "অর্ডার বন্ধ", "color": "#ef4444", "delaySec": 1.9 }
+        }
+      ],
+      "data": { "type": "spotlight", "title": "নিয়ন্ত্রণ হারানোর ঝুঁকি" }
     },
     {
-      "id": "risk-1-control",
-      "startSec": 18.08,
-      "endSec": 32.48,
-      "mood": "problem",
-      "transition": "slide-up",
-      "sfx": "notification",
-      "data": {
-        "type": "ui",
-        "uiType": "crm",
-        "header": "ঝুঁকি #১: নিয়ন্ত্রণ হারানোর ভয়",
-        "badge": "High Risk",
-        "rows": [
-          {
-            "name": "Page Hack / Disable",
-            "detail": "Admin Access হারালে সব বন্ধ",
-            "status": "Active",
-            "nextStatus": "Blocked ✕"
-          },
-          {
-            "name": "Customer যোগাযোগ",
-            "detail": "পুরোনো মেসেজ ও ইনবক্স",
-            "status": "Online",
-            "nextStatus": "Lost ✕"
-          },
-          {
-            "name": "Order নেওয়া",
-            "detail": "দৈনিক বিক্রি ও বুকিং",
-            "status": "Running",
-            "nextStatus": "Stopped ✕"
-          }
-        ]
-      }
-    },
-    {
-      "id": "risk-2-reach",
-      "startSec": 32.48,
+      "id": "fb04-risk2-reach-limit",
+      "startSec": 32.0,
       "endSec": 47.7,
       "mood": "problem",
       "transition": "slide-left",
-      "sfx": "pop",
-      "data": {
-        "type": "comparison",
-        "title": "ঝুঁকি #২: Algorithm ও Reach সীমাবদ্ধতা",
-        "left": {
-          "title": "আগের Organic Reach",
-          "badge": "High",
-          "accent": "blue",
-          "icon": "users",
-          "points": [
-            "পোস্ট দিলেই বেশিরভাগ ফলোয়ার দেখতো",
-            "ফ্রিতে অর্ডার আসতো"
-          ]
+      "sfx": "slide-whoosh",
+      "shots": [
+        {
+          "id": "f04-crowd-muted",
+          "atSec": 0,
+          "endSec": 5.4,
+          "transition": "slide-snap",
+          "heroStat": "RISK 02",
+          "layers": [
+            { "asset": "f04a-crowd-behind-glass-wall.png", "x": -30, "y": 20, "size": 560, "delaySec": 0.0, "enter": "rise-up", "zIndex": 12 },
+            { "asset": "f04d-dim-megaphone-muted.png", "x": 210, "y": -200, "size": 290, "rotate": -6, "delaySec": 2.3, "enter": "zoom-snap", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 2.5, "durationSec": 0.5, "scale": 1.26, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "LIMITED REACH", "color": "#f97316", "delaySec": 0.6 }
         },
-        "right": {
-          "title": "এখনকার Algorithm",
-          "badge": "Limited",
-          "accent": "red",
-          "icon": "x",
-          "points": [
-            "হাজার ফলোয়ার থাকলেও সবার কাছে পৌঁছায় না",
-            "কে দেখবে তা Algorithm ঠিক করে"
-          ]
+        {
+          "id": "f04-post-unseen",
+          "atSec": 5.4,
+          "endSec": 10.52,
+          "transition": "whip-pan",
+          "layers": [
+            { "asset": "f04b-post-reaching-few.png", "x": -40, "y": 20, "size": 560, "delaySec": 0.0, "enter": "slide-left", "zIndex": 12 },
+            { "asset": "f04e-blocked-eye-icon.png", "x": 210, "y": -210, "size": 270, "rotate": 6, "delaySec": 1.8, "enter": "pop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.0, "rotateX": 6, "rotateY": 8 },
+            { "atSec": 2.1, "durationSec": 0.45, "scale": 1.3, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 44, "yPct": 50, "size": 250, "label": "অল্প রিচ", "color": "#ef4444", "delaySec": 0.4 }
+        },
+        {
+          "id": "f04-algo-drop",
+          "atSec": 10.52,
+          "endSec": 15.7,
+          "transition": "blur-swap",
+          "layers": [
+            { "asset": "f04c-algorithm-gears-gatekeeper.png", "x": -60, "y": -20, "size": 520, "delaySec": 0.0, "enter": "drop-in", "zIndex": 12 },
+            { "asset": "f04f-falling-visibility-graph.png", "x": 200, "y": 200, "size": 320, "rotate": 5, "delaySec": 2.1, "enter": "slide-right", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 2.3, "durationSec": 0.5, "scale": 1.3, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 48, "size": 260, "label": "ALGORITHM", "color": "#f97316", "delaySec": 0.5 }
         }
-      }
+      ],
+      "data": { "type": "spotlight", "title": "সীমিত রিচ" }
     },
     {
-      "id": "risk-3-google-miss",
+      "id": "fb05-risk3-google-miss",
       "startSec": 47.7,
       "endSec": 61.34,
       "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "click",
+      "shots": [
+        {
+          "id": "f05-google-search-collage",
+          "atSec": 0,
+          "endSec": 7.28,
+          "mood": "brand",
+          "transition": "zoom-morph",
+          "heroStat": "RISK 03",
+          "layers": [
+            { "asset": "f05a-local-search-map-pin.png", "x": 0, "y": 60, "size": 560, "delaySec": 0.0, "enter": "rise-up", "zIndex": 12 },
+            { "asset": "f05d-magnifying-search-bar.png", "x": 0, "y": -230, "size": 460, "delaySec": 3.4, "enter": "drop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.6, "scale": 0.98, "rotateX": 10, "rotateY": -8 },
+            { "atSec": 3.6, "durationSec": 0.5, "scale": 1.24, "y": -18, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 50, "yPct": 48, "label": "LOCAL SEARCH", "color": "#38bdf8", "delaySec": 1.2 }
+        },
+        {
+          "id": "f05-missing-confused",
+          "atSec": 7.28,
+          "endSec": 10.48,
+          "transition": "flash-cut",
+          "layers": [
+            { "asset": "f05b-empty-missing-shop-slot.png", "x": -90, "y": -20, "size": 480, "delaySec": 0.0, "enter": "zoom-snap", "zIndex": 12 },
+            { "asset": "f05e-confused-question-user.png", "x": 210, "y": 150, "size": 340, "delaySec": 1.2, "enter": "slide-right", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.0, "rotateX": 6, "rotateY": 8 },
+            { "atSec": 1.3, "durationSec": 0.45, "scale": 1.3, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 42, "yPct": 48, "size": 250, "label": "MISSING!", "color": "#ef4444", "delaySec": 0.3 }
+        },
+        {
+          "id": "f05-lost-to-competitor",
+          "atSec": 10.48,
+          "endSec": 13.64,
+          "asset": "f05c-customer-walking-to-competitor.png",
+          "transition": "whip-pan",
+          "stampLabel": "LOST LEAD",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 1.0, "x": -18, "rotateY": -10 },
+            { "atSec": 1.2, "durationSec": 0.45, "scale": 1.38, "x": 18, "rotateY": 8, "flash": true }
+          ],
+          "highlight": { "kind": "stamp-hit", "xPct": 56, "yPct": 34, "label": "অন্য দোকানে!", "color": "#ef4444", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "flow", "title": "Google-এ মিস", "steps": [] }
+    },
+    {
+      "id": "fb06-dont-quit-be-smart",
+      "startSec": 61.34,
+      "endSec": 67.56,
+      "mood": "solution",
       "transition": "blur-in",
       "sfx": "pop",
-      "data": {
-        "type": "spotlight",
-        "badge": "ঝুঁকি #৩",
-        "title": "Google থেকে নতুন Customer Miss",
-        "subtitle": "এলাকার সার্ভিস সার্চ করলে সহজে আপনাকে পাওয়া যায় না",
-        "beats": [
-          {
-            "offsetSec": 0,
-            "durationSec": 6.5,
-            "illustration": "seo-radar",
-            "variant": "borderless",
-            "label": "Google Search-এ তথ্য না থাকলে..."
-          },
-          {
-            "offsetSec": 6.5,
-            "durationSec": 7.14,
-            "illustration": "ads-burn",
-            "variant": "borderless",
-            "label": "Customer অন্য ব্যবসার কাছে চলে যায়"
-          }
-        ]
-      }
+      "shots": [
+        {
+          "id": "f06-keep-balanced",
+          "atSec": 0,
+          "endSec": 3.28,
+          "asset": "f06a-balanced-social-keep.png",
+          "transition": "blur-swap",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 1.4, "durationSec": 0.45, "scale": 1.32, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 44, "yPct": 46, "label": "বন্ধ করবেন না", "color": "#38bdf8", "delaySec": 0.3 }
+        },
+        {
+          "id": "f06-smart-shield",
+          "atSec": 3.28,
+          "endSec": 6.22,
+          "transition": "zoom-morph",
+          "layers": [
+            { "asset": "f06b-awareness-shield-lightbulb.png", "x": -60, "y": 20, "size": 520, "delaySec": 0.0, "enter": "pop-in", "zIndex": 12 },
+            { "asset": "f06c-glowing-check-shield.png", "x": 220, "y": -180, "size": 270, "rotate": 8, "delaySec": 1.1, "enter": "zoom-snap", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.98, "rotateX": 8, "rotateY": 8 },
+            { "atSec": 1.2, "durationSec": 0.45, "scale": 1.28, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 46, "size": 270, "label": "সচেতন থাকুন", "color": "#22c55e", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "spotlight", "title": "স্মার্ট হন" }
     },
     {
-      "id": "solution-check",
-      "startSec": 61.34,
+      "id": "fb07-audit-tip",
+      "startSec": 67.56,
       "endSec": 75.36,
-      "mood": "solution",
-      "transition": "scale-pop",
-      "sfx": "notification",
-      "data": {
-        "type": "spotlight",
-        "badge": "কী করবেন?",
-        "title": "Facebook বন্ধ নয় — সচেতন হোন",
-        "subtitle": "সব তথ্য কি শুধু Facebook-এই আছে?",
-        "beats": [
-          {
-            "offsetSec": 0,
-            "durationSec": 7.0,
-            "illustration": "icon:lucide:check-circle-2",
-            "variant": "borderless",
-            "label": "Facebook চালু রাখুন ✓"
-          },
-          {
-            "offsetSec": 7.0,
-            "durationSec": 7.02,
-            "illustration": "web-layout",
-            "variant": "borderless",
-            "label": "আজই নিজের ব্যাকআপ চেক করুন"
-          }
-        ]
-      }
+      "mood": "brand",
+      "transition": "slide-up",
+      "sfx": "click",
+      "shots": [
+        {
+          "id": "f07-fragile-checklist",
+          "atSec": 0,
+          "endSec": 3.94,
+          "transition": "slide-snap",
+          "layers": [
+            { "asset": "f07a-all-eggs-in-one-basket.png", "x": -70, "y": 20, "size": 520, "delaySec": 0.0, "enter": "rise-up", "zIndex": 12 },
+            { "asset": "f07c-clipboard-checklist.png", "x": 220, "y": -180, "size": 300, "rotate": 7, "delaySec": 1.6, "enter": "slide-right", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 1.8, "durationSec": 0.45, "scale": 1.28, "flash": true }
+          ],
+          "highlight": { "kind": "loupe-zoom", "xPct": 46, "yPct": 50, "size": 230, "label": "সব এক জায়গায়?", "color": "#f59e0b", "delaySec": 0.5 }
+        },
+        {
+          "id": "f07-audit-lens",
+          "atSec": 3.94,
+          "endSec": 7.8,
+          "asset": "f07b-magnifying-audit-check.png",
+          "transition": "whip-pan",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.0, "rotateX": 8, "rotateY": 10 },
+            { "atSec": 1.6, "durationSec": 0.45, "scale": 1.4, "rotateY": -6, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "CHECK NOW", "color": "#38bdf8", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "spotlight", "title": "ছোট পরামর্শ" }
     },
     {
-      "id": "solution-3-steps",
+      "id": "fb08-own-backup-solution",
       "startSec": 75.36,
       "endSec": 88.36,
       "mood": "growth",
-      "transition": "slide-up",
-      "sfx": "success",
-      "data": {
-        "type": "flow",
-        "title": "নিজের বিকল্প ব্যবস্থা তৈরি করুন",
-        "subtitle": "৩টি সহজ ধাপ",
-        "steps": [
-          {
-            "label": "নিজের একটা Website রাখুন",
-            "description": "আপনার ডিজিটাল ঠিকানা — সম্পূর্ণ আপনার নিয়ন্ত্রণে",
-            "icon": "globe"
-          },
-          {
-            "label": "Google Business Profile তৈরি করুন",
-            "description": "এলাকার কাস্টমার সার্চ করলেই খুঁজে পাবে",
-            "icon": "search"
-          },
-          {
-            "label": "Customer তথ্য নিরাপদে রাখুন",
-            "description": "ফোন নম্বর ও ডেটাবেস নিজের কাছে সংরক্ষণ করুন",
-            "icon": "shield"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ownership-control",
-      "startSec": 88.36,
-      "endSec": 96.94,
-      "mood": "brand",
-      "transition": "blur-in",
-      "sfx": "click",
-      "data": {
-        "type": "mockup",
-        "title": "ব্যবসা আপনার, নিয়ন্ত্রণও আপনার!",
-        "device": "browser",
-        "urlOrHeader": "yourbusiness.com",
-        "headline": "সব ডেটা ও যোগাযোগ নিজের হাতে রাখুন",
-        "metricBadge": "100% Ownership",
-        "bullets": [
-          "নিজের Website ও Brand Identity",
-          "Customer ডেটা ও যোগাযোগের পূর্ণ নিয়ন্ত্রণ",
-          "Facebook ছাড়াও নিয়মিত অর্ডার"
-        ]
-      }
-    },
-    {
-      "id": "cta-safe-business",
-      "startSec": 96.94,
-      "endSec": 104.8,
-      "mood": "brand",
       "transition": "scale-pop",
       "sfx": "success",
-      "data": {
-        "type": "cta",
-        "agencyName": "Alixia Software Agency",
-        "headline": "আপনার ব্যবসাকে আরও নিরাপদ রাখুন!",
-        "subtext": "ভালো থাকুন, নিজের ব্যবসাকে এগিয়ে নিয়ে যান।",
-        "buttonText": "Follow করুন",
-        "handle": "Alixia Software Agency"
-      }
+      "shots": [
+        {
+          "id": "f08-step1-website",
+          "atSec": 0,
+          "endSec": 6.26,
+          "transition": "zoom-morph",
+          "heroStat": "STEP 01",
+          "layers": [
+            { "asset": "f08a-own-website-foundation.png", "x": -40, "y": 40, "size": 540, "delaySec": 0.0, "enter": "rise-up", "zIndex": 12 },
+            { "asset": "f08d-domain-globe-badge.png", "x": 220, "y": -200, "size": 280, "rotate": -6, "delaySec": 2.7, "enter": "pop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 2.8, "durationSec": 0.5, "scale": 1.28, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 48, "yPct": 50, "size": 270, "label": "নিজের WEBSITE", "color": "#22c55e", "delaySec": 0.5 }
+        },
+        {
+          "id": "f08-step2-gbp",
+          "atSec": 6.26,
+          "endSec": 8.98,
+          "transition": "whip-pan",
+          "heroStat": "STEP 02",
+          "layers": [
+            { "asset": "f08b-google-profile-storefront.png", "x": -20, "y": 50, "size": 520, "delaySec": 0.0, "enter": "slide-left", "zIndex": 12 },
+            { "asset": "f08e-five-gold-stars.png", "x": 0, "y": -220, "size": 360, "delaySec": 1.2, "enter": "drop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.0, "rotateX": 8, "rotateY": 8 },
+            { "atSec": 1.3, "durationSec": 0.45, "scale": 1.26, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 52, "yPct": 44, "label": "GOOGLE PROFILE", "color": "#22c55e", "delaySec": 0.3 }
+        },
+        {
+          "id": "f08-step3-vault",
+          "atSec": 8.98,
+          "endSec": 13.0,
+          "transition": "flash-cut",
+          "heroStat": "STEP 03",
+          "layers": [
+            { "asset": "f08c-safe-customer-vault.png", "x": -70, "y": 20, "size": 500, "delaySec": 0.0, "enter": "zoom-snap", "zIndex": 12 },
+            { "asset": "f08f-customer-contact-cards.png", "x": 200, "y": -140, "size": 320, "rotate": 6, "delaySec": 1.4, "enter": "slide-right", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 1.6, "durationSec": 0.45, "scale": 1.28, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 50, "size": 280, "label": "SAFE DATA", "color": "#22c55e", "delaySec": 0.35 }
+        }
+      ],
+      "data": { "type": "flow", "title": "নিজের ব্যাকআপ", "steps": [] }
+    },
+    {
+      "id": "fb09-control-in-your-hands",
+      "startSec": 88.36,
+      "endSec": 96.94,
+      "mood": "growth",
+      "transition": "blur-in",
+      "sfx": "pop",
+      "shots": [
+        {
+          "id": "f09-three-pillars",
+          "atSec": 0,
+          "endSec": 4.32,
+          "asset": "f09a-three-pillars-foundation.png",
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.6, "scale": 0.96, "y": 14, "rotateX": 10, "rotateY": -10 },
+            { "atSec": 1.8, "durationSec": 0.5, "scale": 1.38, "y": -20, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "3 PILLARS", "color": "#22c55e", "delaySec": 0.4 }
+        },
+        {
+          "id": "f09-control-key",
+          "atSec": 4.32,
+          "endSec": 8.58,
+          "transition": "blur-swap",
+          "layers": [
+            { "asset": "f09b-golden-key-in-hands.png", "x": -60, "y": 40, "size": 520, "delaySec": 0.0, "enter": "rise-up", "zIndex": 12 },
+            { "asset": "f09c-direct-chat-bridge.png", "x": 180, "y": -200, "size": 320, "rotate": -5, "delaySec": 1.4, "enter": "pop-in", "zIndex": 18 }
+          ],
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.0, "rotateX": 8, "rotateY": 8 },
+            { "atSec": 1.8, "durationSec": 0.5, "scale": 1.3, "flash": true }
+          ],
+          "highlight": { "kind": "loupe-zoom", "xPct": 48, "yPct": 50, "size": 230, "label": "আপনার হাত!", "color": "#f59e0b", "delaySec": 0.4 }
+        }
+      ],
+      "data": { "type": "spotlight", "title": "কন্ট্রোল আপনার হাতে" }
+    },
+    {
+      "id": "fb10-safe-growth-closing",
+      "startSec": 96.94,
+      "endSec": 104.8,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "shots": [
+        {
+          "id": "f10-safe-shield",
+          "atSec": 0,
+          "endSec": 4.34,
+          "asset": "f10a-protected-shield-growth.png",
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 1.8, "durationSec": 0.45, "scale": 1.36, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 48, "size": 270, "label": "SAFE & SECURE", "color": "#22c55e", "delaySec": 0.35 }
+        },
+        {
+          "id": "f10-grow-up",
+          "atSec": 4.34,
+          "endSec": 7.86,
+          "asset": "f10b-ascending-success-arrow.png",
+          "transition": "flash-cut",
+          "heroStat": "GROW ↑",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.96, "y": 24, "rotateX": 10, "rotateY": 8 },
+            { "atSec": 1.4, "durationSec": 0.5, "scale": 1.4, "y": -28, "flash": true }
+          ],
+          "highlight": { "kind": "stat-slam", "xPct": 50, "yPct": 42, "label": "এগিয়ে যান!", "color": "#22c55e", "delaySec": 0.35 }
+        }
+      ],
+      "data": { "type": "cta", "agencyName": "Alixia Software Agency", "headline": "", "subtext": "", "buttonText": "Grow Safely" }
     }
   ]
 }

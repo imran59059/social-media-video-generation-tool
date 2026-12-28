@@ -1,0 +1,1131 @@
+{
+  "agencyName": "Alixia Software Agency",
+  "audioFile": "voiceover.mp3",
+  "srtFile": "subtitles.srt",
+  "bgMusicFile": "bg-music.mp3",
+  "bgMusicVolume": 0.1,
+  "scenes": [
+    {
+      "id": "wq01-night-hook",
+      "startSec": 0,
+      "endSec": 13.14,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "notification",
+      "shots": [
+        {
+          "id": "w01-night-msg",
+          "atSec": 0,
+          "endSec": 6.4,
+          "transition": "zoom-morph",
+          "layers": [
+            {
+              "asset": "w01a-night-moon-clock.png",
+              "x": -150,
+              "y": -200,
+              "size": 360,
+              "delaySec": 0,
+              "enter": "drop-in",
+              "zIndex": 12,
+              "sfxFile": "01-midnight-clock-tick.mp3",
+              "sfxVolume": 0.62
+            },
+            {
+              "asset": "w01b-incoming-chat-phone.png",
+              "x": 40,
+              "y": 50,
+              "size": 520,
+              "delaySec": 1.9,
+              "enter": "rise-up",
+              "zIndex": 16,
+              "sfxFile": "02-phone-vibrate-msg.mp3",
+              "sfxVolume": 0.62
+            },
+            {
+              "asset": "w01c-price-tag-bubble.png",
+              "x": 230,
+              "y": -140,
+              "size": 290,
+              "rotate": 8,
+              "delaySec": 4,
+              "enter": "zoom-snap",
+              "zIndex": 20,
+              "sfxFile": "pop.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.6,
+              "scale": 1,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 4.1,
+              "durationSec": 0.5,
+              "scale": 1.28,
+              "x": -18,
+              "y": -16,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "callout-arrow",
+            "xPct": 68,
+            "yPct": 38,
+            "label": "দাদা রেট কত?",
+            "color": "#22c55e",
+            "delaySec": 4.1
+          }
+        },
+        {
+          "id": "w01-sleeping-late",
+          "atSec": 6.4,
+          "endSec": 13.14,
+          "mood": "problem",
+          "transition": "blur-swap",
+          "layers": [
+            {
+              "asset": "w01d-sleeping-shopkeeper.png",
+              "x": -70,
+              "y": 40,
+              "size": 530,
+              "delaySec": 0,
+              "enter": "slide-left",
+              "zIndex": 12,
+              "sfxFile": "whoosh.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w01e-morning-sun-late-clock.png",
+              "x": 200,
+              "y": -210,
+              "size": 340,
+              "rotate": 6,
+              "delaySec": 2.3,
+              "enter": "pop-in",
+              "zIndex": 18,
+              "sfxFile": "03-alarm-buzz-late.mp3",
+              "sfxVolume": 0.48
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 1,
+              "rotateX": 6,
+              "rotateY": 8
+            },
+            {
+              "atSec": 2.6,
+              "durationSec": 0.45,
+              "scale": 1.32,
+              "shake": true,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "stamp-hit",
+            "xPct": 58,
+            "yPct": 32,
+            "label": "সকাল ১০টায়!",
+            "color": "#ef4444",
+            "delaySec": 2.5
+          }
+        }
+      ],
+      "data": {
+        "type": "hook",
+        "headline": "রাত ১১টা — দাদা রেট কত?"
+      }
+    },
+    {
+      "id": "wq02-competitor-wins",
+      "startSec": 13.14,
+      "endSec": 19.94,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "slide-whoosh",
+      "shots": [
+        {
+          "id": "w02-multi-shop",
+          "atSec": 0,
+          "endSec": 3.5,
+          "transition": "whip-pan",
+          "layers": [
+            {
+              "asset": "w02a-multi-shop-messages.png",
+              "x": -20,
+              "y": -20,
+              "size": 560,
+              "delaySec": 0,
+              "enter": "zoom-snap",
+              "zIndex": 12,
+              "sfxFile": "04-chat-whoosh-send.mp3",
+              "sfxVolume": 0.48
+            },
+            {
+              "asset": "w02b-fast-reply-green-chat.png",
+              "x": 200,
+              "y": 210,
+              "size": 320,
+              "rotate": 5,
+              "delaySec": 2.1,
+              "enter": "slide-right",
+              "zIndex": 18,
+              "sfxFile": "notification.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.5,
+              "scale": 1,
+              "rotateX": 8,
+              "rotateY": -10
+            },
+            {
+              "atSec": 2.1,
+              "durationSec": 0.45,
+              "scale": 1.28,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "corner-bracket",
+            "xPct": 50,
+            "yPct": 50,
+            "size": 270,
+            "label": "২টো দোকানে!",
+            "color": "#f97316",
+            "delaySec": 0.5
+          }
+        },
+        {
+          "id": "w02-order-lost",
+          "atSec": 3.5,
+          "endSec": 6.8,
+          "asset": "w02c-order-box-slipping.png",
+          "transition": "flash-cut",
+          "stampLabel": "LOST ORDER",
+          "sfxFile": "05-order-slip-thud.mp3",
+          "sfxVolume": 0.48,
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.45,
+              "scale": 1,
+              "rotateX": 6,
+              "rotateY": 8
+            },
+            {
+              "atSec": 1.2,
+              "durationSec": 0.45,
+              "scale": 1.42,
+              "shake": true,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "callout-arrow",
+            "xPct": 56,
+            "yPct": 44,
+            "label": "অর্ডার গেল!",
+            "color": "#ef4444",
+            "delaySec": 0.4
+          }
+        }
+      ],
+      "data": {
+        "type": "spotlight",
+        "title": "অর্ডার চলে গেল"
+      }
+    },
+    {
+      "id": "wq03-market-stats",
+      "startSec": 19.94,
+      "endSec": 30.84,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "pop",
+      "shots": [
+        {
+          "id": "w03-first-50",
+          "atSec": 0,
+          "endSec": 6.14,
+          "transition": "zoom-morph",
+          "heroStat": "50%",
+          "layers": [
+            {
+              "asset": "w03a-first-responder-trophy.png",
+              "x": -50,
+              "y": 40,
+              "size": 520,
+              "delaySec": 0,
+              "enter": "rise-up",
+              "zIndex": 12,
+              "sfxFile": "06-stat-pop-ding.mp3",
+              "sfxVolume": 0.48
+            },
+            {
+              "asset": "w03b-speed-stopwatch-win.png",
+              "x": 210,
+              "y": -180,
+              "size": 300,
+              "rotate": -6,
+              "delaySec": 3.1,
+              "enter": "zoom-snap",
+              "zIndex": 18,
+              "sfxFile": "slide-whoosh.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 3.1,
+              "durationSec": 0.45,
+              "scale": 1.28,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "spotlight-beam",
+            "xPct": 50,
+            "yPct": 48,
+            "size": 290,
+            "label": "আগে রিপ্লাই",
+            "color": "#22c55e",
+            "delaySec": 0.7
+          }
+        },
+        {
+          "id": "w03-open-98",
+          "atSec": 6.14,
+          "endSec": 10.9,
+          "transition": "whip-pan",
+          "heroStat": "98%",
+          "layers": [
+            {
+              "asset": "w03c-open-envelope-burst.png",
+              "x": -60,
+              "y": 30,
+              "size": 500,
+              "delaySec": 0,
+              "enter": "pop-in",
+              "zIndex": 12,
+              "sfxFile": "06-stat-pop-ding.mp3",
+              "sfxVolume": 0.48
+            },
+            {
+              "asset": "w03d-phone-instant-read.png",
+              "x": 200,
+              "y": 140,
+              "size": 340,
+              "rotate": 6,
+              "delaySec": 2,
+              "enter": "slide-right",
+              "zIndex": 18,
+              "sfxFile": "click.wav",
+              "sfxVolume": 0.62
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.5,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": 8
+            },
+            {
+              "atSec": 2,
+              "durationSec": 0.45,
+              "scale": 1.32,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "stat-slam",
+            "xPct": 50,
+            "yPct": 40,
+            "label": "98% OPEN",
+            "color": "#22c55e",
+            "delaySec": 0.4
+          }
+        }
+      ],
+      "data": {
+        "type": "stats",
+        "title": "WhatsApp Stats",
+        "stats": []
+      }
+    },
+    {
+      "id": "wq04-five-min-rule",
+      "startSec": 30.84,
+      "endSec": 37.24,
+      "mood": "growth",
+      "transition": "blur-in",
+      "sfx": "riser",
+      "shots": [
+        {
+          "id": "w04-5min-jump",
+          "atSec": 0,
+          "endSec": 6.4,
+          "transition": "flash-cut",
+          "heroStat": "9x–21x",
+          "layers": [
+            {
+              "asset": "w04a-five-min-timer.png",
+              "x": -210,
+              "y": -140,
+              "size": 340,
+              "delaySec": 0,
+              "enter": "slide-left",
+              "zIndex": 16,
+              "sfxFile": "07-timer-tick-rise.mp3",
+              "sfxVolume": 0.62
+            },
+            {
+              "asset": "w04b-skyrocketing-order-bars.png",
+              "x": 30,
+              "y": 50,
+              "size": 540,
+              "delaySec": 1.7,
+              "enter": "rise-up",
+              "zIndex": 12,
+              "sfxFile": "riser.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w04c-confirmed-order-stamp.png",
+              "x": 230,
+              "y": -170,
+              "size": 290,
+              "rotate": 7,
+              "delaySec": 3.8,
+              "enter": "zoom-snap",
+              "zIndex": 20,
+              "sfxFile": "success.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 3.8,
+              "durationSec": 0.45,
+              "scale": 1.32,
+              "shake": true,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "laser-scan",
+            "label": "5 MIN RULE",
+            "color": "#22c55e",
+            "delaySec": 0.5
+          }
+        }
+      ],
+      "data": {
+        "type": "stats",
+        "title": "5 Min Rule",
+        "stats": []
+      }
+    },
+    {
+      "id": "wq05-game-changer",
+      "startSec": 37.24,
+      "endSec": 49.32,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "shots": [
+        {
+          "id": "w05-auto-quote",
+          "atSec": 0,
+          "endSec": 5.56,
+          "transition": "zoom-morph",
+          "layers": [
+            {
+              "asset": "w05a-auto-reply-bot-phone.png",
+              "x": -110,
+              "y": 20,
+              "size": 480,
+              "delaySec": 0,
+              "enter": "slide-left",
+              "zIndex": 12,
+              "sfxFile": "slide-whoosh.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w05b-instant-quotation-card.png",
+              "x": 190,
+              "y": -110,
+              "size": 380,
+              "rotate": 6,
+              "delaySec": 2,
+              "enter": "slide-right",
+              "zIndex": 18,
+              "sfxFile": "08-quote-card-chime.mp3",
+              "sfxVolume": 0.48
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 2.2,
+              "durationSec": 0.45,
+              "scale": 1.28,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "corner-bracket",
+            "xPct": 62,
+            "yPct": 44,
+            "size": 270,
+            "label": "AUTO QUOTE",
+            "color": "#22c55e",
+            "delaySec": 2.2
+          }
+        },
+        {
+          "id": "w05-free-3",
+          "atSec": 5.56,
+          "endSec": 12.08,
+          "transition": "whip-pan",
+          "stampLabel": "₹0 FREE",
+          "layers": [
+            {
+              "asset": "w05c-zero-cost-wallet.png",
+              "x": -120,
+              "y": -80,
+              "size": 430,
+              "delaySec": 0,
+              "enter": "drop-in",
+              "zIndex": 12,
+              "sfxFile": "stamp.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w05d-three-glowing-feature-cards.png",
+              "x": 130,
+              "y": 150,
+              "size": 440,
+              "rotate": -4,
+              "delaySec": 3.4,
+              "enter": "rise-up",
+              "zIndex": 18,
+              "sfxFile": "pop.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.5,
+              "scale": 1,
+              "rotateX": 8,
+              "rotateY": 8
+            },
+            {
+              "atSec": 3.6,
+              "durationSec": 0.45,
+              "scale": 1.28,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "loupe-zoom",
+            "xPct": 58,
+            "yPct": 60,
+            "size": 240,
+            "label": "3 FREE TOOLS",
+            "color": "#f59e0b",
+            "delaySec": 3.6
+          }
+        }
+      ],
+      "data": {
+        "type": "spotlight",
+        "title": "অটো রিপ্লাই ও কোটেশন"
+      }
+    },
+    {
+      "id": "wq06-three-free-features",
+      "startSec": 49.32,
+      "endSec": 72.16,
+      "mood": "solution",
+      "transition": "slide-left",
+      "sfx": "pop",
+      "shots": [
+        {
+          "id": "w06-greeting",
+          "atSec": 0,
+          "endSec": 6.8,
+          "transition": "zoom-morph",
+          "heroStat": "01",
+          "layers": [
+            {
+              "asset": "w06a-greeting-welcome-hand.png",
+              "x": -80,
+              "y": 20,
+              "size": 480,
+              "delaySec": 0,
+              "enter": "pop-in",
+              "zIndex": 12,
+              "sfxFile": "notification.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w06b-new-customer-smile.png",
+              "x": 190,
+              "y": 120,
+              "size": 360,
+              "rotate": 4,
+              "delaySec": 2.4,
+              "enter": "slide-right",
+              "zIndex": 18,
+              "sfxFile": "pop.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 2.6,
+              "durationSec": 0.45,
+              "scale": 1.26,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "spotlight-beam",
+            "xPct": 48,
+            "yPct": 48,
+            "size": 280,
+            "label": "গ্রিটিং মেসেজ",
+            "color": "#22c55e",
+            "delaySec": 0.5
+          }
+        },
+        {
+          "id": "w06-away",
+          "atSec": 6.8,
+          "endSec": 13.52,
+          "mood": "brand",
+          "transition": "whip-pan",
+          "heroStat": "02",
+          "layers": [
+            {
+              "asset": "w06c-away-night-shield.png",
+              "x": -60,
+              "y": 30,
+              "size": 520,
+              "delaySec": 0,
+              "enter": "rise-up",
+              "zIndex": 12,
+              "sfxFile": "whoosh.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w06d-opening-hours-calendar.png",
+              "x": 210,
+              "y": -180,
+              "size": 300,
+              "rotate": 6,
+              "delaySec": 2.9,
+              "enter": "drop-in",
+              "zIndex": 18,
+              "sfxFile": "click.wav",
+              "sfxVolume": 0.62
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": 8
+            },
+            {
+              "atSec": 3,
+              "durationSec": 0.45,
+              "scale": 1.28,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "callout-arrow",
+            "xPct": 58,
+            "yPct": 42,
+            "label": "অ্যাওয়ে মেসেজ",
+            "color": "#38bdf8",
+            "delaySec": 0.5
+          }
+        },
+        {
+          "id": "w06-quick-reply",
+          "atSec": 13.52,
+          "endSec": 22.84,
+          "mood": "growth",
+          "transition": "blur-swap",
+          "heroStat": "03",
+          "layers": [
+            {
+              "asset": "w06e-quick-reply-shortcut-key.png",
+              "x": -100,
+              "y": 40,
+              "size": 460,
+              "delaySec": 0,
+              "enter": "zoom-snap",
+              "zIndex": 12,
+              "sfxFile": "09-keyboard-snap.mp3",
+              "sfxVolume": 0.62
+            },
+            {
+              "asset": "w06f-rate-location-payment-bundle.png",
+              "x": 160,
+              "y": -140,
+              "size": 420,
+              "rotate": -4,
+              "delaySec": 2.2,
+              "enter": "slide-right",
+              "zIndex": 18,
+              "sfxFile": "marker-sweep.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 2.8,
+              "durationSec": 0.45,
+              "scale": 1.3,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "corner-bracket",
+            "xPct": 52,
+            "yPct": 46,
+            "size": 280,
+            "label": "কুইক রিপ্লাই",
+            "color": "#22c55e",
+            "delaySec": 0.5
+          }
+        }
+      ],
+      "data": {
+        "type": "flow",
+        "title": "৩টি ফ্রি সুবিধা",
+        "steps": []
+      }
+    },
+    {
+      "id": "wq07-scale-automation",
+      "startSec": 72.16,
+      "endSec": 80.34,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "shots": [
+        {
+          "id": "w07-official-auto",
+          "atSec": 0,
+          "endSec": 8.18,
+          "transition": "slide-snap",
+          "layers": [
+            {
+              "asset": "w07a-flood-of-chat-bubbles.png",
+              "x": -80,
+              "y": 30,
+              "size": 520,
+              "delaySec": 0,
+              "enter": "slide-left",
+              "zIndex": 12,
+              "sfxFile": "04-chat-whoosh-send.mp3",
+              "sfxVolume": 0.48
+            },
+            {
+              "asset": "w07c-official-verified-badge.png",
+              "x": 220,
+              "y": -200,
+              "size": 270,
+              "delaySec": 2.3,
+              "enter": "pop-in",
+              "zIndex": 20,
+              "sfxFile": "success.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w07b-digital-catalog-carousel.png",
+              "x": 160,
+              "y": 190,
+              "size": 360,
+              "rotate": -5,
+              "delaySec": 4.2,
+              "enter": "slide-right",
+              "zIndex": 18,
+              "sfxFile": "shutter.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 4.4,
+              "durationSec": 0.45,
+              "scale": 1.28,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "laser-scan",
+            "label": "AUTO CATALOG",
+            "color": "#22c55e",
+            "delaySec": 2.5
+          }
+        }
+      ],
+      "data": {
+        "type": "ui",
+        "uiType": "chat",
+        "title": "Official Automation"
+      }
+    },
+    {
+      "id": "wq08-human-touch-tip",
+      "startSec": 80.34,
+      "endSec": 99.64,
+      "mood": "brand",
+      "transition": "blur-in",
+      "sfx": "click",
+      "shots": [
+        {
+          "id": "w08-no-robot",
+          "atSec": 0,
+          "endSec": 5.86,
+          "mood": "problem",
+          "asset": "w08a-stiff-robot-crossed.png",
+          "transition": "flash-cut",
+          "stampLabel": "NOT ROBOTIC",
+          "sfxFile": "10-robot-glitch-buzz.mp3",
+          "sfxVolume": 0.48,
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.5,
+              "scale": 1,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 2.4,
+              "durationSec": 0.45,
+              "scale": 1.4,
+              "shake": true,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "stamp-hit",
+            "xPct": 50,
+            "yPct": 34,
+            "label": "খটমট না!",
+            "color": "#ef4444",
+            "delaySec": 0.5
+          }
+        },
+        {
+          "id": "w08-options",
+          "atSec": 5.86,
+          "endSec": 12.92,
+          "mood": "solution",
+          "asset": "w08b-friendly-option-buttons.png",
+          "transition": "whip-pan",
+          "sfxFile": "click.wav",
+          "sfxVolume": 0.62,
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": 8
+            },
+            {
+              "atSec": 3,
+              "durationSec": 0.45,
+              "scale": 1.34,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "corner-bracket",
+            "xPct": 50,
+            "yPct": 50,
+            "size": 280,
+            "label": "1 / 2 OPTION",
+            "color": "#38bdf8",
+            "delaySec": 0.5
+          }
+        },
+        {
+          "id": "w08-human-trust",
+          "atSec": 12.92,
+          "endSec": 19.3,
+          "mood": "growth",
+          "transition": "zoom-morph",
+          "layers": [
+            {
+              "asset": "w08c-human-handoff-handshake.png",
+              "x": -40,
+              "y": 40,
+              "size": 540,
+              "delaySec": 0,
+              "enter": "rise-up",
+              "zIndex": 12,
+              "sfxFile": "whoosh.wav",
+              "sfxVolume": 0.42
+            },
+            {
+              "asset": "w08d-trust-heart-shield.png",
+              "x": 210,
+              "y": -200,
+              "size": 280,
+              "rotate": 6,
+              "delaySec": 3.6,
+              "enter": "pop-in",
+              "zIndex": 18,
+              "sfxFile": "12-soft-save-sparkle.mp3",
+              "sfxVolume": 0.48
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 3.6,
+              "durationSec": 0.45,
+              "scale": 1.3,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "spotlight-beam",
+            "xPct": 50,
+            "yPct": 48,
+            "size": 290,
+            "label": "বিশ্বাস বাড়ে",
+            "color": "#22c55e",
+            "delaySec": 1
+          }
+        }
+      ],
+      "data": {
+        "type": "spotlight",
+        "title": "স্মার্ট প্রো টিপ"
+      }
+    },
+    {
+      "id": "wq09-10x-efficiency",
+      "startSec": 99.64,
+      "endSec": 105.24,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "shots": [
+        {
+          "id": "w09-10x-solo",
+          "atSec": 0,
+          "endSec": 5.6,
+          "transition": "zoom-morph",
+          "heroStat": "10x",
+          "layers": [
+            {
+              "asset": "w09a-ten-chats-grid.png",
+              "x": -60,
+              "y": -20,
+              "size": 520,
+              "delaySec": 0,
+              "enter": "zoom-snap",
+              "zIndex": 12,
+              "sfxFile": "06-stat-pop-ding.mp3",
+              "sfxVolume": 0.48
+            },
+            {
+              "asset": "w09b-solo-owner-relaxed.png",
+              "x": 190,
+              "y": 170,
+              "size": 340,
+              "rotate": 4,
+              "delaySec": 2.8,
+              "enter": "slide-right",
+              "zIndex": 18,
+              "sfxFile": "pop.wav",
+              "sfxVolume": 0.42
+            }
+          ],
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.5,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 2.6,
+              "durationSec": 0.45,
+              "scale": 1.3,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "stat-slam",
+            "xPct": 50,
+            "yPct": 42,
+            "label": "10x CHATS",
+            "color": "#22c55e",
+            "delaySec": 0.6
+          }
+        }
+      ],
+      "data": {
+        "type": "stats",
+        "title": "10x Efficiency",
+        "stats": []
+      }
+    },
+    {
+      "id": "wq10-tonight-action",
+      "startSec": 105.24,
+      "endSec": 115.18,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "notification",
+      "shots": [
+        {
+          "id": "w10-settings-on",
+          "atSec": 0,
+          "endSec": 6.12,
+          "asset": "w10a-settings-toggles-on.png",
+          "transition": "blur-swap",
+          "sfxFile": "11-toggle-switch-on.mp3",
+          "sfxVolume": 0.48,
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.55,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": -8
+            },
+            {
+              "atSec": 2.6,
+              "durationSec": 0.45,
+              "scale": 1.36,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "laser-scan",
+            "label": "TURN ON",
+            "color": "#22c55e",
+            "delaySec": 0.5
+          }
+        },
+        {
+          "id": "w10-save-share",
+          "atSec": 6.12,
+          "endSec": 9.94,
+          "mood": "brand",
+          "asset": "w10b-save-bookmark-share.png",
+          "transition": "flash-cut",
+          "sfxFile": "12-soft-save-sparkle.mp3",
+          "sfxVolume": 0.48,
+          "cameraBeats": [
+            {
+              "atSec": 0,
+              "durationSec": 0.5,
+              "scale": 0.98,
+              "rotateX": 8,
+              "rotateY": 8
+            },
+            {
+              "atSec": 1.6,
+              "durationSec": 0.45,
+              "scale": 1.34,
+              "flash": true
+            }
+          ],
+          "highlight": {
+            "kind": "callout-arrow",
+            "xPct": 50,
+            "yPct": 46,
+            "label": "SAVE & SHARE",
+            "color": "#f59e0b",
+            "delaySec": 0.4
+          }
+        }
+      ],
+      "data": {
+        "type": "cta",
+        "agencyName": "Alixia Software Agency",
+        "headline": "",
+        "subtext": "",
+        "buttonText": "Save & Share"
+      }
+    }
+  ]
+}

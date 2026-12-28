@@ -1,287 +1,1763 @@
 {
   "agencyName": "Alixia Software Agency",
-  "accentColor": "#7c3aed",
+  "accentColor": "#991b1b",
   "audioFile": "voiceover.mp3",
   "srtFile": "subtitles.srt",
   "bgMusicFile": "bg-music.mp3",
-  "bgMusicVolume": 0.08,
+  "bgMusicVolume": 0.05,
   "scenes": [
     {
-      "id": "hook-google-maps",
+      "id": "gm01-archival-hook",
       "startSec": 0,
-      "endSec": 8.3,
-      "mood": "problem",
+      "endSec": 5.16,
+      "mood": "brand",
       "transition": "scale-pop",
-      "sfx": "whoosh",
+      "sfx": "riser",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "h1-clip",
+            "kind": "clipping",
+            "text": "LOCAL SEARCH CASE",
+            "x": -165,
+            "y": -425,
+            "width": 560,
+            "height": 155,
+            "rotate": -3.2,
+            "tape": true,
+            "zIndex": 14,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "h1-map",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-01-map-search.jpg",
+            "x": 20,
+            "y": -20,
+            "width": 790,
+            "height": 610,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 6,
+              "duration": 20
+            }
+          },
+          {
+            "id": "h1-route",
+            "kind": "route",
+            "x": 20,
+            "y": -20,
+            "width": 720,
+            "height": 520,
+            "accentColor": "#991b1b",
+            "zIndex": 24,
+            "points": [
+              {
+                "x": -240,
+                "y": 150
+              },
+              {
+                "x": -110,
+                "y": 40
+              },
+              {
+                "x": 40,
+                "y": 80
+              },
+              {
+                "x": 185,
+                "y": -120
+              }
+            ],
+            "enter": {
+              "type": "fade",
+              "startFrame": 22,
+              "duration": 48
+            }
+          },
+          {
+            "id": "h1-stamp",
+            "kind": "stamp",
+            "text": "TOP 3?",
+            "x": 175,
+            "y": 385,
+            "width": 420,
+            "height": 140,
+            "rotate": -6.5,
+            "accentColor": "#991b1b",
+            "zIndex": 28,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 68,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": [
+          {
+            "type": "focus-zoom",
+            "startFrame": 0,
+            "duration": 75,
+            "from": 1,
+            "to": 1.15,
+            "focusX": -100,
+            "focusY": -180
+          },
+          {
+            "type": "focus-zoom",
+            "startFrame": 76,
+            "duration": 78,
+            "from": 1,
+            "to": 1.1,
+            "focusX": 110,
+            "focusY": 200
+          }
+        ]
+      },
       "data": {
         "type": "hook",
-        "badge": "Local SEO",
-        "headline": "Google Maps-এ আপনার দোকান কি Top 3?",
-        "highlightWord": "Top",
-        "subtext": "সার্চ করলে কি আপনার বিজনেস দেখা যায়?",
-        "illustration": "seo-radar"
+        "headline": "Google Maps Top 3-তে আছেন কি?"
       }
     },
     {
-      "id": "problem-competitor",
-      "startSec": 8.3,
-      "endSec": 21.9,
+      "id": "gm02-string-top3",
+      "startSec": 5.16,
+      "endSec": 8.5,
+      "mood": "brand",
+      "transition": "slide-left",
+      "sfx": "paper-flip",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "n2-map",
+            "kind": "map",
+            "text": "LOCAL GRID",
+            "x": 0,
+            "y": -30,
+            "width": 840,
+            "height": 780,
+            "rotate": -1.4,
+            "tape": true,
+            "zIndex": 14,
+            "enter": {
+              "type": "clipping-reveal",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "n2-net",
+            "kind": "string-network",
+            "x": 0,
+            "y": -30,
+            "width": 780,
+            "height": 680,
+            "zIndex": 24,
+            "pins": [
+              {
+                "x": -210,
+                "y": -190
+              },
+              {
+                "x": 200,
+                "y": -120
+              },
+              {
+                "x": -40,
+                "y": 120
+              },
+              {
+                "x": 185,
+                "y": 210
+              }
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "enter": {
+              "type": "fade",
+              "startFrame": 12,
+              "duration": 46
+            }
+          },
+          {
+            "id": "n2-lbl",
+            "kind": "note",
+            "text": "আপনার দোকান কি TOP 3-তে?",
+            "x": 0,
+            "y": 415,
+            "width": 780,
+            "height": 145,
+            "rotate": 1.6,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 26,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 32,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "pan-right",
+          "startFrame": 0,
+          "duration": 100,
+          "from": -20,
+          "to": 16
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Top 3-তে দেখায় কি?"
+      }
+    },
+    {
+      "id": "gm03-missing-stamp",
+      "startSec": 8.5,
+      "endSec": 11.7,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "m3-doc",
+            "kind": "document",
+            "text": "CASE FILE",
+            "subtext": "যদি দেখা না যায়...",
+            "x": 0,
+            "y": 0,
+            "width": 820,
+            "height": 540,
+            "rotate": 1.4,
+            "tape": true,
+            "zIndex": 15,
+            "enter": {
+              "type": "zoom-snap",
+              "startFrame": 0,
+              "duration": 14
+            }
+          },
+          {
+            "id": "m3-comp",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-02-competitor-route.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 840,
+            "height": 640,
+            "rotate": -1.6,
+            "tape": true,
+            "zIndex": 20
+          },
+          {
+            "id": "m3-stamp",
+            "kind": "stamp",
+            "text": "MISSING",
+            "x": 60,
+            "y": 40,
+            "width": 520,
+            "height": 165,
+            "rotate": -12,
+            "accentColor": "#991b1b",
+            "zIndex": 30,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 48,
+              "duration": 12
+            }
+          }
+        ],
+        "transforms": [
+          {
+            "type": "tear-reveal",
+            "fromTarget": "m3-doc",
+            "toTarget": "m3-comp",
+            "alignMode": "match-center",
+            "layering": "to-on-top",
+            "startFrame": 26,
+            "duration": 18
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 96,
+          "from": 1,
+          "to": 1.1
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "যদি না দেখা যায়?"
+      }
+    },
+    {
+      "id": "gm04-competitor-route",
+      "startSec": 11.7,
+      "endSec": 17.58,
       "mood": "problem",
       "transition": "slide-up",
-      "sfx": "pop",
+      "sfx": "slide-whoosh",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "c4-clip",
+            "kind": "clipping",
+            "text": "প্রতিদিন নতুন Customer",
+            "x": -165,
+            "y": -390,
+            "width": 540,
+            "height": 165,
+            "rotate": -3.2,
+            "tape": true,
+            "zIndex": 14,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "c4-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-02-competitor-route.jpg",
+            "x": 60,
+            "y": -10,
+            "width": 740,
+            "height": 540,
+            "rotate": 2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 10,
+              "duration": 18
+            }
+          },
+          {
+            "id": "c4-route",
+            "kind": "route",
+            "x": 60,
+            "y": -10,
+            "width": 680,
+            "height": 480,
+            "accentColor": "#991b1b",
+            "zIndex": 24,
+            "points": [
+              {
+                "x": -240,
+                "y": 120
+              },
+              {
+                "x": -40,
+                "y": -20
+              },
+              {
+                "x": 220,
+                "y": -140
+              }
+            ],
+            "enter": {
+              "type": "fade",
+              "startFrame": 34,
+              "duration": 40
+            }
+          },
+          {
+            "id": "c4-note",
+            "kind": "note",
+            "text": "সোজা Competitor-এ চলে যাচ্ছে!",
+            "x": -95,
+            "y": 390,
+            "width": 650,
+            "height": 155,
+            "rotate": -1.8,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 26,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 58,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": [
+          {
+            "type": "focus-zoom",
+            "startFrame": 0,
+            "duration": 65,
+            "from": 1,
+            "to": 1.2,
+            "focusX": -140,
+            "focusY": -310
+          },
+          {
+            "type": "focus-zoom",
+            "startFrame": 66,
+            "duration": 105,
+            "from": 1,
+            "to": 1.12,
+            "focusX": 90,
+            "focusY": 160
+          }
+        ]
+      },
       "data": {
-        "type": "comparison",
-        "title": "Top 3-এ না থাকলে কী হচ্ছে?",
-        "left": {
-          "title": "Top 3-এ না থাকা",
-          "badge": "Missed Leads",
-          "accent": "red",
-          "icon": "x",
-          "points": [
-            "নতুন কাস্টমাররা আপনাকে পাচ্ছেন না",
-            "কাজ চলে যাচ্ছে কম্পিটিটরের কাছে",
-            "কল ও ডিরেকশন রিকোয়েস্ট কম"
-          ]
-        },
-        "right": {
-          "title": "Top 3 Results",
-          "badge": "78% Calls",
-          "accent": "green",
-          "icon": "check",
-          "points": [
-            "প্রথম ৩টি রেজাল্টেই বেশিরভাগ কল যায়",
-            "কোনো Paid Ads ছাড়াই কাস্টমার",
-            "বিশ্বাস ও সেলস দ্রুত বাড়ে"
-          ]
-        }
+        "type": "spotlight",
+        "title": "Customer যাচ্ছে Competitor-এ!"
       }
     },
     {
-      "id": "solution-intro",
-      "startSec": 21.9,
+      "id": "gm05-unit-grid-calls",
+      "startSec": 17.58,
+      "endSec": 22.24,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "u5-grid",
+            "kind": "unit-grid",
+            "text": "বেশিরভাগ কল → TOP 3",
+            "x": 0,
+            "y": -255,
+            "width": 840,
+            "height": 410,
+            "rotate": -1.4,
+            "totalUnits": 40,
+            "activeUnits": 31,
+            "gridCols": 10,
+            "accentColor": "#991b1b",
+            "zIndex": 22,
+            "enter": {
+              "type": "fade",
+              "startFrame": 0,
+              "duration": 44
+            }
+          },
+          {
+            "id": "u5-phone",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-03-top3-phone.jpg",
+            "x": 75,
+            "y": 245,
+            "width": 720,
+            "height": 490,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 16,
+              "duration": 18
+            }
+          }
+        ],
+        "camera": {
+          "type": "parallax-drift",
+          "startFrame": 0,
+          "duration": 140,
+          "from": -12,
+          "to": 12
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "বেশিরভাগ কল যায় Top 3-তেই!"
+      }
+    },
+    {
+      "id": "gm06-noads-stamp",
+      "startSec": 22.24,
+      "endSec": 27.94,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "a6-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-04-no-ads-roadmap.jpg",
+            "x": 155,
+            "y": 0,
+            "width": 600,
+            "height": 760,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 20
+            }
+          },
+          {
+            "id": "a6-stamp",
+            "kind": "stamp",
+            "text": "NO ADS",
+            "x": -215,
+            "y": -220,
+            "width": 390,
+            "height": 150,
+            "rotate": -8,
+            "accentColor": "#166534",
+            "zIndex": 26,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 18,
+              "duration": 14
+            }
+          },
+          {
+            "id": "a6-n1",
+            "kind": "note",
+            "text": "₹০ খরচ\n100% Organic",
+            "x": -245,
+            "y": 110,
+            "width": 370,
+            "height": 220,
+            "rotate": 2.2,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 42,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 171,
+          "from": 1,
+          "to": 1.12,
+          "focusX": 110,
+          "focusY": -20
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "কোনো Paid Ads ছাড়াই Top 3!"
+      }
+    },
+    {
+      "id": "gm07-4ways-network",
+      "startSec": 27.94,
       "endSec": 33.58,
       "mood": "solution",
       "transition": "blur-in",
-      "sfx": "notification",
+      "sfx": "marker-sweep",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "g7-net",
+            "kind": "string-network",
+            "x": 0,
+            "y": 20,
+            "width": 820,
+            "height": 760,
+            "zIndex": 28,
+            "accentColor": "#991b1b",
+            "pins": [
+              {
+                "x": -220,
+                "y": -200
+              },
+              {
+                "x": 220,
+                "y": -180
+              },
+              {
+                "x": -210,
+                "y": 205
+              },
+              {
+                "x": 225,
+                "y": 220
+              }
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "enter": {
+              "type": "fade",
+              "startFrame": 52,
+              "duration": 42
+            }
+          },
+          {
+            "id": "g7-1",
+            "kind": "note",
+            "text": "০১\nPrimary Category",
+            "x": -220,
+            "y": -200,
+            "width": 390,
+            "height": 280,
+            "rotate": -2,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 0,
+              "duration": 14
+            }
+          },
+          {
+            "id": "g7-2",
+            "kind": "note",
+            "text": "০২\nReal Photos",
+            "x": 220,
+            "y": -180,
+            "width": 390,
+            "height": 280,
+            "rotate": 2,
+            "bgColor": "#efe6cf",
+            "tape": true,
+            "zIndex": 19,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 16,
+              "duration": 14
+            }
+          },
+          {
+            "id": "g7-3",
+            "kind": "note",
+            "text": "০৩\nReviews & Reply",
+            "x": -210,
+            "y": 205,
+            "width": 390,
+            "height": 280,
+            "rotate": 1.8,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 32,
+              "duration": 14
+            }
+          },
+          {
+            "id": "g7-4",
+            "kind": "note",
+            "text": "০৪\nExact NAP",
+            "x": 225,
+            "y": 220,
+            "width": 390,
+            "height": 280,
+            "rotate": -1.8,
+            "bgColor": "#efe6cf",
+            "tape": true,
+            "zIndex": 21,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 48,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "pull-out",
+          "startFrame": 0,
+          "duration": 169,
+          "from": 1.12,
+          "to": 1
+        }
+      },
       "data": {
         "type": "spotlight",
-        "badge": "Organic Growth",
-        "title": "Paid Ads ছাড়াই ৪টি বাস্তব উপায়",
-        "subtitle": "আজই নিজেই শুরু করতে পারবেন",
-        "beats": [
-          {
-            "offsetSec": 0,
-            "durationSec": 5.8,
-            "illustration": "search-to-profile",
-            "variant": "borderless",
-            "label": "Organic Top 3 Strategy"
-          },
-          {
-            "offsetSec": 5.8,
-            "durationSec": 5.9,
-            "diagram": {
-              "layout": "stack",
-              "nodes": [
-                { "label": "#1 Primary Category", "icon": "lucide:tag", "color": "#7c3aed" },
-                { "label": "#2 Photos & Posts", "icon": "lucide:image", "color": "#ec4899" },
-                { "label": "#3 Reviews & Reply", "icon": "lucide:message-circle", "color": "#f59e0b" },
-                { "label": "#4 NAP Consistency", "icon": "lucide:check-circle-2", "color": "#10b981" }
-              ]
-            },
-            "variant": "borderless",
-            "sfx": "pop"
-          }
-        ]
+        "title": "৪টি বাস্তব উপায়"
       }
     },
     {
-      "id": "tip-1-category",
+      "id": "gm08-way1-peel",
       "startSec": 33.58,
-      "endSec": 50.74,
-      "mood": "solution",
-      "transition": "slide-left",
-      "sfx": "click",
-      "data": {
-        "type": "ui",
-        "uiType": "crm",
-        "header": "#1 Primary Category সঠিক রাখুন",
-        "badge": "Google Profile",
-        "rows": [
-          {
-            "name": "Beauty Salon",
-            "detail": "মূল কাজ অনুযায়ী সঠিক Category",
-            "status": "Draft",
-            "nextStatus": "Selected ✓"
-          },
-          {
-            "name": "Dental Clinic",
-            "detail": "একসাথে অনেক ভুল Category নয়",
-            "status": "Draft",
-            "nextStatus": "Selected ✓"
-          },
-          {
-            "name": "Interior Designer",
-            "detail": "নির্দিষ্ট Primary Category সেট করুন",
-            "status": "Pending",
-            "nextStatus": "Active ✓"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tip-2-photos",
-      "startSec": 50.74,
-      "endSec": 67.34,
+      "endSec": 36.86,
       "mood": "solution",
       "transition": "slide-up",
-      "sfx": "pop",
-      "data": {
-        "type": "flow",
-        "title": "#2 নিয়মিত আসল ছবি ও আপডেট দিন",
-        "subtitle": "সপ্তাহে অন্তত ২ বার আপলোড করুন",
-        "steps": [
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
           {
-            "label": "কাজের আসল ছবি",
-            "description": "Real Work Photos — Profile active থাকে",
-            "icon": "sparkles"
+            "id": "w8-num",
+            "kind": "note",
+            "text": "উপায় #০১\nPrimary Category",
+            "x": 0,
+            "y": 0,
+            "width": 780,
+            "height": 360,
+            "rotate": -2,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "zoom-snap",
+              "startFrame": 0,
+              "duration": 12
+            }
           },
           {
-            "label": "অফিসের বাইরের সাইনবোর্ড",
-            "description": "Storefront Photo — কাস্টমার সহজে চিনবে",
-            "icon": "globe"
-          },
-          {
-            "label": "ছোট ছোট অফার পোস্ট",
-            "description": "Weekly Updates — Google বেশি পছন্দ করে",
-            "icon": "trendingUp"
+            "id": "w8-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-05-category-drawer.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 840,
+            "height": 690,
+            "rotate": 1.2,
+            "tape": true,
+            "zIndex": 22
           }
-        ]
+        ],
+        "transforms": [
+          {
+            "type": "peel-swap",
+            "fromTarget": "w8-num",
+            "toTarget": "w8-img",
+            "alignMode": "match-center",
+            "layering": "from-on-top-peel",
+            "startFrame": 32,
+            "duration": 18
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 98,
+          "from": 1,
+          "to": 1.08
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "উপায় #১: Primary Category"
       }
     },
     {
-      "id": "tip-3-reviews",
-      "startSec": 67.34,
-      "endSec": 84.7,
-      "mood": "brand",
+      "id": "gm09-way1-mistake",
+      "startSec": 36.86,
+      "endSec": 42.56,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "m9-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-14-wrong-categories-clutter.png",
+            "x": 40,
+            "y": 10,
+            "width": 770,
+            "height": 590,
+            "rotate": 2,
+            "tape": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "m9-stamp",
+            "kind": "stamp",
+            "text": "AVOID",
+            "x": -135,
+            "y": -330,
+            "width": 420,
+            "height": 145,
+            "rotate": -10,
+            "accentColor": "#991b1b",
+            "zIndex": 26,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 20,
+              "duration": 12
+            }
+          },
+          {
+            "id": "m9-b",
+            "kind": "clipping",
+            "text": "একসাথে অনেক ভুল Category দেবেন না",
+            "x": 75,
+            "y": 390,
+            "width": 690,
+            "height": 155,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "clipping-reveal",
+              "startFrame": 42,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 18,
+          "duration": 115,
+          "from": 1,
+          "to": 1.15,
+          "focusX": 60,
+          "focusY": 160
+        },
+        "marks": [
+          {
+            "type": "cross-out",
+            "target": "m9-img",
+            "startFrame": 58,
+            "duration": 20,
+            "color": "#991b1b"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "ভুল Category দেবেন না"
+      }
+    },
+    {
+      "id": "gm10-way1-tabs",
+      "startSec": 42.56,
+      "endSec": 50.74,
+      "mood": "growth",
       "transition": "blur-in",
-      "sfx": "notification",
-      "data": {
-        "type": "ui",
-        "uiType": "chat",
-        "header": "#3 Review ও Reply-এর খেলা",
-        "badge": "5.0 ★",
-        "device": "phone",
-        "messages": [
+      "sfx": "shutter",
+      "motionSequence": {
+        "composition": [
           {
-            "sender": "customer",
-            "text": "★★★★★ দারুণ সার্ভিস, ব্যবহারও খুব ভালো!"
+            "id": "t10-salon",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-11-salon-cutout.png",
+            "x": -205,
+            "y": -275,
+            "width": 430,
+            "height": 390,
+            "rotate": -2.4,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 22,
+              "duration": 14
+            }
           },
           {
-            "sender": "bot",
-            "text": "ধন্যবাদ! Salt Lake-এর সেরা Salon service দিতে পেরে আমরা খুশি।"
+            "id": "t10-dental",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-12-dental-clinic.png",
+            "x": 205,
+            "y": -20,
+            "width": 430,
+            "height": 390,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 62,
+              "duration": 14
+            }
           },
           {
-            "sender": "bot",
-            "text": "Algorithm Match: 96% ✓ (এলাকার নাম + কাজের নাম)"
+            "id": "t10-interior",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-13-interior-designer.png",
+            "x": -165,
+            "y": 270,
+            "width": 460,
+            "height": 390,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 108,
+              "duration": 14
+            }
+          },
+          {
+            "id": "t10-lbl",
+            "kind": "stamp",
+            "text": "EXACT TYPE",
+            "x": 235,
+            "y": 365,
+            "width": 350,
+            "height": 120,
+            "rotate": 6,
+            "accentColor": "#166534",
+            "zIndex": 28,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 140,
+              "duration": 14
+            }
           }
-        ]
+        ],
+        "camera": {
+          "type": "pan-right",
+          "startFrame": 0,
+          "duration": 245,
+          "from": -18,
+          "to": 18
+        },
+        "marks": []
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Salon • Dental • Interior"
       }
     },
     {
-      "id": "tip-4-nap",
-      "startSec": 84.7,
-      "endSec": 97.1,
+      "id": "gm11-way2-photos",
+      "startSec": 50.74,
+      "endSec": 54.7,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "shutter",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "p11-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-06-real-photos.jpg",
+            "x": 0,
+            "y": -20,
+            "width": 880,
+            "height": 740,
+            "rotate": -1.4,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "p11-tag",
+            "kind": "stamp",
+            "text": "STEP 02",
+            "x": -195,
+            "y": -395,
+            "width": 380,
+            "height": 135,
+            "rotate": -6,
+            "accentColor": "#991b1b",
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 14,
+              "duration": 12
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 119,
+          "from": 1,
+          "to": 1.15,
+          "focusX": 0,
+          "focusY": -20
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "উপায় #২: আসল ছবি আপলোড"
+      }
+    },
+    {
+      "id": "gm12-way2-active",
+      "startSec": 54.7,
+      "endSec": 59.4,
       "mood": "growth",
       "transition": "slide-left",
-      "sfx": "success",
-      "data": {
-        "type": "flow",
-        "title": "#4 নাম, ঠিকানা ও নম্বর এক রাখুন",
-        "subtitle": "বানান ও নম্বর যেন হুবহু এক থাকে",
-        "steps": [
+      "sfx": "tape-stick",
+      "motionSequence": {
+        "composition": [
           {
-            "label": "Website",
-            "description": "Alixia Salon · +91 98XXX XXXXX",
-            "icon": "globe"
+            "id": "a12-doc",
+            "kind": "document",
+            "text": "ACTIVE PROFILE",
+            "subtext": "Google বেশি পছন্দ করে",
+            "x": 145,
+            "y": -320,
+            "width": 560,
+            "height": 220,
+            "rotate": 2.5,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "clipping-reveal",
+              "startFrame": 0,
+              "duration": 16
+            }
           },
           {
-            "label": "Facebook Page",
-            "description": "Alixia Salon · +91 98XXX XXXXX",
-            "icon": "users"
+            "id": "a12-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-06-real-photos.jpg",
+            "x": -95,
+            "y": 125,
+            "width": 700,
+            "height": 560,
+            "rotate": -2.2,
+            "tape": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 10,
+              "duration": 16
+            }
           },
           {
-            "label": "Google Profile",
-            "description": "100% Exact Match ✓",
-            "icon": "check"
+            "id": "a12-stamp",
+            "kind": "stamp",
+            "text": "VERIFIED",
+            "x": 195,
+            "y": 390,
+            "width": 410,
+            "height": 130,
+            "rotate": -8,
+            "accentColor": "#166534",
+            "zIndex": 28,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 48,
+              "duration": 12
+            }
+          }
+        ],
+        "camera": [
+          {
+            "type": "focus-zoom",
+            "startFrame": 0,
+            "duration": 60,
+            "from": 1,
+            "to": 1.18,
+            "focusX": 110,
+            "focusY": -250
+          },
+          {
+            "type": "focus-zoom",
+            "startFrame": 62,
+            "duration": 75,
+            "from": 1,
+            "to": 1.12,
+            "focusX": -80,
+            "focusY": 110
           }
         ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Active Profile পছন্দ করে Google"
       }
     },
     {
-      "id": "result-growth",
-      "startSec": 97.1,
+      "id": "gm13-way2-twice",
+      "startSec": 59.4,
+      "endSec": 67.34,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "paper-flip",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "t13-top",
+            "kind": "clipping",
+            "text": "সপ্তাহে অন্তত ২ বার আপলোড",
+            "x": -120,
+            "y": -440,
+            "width": 610,
+            "height": 135,
+            "rotate": -2,
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 0,
+              "duration": 14
+            }
+          },
+          {
+            "id": "t13-shop",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-15-shop-exterior-polaroid.png",
+            "x": -185,
+            "y": -120,
+            "width": 470,
+            "height": 370,
+            "rotate": -2.4,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 42,
+              "duration": 16
+            }
+          },
+          {
+            "id": "t13-sign",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-16-office-signboard.png",
+            "x": 195,
+            "y": 60,
+            "width": 460,
+            "height": 370,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 86,
+              "duration": 16
+            }
+          },
+          {
+            "id": "t13-offer",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-17-offer-post-tag.png",
+            "x": -135,
+            "y": 345,
+            "width": 430,
+            "height": 340,
+            "rotate": -1.6,
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 130,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "parallax-drift",
+          "startFrame": 0,
+          "duration": 238,
+          "from": -10,
+          "to": 10
+        },
+        "marks": [
+          {
+            "type": "red-circle",
+            "target": "t13-sign",
+            "startFrame": 112,
+            "duration": 18,
+            "color": "#166534"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "সপ্তাহে ২ বার আপলোড"
+      }
+    },
+    {
+      "id": "gm14-way3-reviews",
+      "startSec": 67.34,
+      "endSec": 72.52,
+      "mood": "solution",
+      "transition": "blur-in",
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "r14-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-18-five-star-cutout.png",
+            "x": 0,
+            "y": 0,
+            "width": 860,
+            "height": 670,
+            "rotate": 1.2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "r14-stamp",
+            "kind": "stamp",
+            "text": "NOT ENOUGH",
+            "x": 100,
+            "y": 390,
+            "width": 540,
+            "height": 150,
+            "rotate": -6,
+            "accentColor": "#991b1b",
+            "zIndex": 26,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 56,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 155,
+          "from": 1,
+          "to": 1.14,
+          "focusX": 60,
+          "focusY": 160
+        },
+        "marks": [
+          {
+            "type": "red-circle",
+            "target": "r14-img",
+            "startFrame": 34,
+            "duration": 20,
+            "color": "#991b1b"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "শুধু 5★ যথেষ্ট নয়!"
+      }
+    },
+    {
+      "id": "gm15-way3-reply",
+      "startSec": 72.52,
+      "endSec": 80.1,
+      "mood": "growth",
+      "transition": "slide-left",
+      "sfx": "marker-sweep",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "y15-type",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-19-typing-reply-card.png",
+            "x": 135,
+            "y": -120,
+            "width": 590,
+            "height": 470,
+            "rotate": 2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "y15-pin",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-20-area-location-pin.png",
+            "x": -175,
+            "y": 240,
+            "width": 480,
+            "height": 430,
+            "rotate": -2.6,
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 86,
+              "duration": 16
+            }
+          },
+          {
+            "id": "y15-lbl",
+            "kind": "note",
+            "text": "এলাকার নাম\n+ কাজের নাম",
+            "x": 215,
+            "y": 325,
+            "width": 380,
+            "height": 175,
+            "rotate": 1.8,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 26,
+            "enter": {
+              "type": "clipping-reveal",
+              "startFrame": 112,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "pan-left",
+          "startFrame": 0,
+          "duration": 227,
+          "from": 16,
+          "to": -16
+        },
+        "marks": [
+          {
+            "type": "underline",
+            "target": "y15-lbl",
+            "startFrame": 136,
+            "duration": 18,
+            "color": "#166534"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Reply-তে এলাকা ও কাজের নাম"
+      }
+    },
+    {
+      "id": "gm16-way3-signal",
+      "startSec": 80.1,
+      "endSec": 84.7,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "click",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s16-doc",
+            "kind": "document",
+            "text": "LOCAL SIGNAL ↑",
+            "subtext": "Google চিনবে আপনি সেরা",
+            "x": -90,
+            "y": -240,
+            "width": 690,
+            "height": 260,
+            "rotate": -2,
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "s16-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-07-reviews-reply.jpg",
+            "x": 85,
+            "y": 195,
+            "width": 700,
+            "height": 500,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "zoom-snap",
+              "startFrame": 14,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 138,
+          "from": 1,
+          "to": 1.08
+        },
+        "marks": [
+          {
+            "type": "red-arrow",
+            "target": "s16-doc",
+            "startFrame": 36,
+            "duration": 18,
+            "color": "#166534"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Google বুঝতে পারে আপনি সেরা!"
+      }
+    },
+    {
+      "id": "gm17-way4-nap",
+      "startSec": 84.7,
+      "endSec": 89.72,
+      "mood": "solution",
+      "transition": "slide-up",
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "n17-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-08-nap-stamp.jpg",
+            "x": -60,
+            "y": 40,
+            "width": 800,
+            "height": 670,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "n17-stamp",
+            "kind": "stamp",
+            "text": "EXACT NAP",
+            "x": 165,
+            "y": -365,
+            "width": 470,
+            "height": 150,
+            "rotate": 7,
+            "accentColor": "#991b1b",
+            "zIndex": 26,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 16,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 151,
+          "from": 1,
+          "to": 1.14,
+          "focusX": -60,
+          "focusY": 40
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "উপায় #৪: NAP Consistency"
+      }
+    },
+    {
+      "id": "gm18-way4-match",
+      "startSec": 89.72,
+      "endSec": 97.5,
+      "mood": "growth",
+      "transition": "blur-in",
+      "sfx": "tape-stick",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "m18-web",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-21-website-laptop.png",
+            "x": -205,
+            "y": -230,
+            "width": 430,
+            "height": 350,
+            "rotate": -2.2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 8,
+              "duration": 14
+            }
+          },
+          {
+            "id": "m18-fb",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-22-facebook-phone.png",
+            "x": 210,
+            "y": -195,
+            "width": 410,
+            "height": 370,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 34,
+              "duration": 14
+            }
+          },
+          {
+            "id": "m18-net",
+            "kind": "string-network",
+            "x": 0,
+            "y": 20,
+            "width": 760,
+            "height": 560,
+            "accentColor": "#166534",
+            "zIndex": 28,
+            "pins": [
+              {
+                "x": -205,
+                "y": -220
+              },
+              {
+                "x": 210,
+                "y": -195
+              },
+              {
+                "x": 0,
+                "y": 210
+              }
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "enter": {
+              "type": "fade",
+              "startFrame": 78,
+              "duration": 40
+            }
+          },
+          {
+            "id": "m18-seal",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-24-consistent-nap-seal.png",
+            "x": 0,
+            "y": 265,
+            "width": 590,
+            "height": 420,
+            "rotate": -0.8,
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 62,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "pull-out",
+          "startFrame": 0,
+          "duration": 233,
+          "from": 1.09,
+          "to": 1
+        },
+        "marks": []
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "সব জায়গায় হুবহু এক বানান ও নম্বর"
+      }
+    },
+    {
+      "id": "gm19-growth-zoom",
+      "startSec": 97.5,
       "endSec": 105.26,
       "mood": "growth",
       "transition": "scale-pop",
-      "sfx": "whoosh",
-      "data": {
-        "type": "stats",
-        "title": "কয়েক সপ্তাহেই বাড়বে Call ও Direction!",
-        "subtitle": "একটু ধৈর্য ধরে এই ৪টি কাজ করুন",
-        "stats": [
+      "sfx": "success",
+      "motionSequence": {
+        "composition": [
           {
-            "value": "3x",
-            "label": "বেশি Profile Visits & Calls",
-            "delta": "+210%",
-            "icon": "trendingUp"
+            "id": "g19-chart",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-09-growth-calls.jpg",
+            "x": -105,
+            "y": -150,
+            "width": 650,
+            "height": 510,
+            "rotate": -1.6,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "zoom-snap",
+              "startFrame": 0,
+              "duration": 16
+            }
           },
           {
-            "value": "100%",
-            "label": "Organic — কোনো Paid Ads নয়",
-            "delta": "Free",
-            "icon": "check"
+            "id": "g19-comp",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-23-direction-compass.png",
+            "x": 185,
+            "y": 225,
+            "width": 470,
+            "height": 430,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 62,
+              "duration": 16
+            }
+          },
+          {
+            "id": "g19-stamp",
+            "kind": "stamp",
+            "text": "CALLS UP ↑",
+            "x": -165,
+            "y": 375,
+            "width": 450,
+            "height": 140,
+            "rotate": -6,
+            "accentColor": "#166534",
+            "zIndex": 28,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 96,
+              "duration": 14
+            }
           }
         ],
-        "chartBars": [
-          { "label": "Phone Calls ↑", "percent": 88 },
-          { "label": "Direction Requests ↑", "percent": 84 }
-        ]
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 233,
+          "from": 1,
+          "to": 1.14,
+          "focusX": 60,
+          "focusY": 160
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "কল ও ডিরেকশন বাড়বে!"
       }
     },
     {
-      "id": "save-cta",
+      "id": "gm20-save-asym",
       "startSec": 105.26,
       "endSec": 109.74,
       "mood": "brand",
-      "transition": "blur-in",
-      "sfx": "click",
-      "data": {
-        "type": "mockup",
-        "title": "ভিডিওটা Save করে রাখুন!",
-        "device": "phone",
-        "urlOrHeader": "Google Maps Checklist",
-        "headline": "সেটআপের সময় দেখে মিলিয়ে নিন",
-        "metricBadge": "4-Step Guide",
-        "bullets": [
-          "#1 Primary Category সঠিক রাখা",
-          "#2 সপ্তাহে ২ বার ছবি ও আপডেট",
-          "#3 এলাকার নামসহ Review Reply",
-          "#4 Website, FB ও Google-এ একই ঠিকানা"
+      "transition": "slide-left",
+      "sfx": "paper-flip",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "b20-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/gm-10-save-blueprint.jpg",
+            "x": -135,
+            "y": 0,
+            "width": 620,
+            "height": 740,
+            "rotate": -2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "b20-note",
+            "kind": "note",
+            "text": "ভিডিওটা\nSave\nকরে রাখুন!",
+            "x": 255,
+            "y": 40,
+            "width": 350,
+            "height": 340,
+            "rotate": 2.8,
+            "bgColor": "#f6eedb",
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 18,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "pull-out",
+          "startFrame": 0,
+          "duration": 134,
+          "from": 1.09,
+          "to": 1
+        },
+        "marks": [
+          {
+            "type": "underline",
+            "target": "b20-note",
+            "startFrame": 42,
+            "duration": 18,
+            "color": "#991b1b"
+          }
         ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "ভিডিওটা Save করুন!"
       }
     },
     {
-      "id": "follow-cta",
+      "id": "gm21-cta",
       "startSec": 109.74,
-      "endSec": 115.0,
+      "endSec": 115,
       "mood": "brand",
       "transition": "scale-pop",
       "sfx": "success",
       "data": {
         "type": "cta",
         "agencyName": "Alixia Software Agency",
-        "headline": "এমন বাস্তব আইডিয়া পেতে Follow করুন!",
-        "subtext": "ছোট ও মাঝারি বিজনেস বড় করার সহজ গাইড ও সিস্টেম।",
+        "headline": "বিজনেস বড় করার বাস্তব আইডিয়া!",
+        "subtext": "নিয়মিত টিপস পেতে পেজটা ফলো করে সাথে থাকুন।",
         "buttonText": "Follow করুন",
         "handle": "Alixia Software Agency"
       }

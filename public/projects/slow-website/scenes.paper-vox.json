@@ -1,0 +1,987 @@
+{
+  "agencyName": "Alixia Software Agency",
+  "accentColor": "#fde047",
+  "audioFile": "voiceover.mp3",
+  "srtFile": "subtitles.srt",
+  "bgMusicFile": "bg-music.mp3",
+  "bgMusicVolume": 0.16,
+  "scenes": [
+    {
+      "id": "sw01-sweet-shop-hook",
+      "startSec": 0,
+      "endSec": 5.24,
+      "mood": "brand",
+      "transition": "slide-left",
+      "sfx": "paper-flip",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s1-dada",
+            "kind": "image",
+            "src": "asset:paper-vox/01-dada-listener.png",
+            "x": -220,
+            "y": -60,
+            "width": 440,
+            "height": 440,
+            "rotate": -2.2,
+            "tape": true,
+            "zIndex": 14,
+            "enter": { "type": "peel-in", "startFrame": 6, "duration": 16 }
+          },
+          {
+            "id": "s1-lane",
+            "kind": "image",
+            "src": "asset:paper-vox/02-neighborhood-street.png",
+            "x": 220,
+            "y": -260,
+            "width": 430,
+            "height": 330,
+            "rotate": 2.1,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "clipping-reveal", "startFrame": 84, "duration": 14 }
+          },
+          {
+            "id": "s1-sweet",
+            "kind": "image",
+            "src": "asset:paper-vox/03-sweet-shop.png",
+            "x": 140,
+            "y": 210,
+            "width": 520,
+            "height": 390,
+            "rotate": -1.4,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "slide-card", "startFrame": 109, "duration": 16 }
+          },
+          {
+            "id": "s1-note",
+            "kind": "note",
+            "text": "পাড়ার সেরা\nমিষ্টির দোকান",
+            "x": -240,
+            "y": 330,
+            "width": 320,
+            "height": 170,
+            "rotate": 2.5,
+            "bgColor": "#fde047",
+            "tape": true,
+            "zIndex": 26,
+            "enter": { "type": "stamp-drop", "startFrame": 115, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "pan-right", "startFrame": 0, "duration": 157, "from": 1, "to": 1.07 },
+        "marks": [
+          { "type": "red-circle", "target": "s1-sweet", "startFrame": 128, "duration": 18, "color": "#b91c1c" }
+        ]
+      },
+      "data": { "type": "hook", "headline": "পাড়ার সেরা মিষ্টির দোকান" }
+    },
+    {
+      "id": "sw02-shutter-stuck",
+      "startSec": 5.24,
+      "endSec": 10.12,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s2-shutter",
+            "kind": "image",
+            "src": "asset:paper-vox/04-jammed-shutter.png",
+            "x": -90,
+            "y": -250,
+            "width": 560,
+            "height": 420,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 16,
+            "enter": { "type": "paper-tear", "startFrame": 14, "duration": 16 }
+          },
+          {
+            "id": "s2-clock",
+            "kind": "image",
+            "src": "asset:paper-vox/05-ten-sec-stopwatch.png",
+            "x": 270,
+            "y": -30,
+            "width": 310,
+            "height": 310,
+            "rotate": 2.8,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "zoom-snap", "startFrame": 38, "duration": 14 }
+          },
+          {
+            "id": "s2-lock",
+            "kind": "image",
+            "src": "asset:paper-vox/06-half-open-lock.png",
+            "x": -220,
+            "y": 190,
+            "width": 360,
+            "height": 360,
+            "rotate": -2.6,
+            "tape": true,
+            "zIndex": 20,
+            "enter": { "type": "stamp-drop", "startFrame": 74, "duration": 14 }
+          },
+          {
+            "id": "s2-wait",
+            "kind": "image",
+            "src": "asset:paper-vox/07-waiting-customer.png",
+            "x": 190,
+            "y": 320,
+            "width": 360,
+            "height": 360,
+            "rotate": 1.6,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "slide-card", "startFrame": 120, "duration": 14 }
+          },
+          {
+            "id": "s2-tag",
+            "kind": "note",
+            "text": "১০ সেকেন্ড\nআটকে!",
+            "x": 265,
+            "y": -330,
+            "width": 290,
+            "height": 150,
+            "rotate": 3.2,
+            "bgColor": "#dc2626",
+            "textColor": "#f4efe6",
+            "tape": true,
+            "zIndex": 28,
+            "enter": { "type": "stamp-drop", "startFrame": 42, "duration": 12 }
+          }
+        ],
+        "camera": { "type": "push-in", "startFrame": 0, "duration": 146, "from": 1, "to": 1.1 },
+        "marks": [
+          { "type": "underline", "target": "s2-shutter", "startFrame": 88, "duration": 16, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "spotlight", "headline": "শাটার ১০ সেকেন্ড আটকে!" }
+    },
+    {
+      "id": "sw03-walk-away",
+      "startSec": 10.12,
+      "endSec": 14.76,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "slide-whoosh",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s3-no",
+            "kind": "image",
+            "src": "asset:paper-vox/08-no-gesture.png",
+            "x": -230,
+            "y": -190,
+            "width": 380,
+            "height": 380,
+            "rotate": -3,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "zoom-snap", "startFrame": 28, "duration": 14 }
+          },
+          {
+            "id": "s3-next",
+            "kind": "image",
+            "src": "asset:paper-vox/09-next-door-shop.png",
+            "x": 150,
+            "y": 140,
+            "width": 560,
+            "height": 420,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "peel-in", "startFrame": 78, "duration": 16 }
+          },
+          {
+            "id": "s3-note",
+            "kind": "note",
+            "text": "একদম না!\nপাশের দোকানে →",
+            "x": 190,
+            "y": -260,
+            "width": 360,
+            "height": 170,
+            "rotate": -1.6,
+            "bgColor": "#fde047",
+            "tape": true,
+            "zIndex": 26,
+            "enter": { "type": "clipping-reveal", "startFrame": 88, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "pan-left", "startFrame": 0, "duration": 139, "from": 1.02, "to": 1.08 },
+        "marks": [
+          { "type": "red-arrow", "target": "s3-next", "startFrame": 94, "duration": 18, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "spotlight", "headline": "সোজা পাশের দোকানে!" }
+    },
+    {
+      "id": "sw04-website-same",
+      "startSec": 14.76,
+      "endSec": 18.68,
+      "mood": "problem",
+      "transition": "fade",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s4-laptop",
+            "kind": "image",
+            "src": "asset:paper-vox/10-website-laptop.png",
+            "x": -110,
+            "y": -140,
+            "width": 580,
+            "height": 435,
+            "rotate": -1.5,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "paper-unfold", "startFrame": 9, "duration": 16 }
+          },
+          {
+            "id": "s4-sand",
+            "kind": "image",
+            "src": "asset:paper-vox/11-hourglass-lag.png",
+            "x": 240,
+            "y": 140,
+            "width": 350,
+            "height": 350,
+            "rotate": 2.4,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "stamp-drop", "startFrame": 44, "duration": 14 }
+          },
+          {
+            "id": "s4-fact",
+            "kind": "image",
+            "src": "asset:paper-vox/12-no-hot-air.png",
+            "x": -210,
+            "y": 290,
+            "width": 340,
+            "height": 340,
+            "rotate": -2,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "slide-card", "startFrame": 92, "duration": 14 }
+          },
+          {
+            "id": "s4-label",
+            "kind": "note",
+            "text": "ওয়েবসাইটও\nঠিক তাই!",
+            "x": 210,
+            "y": -340,
+            "width": 300,
+            "height": 150,
+            "rotate": 2.6,
+            "bgColor": "#f4efe6",
+            "tape": true,
+            "zIndex": 26,
+            "enter": { "type": "clipping-reveal", "startFrame": 24, "duration": 12 }
+          }
+        ],
+        "camera": { "type": "parallax-drift", "startFrame": 0, "duration": 118, "from": 1, "to": 1.06 },
+        "marks": [
+          { "type": "cross-out", "target": "s4-sand", "startFrame": 76, "duration": 16, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "spotlight", "headline": "আপনার ওয়েবসাইটও তাই হচ্ছে" }
+    },
+    {
+      "id": "sw05-google-research",
+      "startSec": 18.68,
+      "endSec": 25.1,
+      "mood": "solution",
+      "transition": "slide-left",
+      "sfx": "shutter",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s5-google",
+            "kind": "image",
+            "src": "asset:paper-vox/13-google-archive.png",
+            "x": -180,
+            "y": -310,
+            "width": 470,
+            "height": 350,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 16,
+            "enter": { "type": "clipping-reveal", "startFrame": 10, "duration": 15 }
+          },
+          {
+            "id": "s5-dossier",
+            "kind": "image",
+            "src": "asset:paper-vox/14-research-folder.png",
+            "x": 200,
+            "y": -180,
+            "width": 430,
+            "height": 320,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "slide-card", "startFrame": 41, "duration": 15 }
+          },
+          {
+            "id": "s5-mobile",
+            "kind": "image",
+            "src": "asset:paper-vox/15-mobile-phone.png",
+            "x": -180,
+            "y": 210,
+            "width": 390,
+            "height": 390,
+            "rotate": -1.2,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "peel-in", "startFrame": 107, "duration": 15 }
+          },
+          {
+            "id": "s5-clock",
+            "kind": "image",
+            "src": "asset:paper-vox/16-three-sec-clock.png",
+            "x": 220,
+            "y": 260,
+            "width": 350,
+            "height": 350,
+            "rotate": 2.5,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "zoom-snap", "startFrame": 145, "duration": 14 }
+          },
+          {
+            "id": "s5-note",
+            "kind": "note",
+            "text": "Google\n> ৩ সেকেন্ড",
+            "x": 10,
+            "y": 15,
+            "width": 300,
+            "height": 140,
+            "rotate": -1.4,
+            "bgColor": "#fde047",
+            "tape": true,
+            "zIndex": 28,
+            "enter": { "type": "stamp-drop", "startFrame": 152, "duration": 12 }
+          }
+        ],
+        "camera": { "type": "push-in", "startFrame": 0, "duration": 193, "from": 1, "to": 1.09 },
+        "marks": [
+          { "type": "highlighter-sweep", "target": "s5-note", "startFrame": 162, "duration": 16, "color": "#fde047" }
+        ]
+      },
+      "data": { "type": "stats", "headline": "Google Research: ৩ সেকেন্ড" }
+    },
+    {
+      "id": "sw06-53-percent-drop",
+      "startSec": 25.1,
+      "endSec": 31.02,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s6-num",
+            "kind": "newspaper",
+            "text": "53%",
+            "subtext": "কাস্টমার লস",
+            "x": -200,
+            "y": -300,
+            "width": 440,
+            "height": 290,
+            "rotate": -2.4,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "stamp-drop", "startFrame": 44, "duration": 14 }
+          },
+          {
+            "id": "s6-pie",
+            "kind": "image",
+            "src": "asset:paper-vox/17-53-percent-chart.png",
+            "x": 210,
+            "y": -230,
+            "width": 390,
+            "height": 390,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 20,
+            "enter": { "type": "zoom-snap", "startFrame": 48, "duration": 15 }
+          },
+          {
+            "id": "s6-crowd",
+            "kind": "image",
+            "src": "asset:paper-vox/18-leaving-crowd.png",
+            "x": -70,
+            "y": 150,
+            "width": 580,
+            "height": 420,
+            "rotate": -1.2,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "slide-card", "startFrame": 77, "duration": 16 }
+          },
+          {
+            "id": "s6-exit",
+            "kind": "image",
+            "src": "asset:paper-vox/19-exit-arrow.png",
+            "x": 200,
+            "y": 410,
+            "width": 400,
+            "height": 240,
+            "rotate": 2.4,
+            "tape": true,
+            "zIndex": 26,
+            "enter": { "type": "paper-tear", "startFrame": 140, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "push-in", "startFrame": 0, "duration": 178, "from": 1, "to": 1.12 },
+        "marks": [
+          { "type": "red-circle", "target": "s6-pie", "startFrame": 68, "duration": 20, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "stats", "headline": "৫৩% কাস্টমার বেরিয়ে যায়" }
+    },
+    {
+      "id": "sw07-back-button",
+      "startSec": 31.02,
+      "endSec": 35.8,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "tape-stick",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s7-half",
+            "kind": "image",
+            "src": "asset:paper-vox/20-half-split-pie.png",
+            "x": 0,
+            "y": -290,
+            "width": 660,
+            "height": 420,
+            "rotate": -1.4,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "clipping-reveal", "startFrame": 19, "duration": 15 }
+          },
+          {
+            "id": "s7-back",
+            "kind": "image",
+            "src": "asset:paper-vox/21-back-button-hand.png",
+            "x": -210,
+            "y": 190,
+            "width": 390,
+            "height": 390,
+            "rotate": 2.1,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "zoom-snap", "startFrame": 56, "duration": 14 }
+          },
+          {
+            "id": "s7-run",
+            "kind": "image",
+            "src": "asset:paper-vox/22-running-away.png",
+            "x": 200,
+            "y": 240,
+            "width": 440,
+            "height": 330,
+            "rotate": -2.2,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "slide-card", "startFrame": 79, "duration": 15 }
+          }
+        ],
+        "camera": { "type": "pull-out", "startFrame": 0, "duration": 143, "from": 1.1, "to": 1 },
+        "marks": [
+          { "type": "red-arrow", "target": "s7-run", "startFrame": 94, "duration": 16, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "spotlight", "headline": "ব্যাক বাটন টিপে পালিয়ে যায়" }
+    },
+    {
+      "id": "sw08-ads-wasted",
+      "startSec": 35.8,
+      "endSec": 41.06,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s8-ad",
+            "kind": "image",
+            "src": "asset:paper-vox/23-ad-megaphone.png",
+            "x": -220,
+            "y": -260,
+            "width": 390,
+            "height": 390,
+            "rotate": -2.5,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "peel-in", "startFrame": 16, "duration": 14 }
+          },
+          {
+            "id": "s8-coin",
+            "kind": "image",
+            "src": "asset:paper-vox/24-money-coins.png",
+            "x": 210,
+            "y": -220,
+            "width": 350,
+            "height": 350,
+            "rotate": 2.4,
+            "tape": true,
+            "zIndex": 20,
+            "enter": { "type": "stamp-drop", "startFrame": 37, "duration": 14 }
+          },
+          {
+            "id": "s8-door",
+            "kind": "image",
+            "src": "asset:paper-vox/25-closed-door.png",
+            "x": -180,
+            "y": 230,
+            "width": 380,
+            "height": 380,
+            "rotate": -1.4,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "paper-tear", "startFrame": 83, "duration": 14 }
+          },
+          {
+            "id": "s8-uturn",
+            "kind": "image",
+            "src": "asset:paper-vox/26-turning-back.png",
+            "x": 210,
+            "y": 260,
+            "width": 440,
+            "height": 330,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "slide-card", "startFrame": 119, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "pan-right", "startFrame": 0, "duration": 158, "from": 1, "to": 1.07 },
+        "marks": [
+          { "type": "cross-out", "target": "s8-coin", "startFrame": 124, "duration": 18, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "spotlight", "headline": "অ্যাডের টাকা দরজা থেকেই লস" }
+    },
+    {
+      "id": "sw09-simple-math-1s",
+      "startSec": 41.06,
+      "endSec": 47.06,
+      "mood": "growth",
+      "transition": "fade",
+      "sfx": "pop",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s9-math",
+            "kind": "image",
+            "src": "asset:paper-vox/27-abacus-math.png",
+            "x": -180,
+            "y": -290,
+            "width": 460,
+            "height": 345,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 16,
+            "enter": { "type": "clipping-reveal", "startFrame": 19, "duration": 14 }
+          },
+          {
+            "id": "s9-fast",
+            "kind": "image",
+            "src": "asset:paper-vox/28-fast-rocket-1s.png",
+            "x": 220,
+            "y": -230,
+            "width": 360,
+            "height": 360,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 20,
+            "enter": { "type": "zoom-snap", "startFrame": 80, "duration": 14 }
+          },
+          {
+            "id": "s9-note",
+            "kind": "image",
+            "src": "asset:paper-vox/29-hundred-rupee-note.png",
+            "x": -190,
+            "y": 190,
+            "width": 430,
+            "height": 320,
+            "rotate": -2.1,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "slide-card", "startFrame": 135, "duration": 14 }
+          },
+          {
+            "id": "s9-orders",
+            "kind": "image",
+            "src": "asset:paper-vox/30-three-orders.png",
+            "x": 200,
+            "y": 240,
+            "width": 450,
+            "height": 335,
+            "rotate": 1.6,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "stamp-drop", "startFrame": 159, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "push-in", "startFrame": 0, "duration": 180, "from": 1, "to": 1.08 },
+        "marks": [
+          { "type": "highlighter-sweep", "target": "s9-orders", "startFrame": 165, "duration": 14, "color": "#fde047" }
+        ]
+      },
+      "data": { "type": "comparison", "headline": "১ সেকেন্ড = ৩x সেল" }
+    },
+    {
+      "id": "sw10-5s-drop-patience",
+      "startSec": 47.06,
+      "endSec": 55.4,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "marker-sweep",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s10-snail",
+            "kind": "image",
+            "src": "asset:paper-vox/31-slow-snail-5s.png",
+            "x": -160,
+            "y": -300,
+            "width": 480,
+            "height": 340,
+            "rotate": -1.4,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "slide-card", "startFrame": 29, "duration": 15 }
+          },
+          {
+            "id": "s10-bars",
+            "kind": "image",
+            "src": "asset:paper-vox/32-shrinking-bars.png",
+            "x": 210,
+            "y": -140,
+            "width": 430,
+            "height": 325,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 20,
+            "enter": { "type": "peel-in", "startFrame": 81, "duration": 14 }
+          },
+          {
+            "id": "s10-third",
+            "kind": "image",
+            "src": "asset:paper-vox/33-one-third-slice.png",
+            "x": -190,
+            "y": 190,
+            "width": 390,
+            "height": 390,
+            "rotate": -2.1,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "stamp-drop", "startFrame": 102, "duration": 14 }
+          },
+          {
+            "id": "s10-meter",
+            "kind": "image",
+            "src": "asset:paper-vox/34-zero-patience-meter.png",
+            "x": 200,
+            "y": 300,
+            "width": 380,
+            "height": 380,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "zoom-snap", "startFrame": 188, "duration": 15 }
+          }
+        ],
+        "camera": { "type": "pull-out", "startFrame": 0, "duration": 250, "from": 1.1, "to": 1 },
+        "marks": [
+          { "type": "red-circle", "target": "s10-meter", "startFrame": 210, "duration": 18, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "comparison", "headline": "৫ সেকেন্ডে সেল ৩ ভাগের ১ ভাগ" }
+    },
+    {
+      "id": "sw11-123-bounce",
+      "startSec": 55.4,
+      "endSec": 62.22,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "riser",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s11-graph",
+            "kind": "image",
+            "src": "asset:paper-vox/35-rising-warning-graph.png",
+            "x": -120,
+            "y": -250,
+            "width": 560,
+            "height": 400,
+            "rotate": -1.6,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "clipping-reveal", "startFrame": 38, "duration": 16 }
+          },
+          {
+            "id": "s11-crack",
+            "kind": "image",
+            "src": "asset:paper-vox/36-ten-sec-crack.png",
+            "x": 230,
+            "y": -20,
+            "width": 360,
+            "height": 360,
+            "rotate": 2.8,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "paper-tear", "startFrame": 65, "duration": 15 }
+          },
+          {
+            "id": "s11-stamp",
+            "kind": "image",
+            "src": "asset:paper-vox/37-bounce-123-stamp.png",
+            "x": -150,
+            "y": 280,
+            "width": 410,
+            "height": 410,
+            "rotate": -2.2,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "stamp-drop", "startFrame": 125, "duration": 14 }
+          },
+          {
+            "id": "s11-badge",
+            "kind": "note",
+            "text": "+123%\nBounce Risk",
+            "x": 210,
+            "y": 330,
+            "width": 330,
+            "height": 170,
+            "rotate": 2.4,
+            "bgColor": "#dc2626",
+            "textColor": "#f4efe6",
+            "tape": true,
+            "zIndex": 28,
+            "enter": { "type": "zoom-snap", "startFrame": 142, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "push-in", "startFrame": 0, "duration": 205, "from": 1, "to": 1.1 },
+        "marks": [
+          { "type": "red-arrow", "target": "s11-badge", "startFrame": 156, "duration": 18, "color": "#fde047" }
+        ]
+      },
+      "data": { "type": "stats", "headline": "পালানোর চান্স +১২৩%" }
+    },
+    {
+      "id": "sw12-deloitte-win",
+      "startSec": 62.22,
+      "endSec": 76.24,
+      "mood": "growth",
+      "transition": "slide-left",
+      "sfx": "success",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s12-report",
+            "kind": "image",
+            "src": "asset:paper-vox/38-deloitte-report.png",
+            "x": -180,
+            "y": -320,
+            "width": 470,
+            "height": 345,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "paper-unfold", "startFrame": 32, "duration": 16 }
+          },
+          {
+            "id": "s12-eye",
+            "kind": "image",
+            "src": "asset:paper-vox/39-blink-eye.png",
+            "x": 200,
+            "y": -140,
+            "width": 440,
+            "height": 300,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 20,
+            "enter": { "type": "zoom-snap", "startFrame": 193, "duration": 14 }
+          },
+          {
+            "id": "s12-bag",
+            "kind": "image",
+            "src": "asset:paper-vox/40-retail-bag.png",
+            "x": -200,
+            "y": 190,
+            "width": 390,
+            "height": 390,
+            "rotate": -1.6,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "peel-in", "startFrame": 259, "duration": 14 }
+          },
+          {
+            "id": "s12-chart",
+            "kind": "image",
+            "src": "asset:paper-vox/41-growth-8-4-chart.png",
+            "x": 180,
+            "y": 290,
+            "width": 460,
+            "height": 340,
+            "rotate": 1.4,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "slide-card", "startFrame": 284, "duration": 15 }
+          },
+          {
+            "id": "s12-note",
+            "kind": "note",
+            "text": "0.1s Fast\n→ +8.4% Sale",
+            "x": 10,
+            "y": 10,
+            "width": 330,
+            "height": 155,
+            "rotate": -1.2,
+            "bgColor": "#fde047",
+            "tape": true,
+            "zIndex": 28,
+            "enter": { "type": "stamp-drop", "startFrame": 310, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "push-in", "startFrame": 0, "duration": 421, "from": 1, "to": 1.09 },
+        "marks": [
+          { "type": "highlighter-sweep", "target": "s12-note", "startFrame": 330, "duration": 18, "color": "#fde047" }
+        ]
+      },
+      "data": { "type": "stats", "headline": "০.১ সেকেন্ড ফাস্ট → +৮.৪% সেল" }
+    },
+    {
+      "id": "sw13-jammed-door-check",
+      "startSec": 76.24,
+      "endSec": 86.64,
+      "mood": "solution",
+      "transition": "fade",
+      "sfx": "paper-flip",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s13-store",
+            "kind": "image",
+            "src": "asset:paper-vox/42-decorated-store.png",
+            "x": -180,
+            "y": -280,
+            "width": 470,
+            "height": 345,
+            "rotate": -1.6,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "peel-in", "startFrame": 37, "duration": 15 }
+          },
+          {
+            "id": "s13-shutter",
+            "kind": "image",
+            "src": "asset:paper-vox/04-jammed-shutter.png",
+            "x": 200,
+            "y": -140,
+            "width": 450,
+            "height": 340,
+            "rotate": 2.4,
+            "tape": true,
+            "zIndex": 20,
+            "enter": { "type": "paper-tear", "startFrame": 94, "duration": 14 }
+          },
+          {
+            "id": "s13-mobile",
+            "kind": "image",
+            "src": "asset:paper-vox/15-mobile-phone.png",
+            "x": -190,
+            "y": 240,
+            "width": 390,
+            "height": 390,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "slide-card", "startFrame": 233, "duration": 15 }
+          },
+          {
+            "id": "s13-clock",
+            "kind": "image",
+            "src": "asset:paper-vox/16-three-sec-clock.png",
+            "x": 210,
+            "y": 280,
+            "width": 360,
+            "height": 360,
+            "rotate": 1.6,
+            "tape": true,
+            "zIndex": 24,
+            "enter": { "type": "zoom-snap", "startFrame": 274, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "parallax-drift", "startFrame": 0, "duration": 312, "from": 1, "to": 1.07 },
+        "marks": [
+          { "type": "red-circle", "target": "s13-clock", "startFrame": 285, "duration": 18, "color": "#dc2626" }
+        ]
+      },
+      "data": { "type": "spotlight", "headline": "নিজে মোবাইলে চেক করুন" }
+    },
+    {
+      "id": "sw14-outro-link",
+      "startSec": 86.64,
+      "endSec": 93.74,
+      "mood": "brand",
+      "transition": "slide-up",
+      "sfx": "notification",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "s14-laptop",
+            "kind": "image",
+            "src": "asset:paper-vox/10-website-laptop.png",
+            "x": -170,
+            "y": -200,
+            "width": 500,
+            "height": 375,
+            "rotate": -1.6,
+            "tape": true,
+            "zIndex": 18,
+            "enter": { "type": "clipping-reveal", "startFrame": 32, "duration": 15 }
+          },
+          {
+            "id": "s14-shutter",
+            "kind": "image",
+            "src": "asset:paper-vox/04-jammed-shutter.png",
+            "x": 190,
+            "y": 200,
+            "width": 460,
+            "height": 345,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 22,
+            "enter": { "type": "slide-card", "startFrame": 166, "duration": 15 }
+          },
+          {
+            "id": "s14-note",
+            "kind": "note",
+            "text": "আপনার শাটার\nজ্যাম আছে কি না?",
+            "x": -150,
+            "y": 280,
+            "width": 380,
+            "height": 180,
+            "rotate": -2,
+            "bgColor": "#fde047",
+            "tape": true,
+            "zIndex": 26,
+            "enter": { "type": "stamp-drop", "startFrame": 182, "duration": 14 }
+          }
+        ],
+        "camera": { "type": "pull-out", "startFrame": 0, "duration": 213, "from": 1.08, "to": 1 },
+        "marks": [
+          { "type": "underline", "target": "s14-note", "startFrame": 190, "duration": 16, "color": "#b91c1c" }
+        ]
+      },
+      "data": { "type": "cta", "headline": "আপনার সাইট কত সেকেন্ডে খোলে?" }
+    }
+  ]
+}

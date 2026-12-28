@@ -1,0 +1,761 @@
+{
+  "agencyName": "PathGenie Architecture",
+  "accentColor": "#fde047",
+  "audioFile": "पाथजीनी_के_डिसीजन_इंजन_का_आर्किटेक्चर.mp3",
+  "srtFile": "subtitles.srt",
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "startSec": 0,
+      "endSec": 13.8,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "data": {
+        "type": "spotlight",
+        "title": "PathGenie Decision Engine",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 6.94,
+            "illustration": "asset:decision-engine.jpg",
+            "label": "करियर का चुनाव: Technical Deep-Dive",
+            "sfx": "whoosh"
+          },
+          {
+            "offsetSec": 6.94,
+            "durationSec": 2.84,
+            "illustration": "auto:dice",
+            "label": "लॉटरी या अंदाज़ा नहीं!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 9.78,
+            "durationSec": 4.02,
+            "illustration": "auto:cpu",
+            "label": "PathGenie का Technical Architecture",
+            "sfx": "click"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-02-not-chatbot",
+      "startSec": 13.8,
+      "endSec": 23.2,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "notification",
+      "data": {
+        "type": "comparison",
+        "title": "AI Chatbot vs Decision Engine",
+        "left": {
+          "title": "Generative AI Chatbot",
+          "badge": "Guesswork",
+          "accent": "red",
+          "icon": "x",
+          "points": [
+            "हवा में बातें, कोई ठोस तर्क नहीं",
+            "तुक्का मारने वाला सिस्टम"
+          ]
+        },
+        "right": {
+          "title": "PathGenie Engine",
+          "badge": "Logical",
+          "accent": "green",
+          "icon": "check",
+          "points": [
+            "अंतर्राष्ट्रीय RIASEC Theory पर आधारित",
+            "Contextual Constraint Filtering"
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene-03-riasec-foundation",
+      "startSec": 23.2,
+      "endSec": 36,
+      "mood": "solution",
+      "transition": "slide-up",
+      "sfx": "click",
+      "data": {
+        "type": "spotlight",
+        "title": "Solid Foundation: RIASEC",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 4,
+            "illustration": "asset:ai-vs-engine.jpg",
+            "label": "Solid Decision Engine"
+          },
+          {
+            "offsetSec": 4,
+            "durationSec": 2.08,
+            "illustration": "auto:graduation-cap",
+            "label": "Dr. John Holland"
+          },
+          {
+            "offsetSec": 6.08,
+            "durationSec": 2.84,
+            "illustration": "auto:globe",
+            "label": "अंतर्राष्ट्रीय RIASEC Theory",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 8.92,
+            "durationSec": 3.88,
+            "illustration": "auto:filter",
+            "label": "Contextual Constraint Filtering",
+            "sfx": "click"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-04-user-context",
+      "startSec": 36,
+      "endSec": 50.4,
+      "mood": "solution",
+      "transition": "slide-left",
+      "sfx": "pop",
+      "data": {
+        "type": "comparison",
+        "title": "हर यूज़र का Context अलग",
+        "left": {
+          "title": "10वीं का छात्र",
+          "badge": "School",
+          "accent": "blue",
+          "icon": "users",
+          "points": [
+            "Stream और Foundation का चुनाव",
+            "लंबी पढ़ाई की Timeline"
+          ]
+        },
+        "right": {
+          "title": "Working Professional",
+          "badge": "Career",
+          "accent": "green",
+          "icon": "trendingUp",
+          "points": [
+            "Upskilling और Skill-Gap Analysis",
+            "सीमित समय और बजट के अनुसार विकल्प"
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene-05-stage-dag",
+      "startSec": 50.4,
+      "endSec": 67.8,
+      "mood": "solution",
+      "transition": "slide-up",
+      "sfx": "click",
+      "data": {
+        "type": "spotlight",
+        "title": "Stage Capture → DAG Engine",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 7.2,
+            "illustration": "auto:user-check",
+            "label": "सबसे पहले User Stage Capture"
+          },
+          {
+            "offsetSec": 7.2,
+            "durationSec": 0.51,
+            "illustration": "auto:book-open",
+            "label": "Education!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 7.71,
+            "durationSec": 0.51,
+            "illustration": "auto:wallet",
+            "label": "Cost!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 8.22,
+            "durationSec": 3.65,
+            "illustration": "auto:check-square",
+            "label": "Task Filters!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 11.87,
+            "durationSec": 5.53,
+            "illustration": "asset:dag-graph.jpg",
+            "label": "DAG Engine: Directed Acyclic Graph",
+            "sfx": "whoosh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-06-master-bank",
+      "startSec": 67.8,
+      "endSec": 80.7,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "notification",
+      "data": {
+        "type": "stats",
+        "title": "Master Bank vs Dynamic Flow",
+        "stats": [
+          {
+            "label": "Master Bank में कुल सवाल",
+            "value": "80 सवाल"
+          },
+          {
+            "label": "यूज़र को दिखने वाले सवाल",
+            "value": "32 – 36"
+          },
+          {
+            "label": "सवालों में बचत (DAG)",
+            "value": "~55% कम"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-07-dropoff-risk",
+      "startSec": 80.7,
+      "endSec": 95.4,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "notification",
+      "data": {
+        "type": "ui",
+        "uiType": "crm",
+        "header": "बड़ा खतरा: User Drop-Off Rate",
+        "badge": "UX Risk",
+        "rows": [
+          {
+            "name": "32–36 सवालों का फ़ॉर्म",
+            "detail": "लंबा Assessment बोरिंग लग सकता है",
+            "status": "Started",
+            "nextStatus": "Drop-off ✕"
+          },
+          {
+            "name": "No Early Value",
+            "detail": "अंत तक इंतज़ार करने से थकान",
+            "status": "Waiting",
+            "nextStatus": "Left ✕"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-08-q8-hook",
+      "startSec": 95.4,
+      "endSec": 108.7,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "data": {
+        "type": "spotlight",
+        "title": "समाधान: Question #8 पर Hook",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 5.56,
+            "illustration": "auto:lightbulb",
+            "label": "यहीं आर्किटेक्चर की असली खूबी"
+          },
+          {
+            "offsetSec": 5.56,
+            "durationSec": 3.84,
+            "illustration": "auto:bolt",
+            "label": "8वें सवाल के ठीक बाद Trigger!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 9.4,
+            "durationSec": 3.9,
+            "illustration": "auto:anchor",
+            "label": "बीच में ही Value Hook",
+            "sfx": "success"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-09-weightage",
+      "startSec": 108.7,
+      "endSec": 124.4,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "success",
+      "data": {
+        "type": "ui",
+        "uiType": "dashboard",
+        "header": "1.65x Weightage & Top 3 Snapshot",
+        "metrics": [
+          {
+            "label": "Primary Tags Weight",
+            "value": "1.65x"
+          },
+          {
+            "label": "Instant Preview",
+            "value": "Top 3"
+          },
+          {
+            "label": "Trigger Point",
+            "value": "Q #8"
+          },
+          {
+            "label": "Retention Hook",
+            "value": "High ✓"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-10-riasec-radar",
+      "startSec": 124.4,
+      "endSec": 136.7,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "data": {
+        "type": "spotlight",
+        "title": "36 सवाल → 6D RIASEC Radar",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 4.75,
+            "illustration": "auto:check-circle",
+            "label": "36 सवाल पूरे होते ही..."
+          },
+          {
+            "offsetSec": 4.75,
+            "durationSec": 2.7,
+            "illustration": "auto:gamepad",
+            "label": "असल गेम शुरू!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 7.45,
+            "durationSec": 4.85,
+            "illustration": "asset:riasec-radar.jpg",
+            "label": "6-Dimensional RIASEC Radar Chart",
+            "sfx": "whoosh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-11-orthogonal-skill",
+      "startSec": 136.7,
+      "endSec": 159,
+      "mood": "solution",
+      "transition": "slide-left",
+      "sfx": "pop",
+      "data": {
+        "type": "comparison",
+        "title": "Orthogonal Skill Confidence",
+        "left": {
+          "title": "Interest (रुचि)",
+          "badge": "High",
+          "accent": "blue",
+          "icon": "sparkles",
+          "points": [
+            "Sci-Fi फ़िल्में बहुत पसंद हैं",
+            "विषय के प्रति आकर्षण ज़्यादा"
+          ]
+        },
+        "right": {
+          "title": "Confidence (आत्मविश्वास)",
+          "badge": "Zero",
+          "accent": "red",
+          "icon": "x",
+          "points": [
+            "Quantum Physics के फ़ॉर्मूले कठिन",
+            "दोनों को बिल्कुल अलग मापा जाता है"
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene-12-clusters",
+      "startSec": 159,
+      "endSec": 172,
+      "mood": "brand",
+      "transition": "slide-up",
+      "sfx": "click",
+      "data": {
+        "type": "spotlight",
+        "title": "12 Career Clusters Matching",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 5.25,
+            "illustration": "auto:calculator",
+            "label": "Engine इसी अंतर को नापता है"
+          },
+          {
+            "offsetSec": 5.25,
+            "durationSec": 4.25,
+            "illustration": "auto:grid",
+            "label": "12 Career Clusters से Matching",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 9.5,
+            "durationSec": 3.5,
+            "illustration": "auto:hourglass",
+            "label": "अभी Reality Filters बाकी हैं..."
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-13-reality-filters",
+      "startSec": 172,
+      "endSec": 190,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "pop",
+      "data": {
+        "type": "spotlight",
+        "title": "3 Reality Filters",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 2.78,
+            "illustration": "auto:filter",
+            "label": "3 Reality Filters:"
+          },
+          {
+            "offsetSec": 2.78,
+            "durationSec": 0.35,
+            "illustration": "auto:banknote",
+            "label": "बजट!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 3.03,
+            "durationSec": 0.67,
+            "illustration": "auto:map-pin",
+            "label": "लोकेशन!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 3.7,
+            "durationSec": 1.5,
+            "illustration": "auto:calendar",
+            "label": "टाइमलाइन!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 5.2,
+            "durationSec": 6.56,
+            "illustration": "auto:landmark",
+            "label": "Harvard सपना vs हक़ीक़त"
+          },
+          {
+            "offsetSec": 11.76,
+            "durationSec": 3.91,
+            "illustration": "auto:coins",
+            "label": "₹80K सरकारी कॉलेज",
+            "sfx": "click"
+          },
+          {
+            "offsetSec": 15.67,
+            "durationSec": 2.33,
+            "illustration": "auto:alert-triangle",
+            "label": "न कि ₹12L Private!",
+            "sfx": "notification"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-14-reality-alignment",
+      "startSec": 190,
+      "endSec": 199,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "success",
+      "data": {
+        "type": "flow",
+        "title": "Practical Result Alignment",
+        "steps": [
+          {
+            "label": "Budget & Cost Match",
+            "description": "आपकी आर्थिक सीमा के अनुसार विकल्प"
+          },
+          {
+            "label": "Timeline Alignment",
+            "description": "उपलब्ध समय और स्कोर का संतुलन"
+          },
+          {
+            "label": "Real-World Feasibility",
+            "description": "सिर्फ़ सपने नहीं, मुमकिन करियर"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-15-scaling",
+      "startSec": 199,
+      "endSec": 212,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "notification",
+      "data": {
+        "type": "stats",
+        "title": "System Scaling Challenge",
+        "stats": [
+          {
+            "label": "वर्तमान Career Options",
+            "value": "52"
+          },
+          {
+            "label": "भविष्य का Scale लक्ष्य",
+            "value": "900+"
+          },
+          {
+            "label": "मुख्य चुनौती",
+            "value": "Speed vs Scale"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-16-cosine-vectors",
+      "startSec": 212,
+      "endSec": 248,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "data": {
+        "type": "spotlight",
+        "title": "Cosine Similarity & Vector Space",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 2.73,
+            "illustration": "auto:shield-check",
+            "label": "बिल्कुल स्लो नहीं होगा!"
+          },
+          {
+            "offsetSec": 2.73,
+            "durationSec": 10.27,
+            "illustration": "auto:move-up-right",
+            "label": "Cosine Similarity + Vector Space",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 13,
+            "durationSec": 7.2,
+            "illustration": "auto:line-chart",
+            "label": "User डेटा = एक Line / Vector"
+          },
+          {
+            "offsetSec": 20.2,
+            "durationSec": 4.2,
+            "illustration": "auto:layers",
+            "label": "900 Careers = 900 Lines"
+          },
+          {
+            "offsetSec": 24.4,
+            "durationSec": 8.7,
+            "illustration": "asset:cosine-vectors.jpg",
+            "label": "User Vector और Career Vector का Angle",
+            "sfx": "whoosh"
+          },
+          {
+            "offsetSec": 33.1,
+            "durationSec": 2.9,
+            "illustration": "auto:target",
+            "label": "कम Gap = ज़्यादा Similarity!",
+            "sfx": "success"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-17-roadmap",
+      "startSec": 248,
+      "endSec": 262,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "success",
+      "data": {
+        "type": "spotlight",
+        "title": "90-Day Complete Action Plan",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 5.5,
+            "illustration": "asset:roadmap-90d.jpg",
+            "label": "90-Day Personalized Roadmap",
+            "sfx": "whoosh"
+          },
+          {
+            "offsetSec": 5.5,
+            "durationSec": 1.78,
+            "illustration": "auto:sun",
+            "label": "Day in the Life पूरा ब्योरा",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 7.28,
+            "durationSec": 1.82,
+            "illustration": "auto:play-circle",
+            "label": "Starter Task तुरंत शुरू करें",
+            "sfx": "click"
+          },
+          {
+            "offsetSec": 9.1,
+            "durationSec": 4.9,
+            "illustration": "auto:trophy",
+            "label": "पूरा Action Plan तैयार!",
+            "sfx": "success"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-18-confusion-doubt",
+      "startSec": 262,
+      "endSec": 274,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "notification",
+      "data": {
+        "type": "ui",
+        "uiType": "chat",
+        "header": "सवाल: Result बदल कैसे गया?",
+        "messages": [
+          {
+            "sender": "customer",
+            "text": "Q8 पर Data Scientist दिखा था..."
+          },
+          {
+            "sender": "customer",
+            "text": "पर Q36 के बाद Digital Marketer क्यों आया? क्या सिस्टम कन्फ़्यूज़ है?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-19-evolution-tab",
+      "startSec": 274,
+      "endSec": 292,
+      "mood": "solution",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "data": {
+        "type": "ui",
+        "uiType": "crm",
+        "header": "Transparent Evolution Tab",
+        "badge": "No Black Box",
+        "rows": [
+          {
+            "name": "Q #8 Snapshot",
+            "detail": "शुरुआती Primary Tags के आधार पर",
+            "status": "Data Scientist",
+            "nextStatus": "Refined ✓"
+          },
+          {
+            "name": "Q #15 & #22 Impact",
+            "detail": "नए जवाबों से Score कैसे बदला",
+            "status": "Tracked",
+            "nextStatus": "Explained ✓"
+          },
+          {
+            "name": "Q #36 Final Output",
+            "detail": "पूर्ण पारदर्शी और तार्किक कारण",
+            "status": "Digital Marketer",
+            "nextStatus": "Verified ✓"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-20-balance",
+      "startSec": 292,
+      "endSec": 312,
+      "mood": "brand",
+      "transition": "slide-up",
+      "sfx": "pop",
+      "data": {
+        "type": "flow",
+        "title": "परफ़ेक्ट गणितीय संतुलन",
+        "steps": [
+          {
+            "label": "रुचि (Interest)",
+            "description": "6D RIASEC और Primary Tags"
+          },
+          {
+            "label": "आत्मविश्वास (Confidence)",
+            "description": "Orthogonal Skill Confidence"
+          },
+          {
+            "label": "आर्थिक सीमाएँ (Reality)",
+            "description": "Budget, Location & Timeline"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-21-corporate",
+      "startSec": 312,
+      "endSec": 332,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "data": {
+        "type": "spotlight",
+        "title": "Corporate Workforce का Future",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "durationSec": 13.43,
+            "illustration": "asset:corporate-workforce.jpg",
+            "label": "Corporate जगत में Adaptive Flow?",
+            "sfx": "whoosh"
+          },
+          {
+            "offsetSec": 13.43,
+            "durationSec": 3.21,
+            "illustration": "auto:building",
+            "label": "Corporate Workforce",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 16.64,
+            "durationSec": 0.74,
+            "illustration": "auto:award",
+            "label": "Internal Promotion!",
+            "sfx": "pop"
+          },
+          {
+            "offsetSec": 17.38,
+            "durationSec": 2.62,
+            "illustration": "auto:graduation-cap",
+            "label": "Employee Reskilling!",
+            "sfx": "pop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-22-cta",
+      "startSec": 332,
+      "endSec": 341,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "data": {
+        "type": "cta",
+        "agencyName": "PathGenie Architecture",
+        "headline": "Workforce Management के लिए Game Changer!",
+        "subtext": "Decision Engine • RIASEC • DAG • Cosine Similarity",
+        "buttonText": "PathGenie"
+      }
+    }
+  ]
+}

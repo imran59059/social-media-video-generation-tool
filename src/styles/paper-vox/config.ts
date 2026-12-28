@@ -10,8 +10,11 @@ export const PAPER_VOX_META: StyleConfig = {
   fps: 30,
   defaultDurationSec: 115,
   assetCapabilities: {
+    primaryAsset: 'ai-image-2d',
+    supportedAssets: ['ai-image-2d'],
     needsStock: 'none',
     needsAutoSvg: false,
+    needsGeneratedImages: true,
   },
 };
 

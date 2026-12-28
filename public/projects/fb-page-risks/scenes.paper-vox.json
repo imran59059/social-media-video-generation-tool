@@ -1,0 +1,1503 @@
+{
+  "agencyName": "Alixia Software Agency",
+  "accentColor": "#fde047",
+  "audioFile": "voiceover.mp3",
+  "srtFile": "subtitles.srt",
+  "bgMusicFile": "bg-music.mp3",
+  "bgMusicVolume": 0.16,
+  "scenes": [
+    {
+      "id": "fb01-hook-transform",
+      "startSec": 0,
+      "endSec": 4.46,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "riser",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f1-news",
+            "kind": "newspaper",
+            "text": "শুধু একটা\nFacebook Page?",
+            "subtext": "পুরো Business এক জায়গায়?",
+            "x": 0,
+            "y": 0,
+            "width": 840,
+            "height": 600,
+            "rotate": -2,
+            "tape": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f1-shop",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-01-hook-fb-shop.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 860,
+            "height": 700,
+            "rotate": 1.4,
+            "tape": true,
+            "zIndex": 22
+          }
+        ],
+        "transforms": [
+          {
+            "type": "tear-reveal",
+            "fromTarget": "f1-news",
+            "toTarget": "f1-shop",
+            "alignMode": "match-center",
+            "layering": "to-on-top",
+            "startFrame": 46,
+            "duration": 22
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 134,
+          "from": 1,
+          "to": 1.12
+        },
+        "marks": [
+          {
+            "type": "red-circle",
+            "target": "f1-shop",
+            "startFrame": 78,
+            "duration": 22,
+            "color": "#b91c1c"
+          }
+        ]
+      },
+      "data": {
+        "type": "hook",
+        "headline": "শুধু Facebook Page-এ পুরো Business?"
+      }
+    },
+    {
+      "id": "fb02-listen-asym",
+      "startSec": 4.46,
+      "endSec": 8.86,
+      "mood": "brand",
+      "transition": "slide-left",
+      "sfx": "paper-flip",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f2-nb",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-02-hook-listen.jpg",
+            "x": -165,
+            "y": 10,
+            "width": 590,
+            "height": 760,
+            "rotate": -1.8,
+            "tape": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f2-n1",
+            "kind": "note",
+            "text": "জরুরি\nকথা",
+            "x": 255,
+            "y": -230,
+            "width": 340,
+            "height": 220,
+            "rotate": 3,
+            "bgColor": "#fde047",
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 16,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f2-n2",
+            "kind": "clipping",
+            "text": "মন দিয়ে\nশুনুন",
+            "x": 250,
+            "y": 120,
+            "width": 350,
+            "height": 220,
+            "rotate": -2.2,
+            "zIndex": 24,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 38,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 132,
+          "from": 1,
+          "to": 1.14,
+          "focusX": 140,
+          "focusY": -20
+        },
+        "marks": [
+          {
+            "type": "underline",
+            "target": "f2-n2",
+            "startFrame": 58,
+            "duration": 18,
+            "color": "#b91c1c"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "মন দিয়ে শোনা দরকার"
+      }
+    },
+    {
+      "id": "fb03-promo-diag",
+      "startSec": 8.86,
+      "endSec": 13.68,
+      "mood": "solution",
+      "transition": "blur-in",
+      "sfx": "shutter",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f3-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-03-good-promo.jpg",
+            "x": 115,
+            "y": -140,
+            "width": 690,
+            "height": 550,
+            "rotate": 2.2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f3-tag",
+            "kind": "note",
+            "text": "✓ প্রচারের জন্য দারুণ মাধ্যম",
+            "x": -105,
+            "y": 315,
+            "width": 660,
+            "height": 175,
+            "rotate": -2.8,
+            "bgColor": "#dcfce7",
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 28,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "pan-left",
+          "startFrame": 0,
+          "duration": 145,
+          "from": 20,
+          "to": -20
+        },
+        "marks": [
+          {
+            "type": "highlighter-sweep",
+            "target": "f3-tag",
+            "startFrame": 48,
+            "duration": 20,
+            "color": "rgba(253,224,71,0.45)"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "প্রচারের ভালো মাধ্যম"
+      }
+    },
+    {
+      "id": "fb04-pillar-zoom",
+      "startSec": 13.68,
+      "endSec": 18.08,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f4-w",
+            "kind": "note",
+            "text": "WARNING!",
+            "x": 185,
+            "y": -380,
+            "width": 470,
+            "height": 145,
+            "rotate": 3.4,
+            "bgColor": "#dc2626",
+            "dark": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 0,
+              "duration": 12
+            }
+          },
+          {
+            "id": "f4-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-04-single-pillar.jpg",
+            "x": -30,
+            "y": 40,
+            "width": 820,
+            "height": 670,
+            "rotate": -1.4,
+            "tape": true,
+            "dark": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-tear",
+              "startFrame": 8,
+              "duration": 16
+            },
+            "keyframes": [
+              {
+                "frame": 20,
+                "rotate": -1.4,
+                "scale": 1
+              },
+              {
+                "frame": 65,
+                "rotate": 1.8,
+                "scale": 1.04
+              },
+              {
+                "frame": 110,
+                "rotate": -1.2,
+                "scale": 1.07
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 132,
+          "from": 1,
+          "to": 1.18,
+          "focusX": -30,
+          "focusY": 80
+        },
+        "marks": [
+          {
+            "type": "cross-out",
+            "target": "f4-img",
+            "startFrame": 66,
+            "duration": 20,
+            "color": "#fde047"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "একাই নির্ভরতা ঝুঁকিপূর্ণ"
+      }
+    },
+    {
+      "id": "fb05-risk1-doc",
+      "startSec": 18.08,
+      "endSec": 21.38,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f5-doc",
+            "kind": "document",
+            "text": "ঝুঁকি #০১",
+            "subtext": "নিয়ন্ত্রণ হারানোর ভয়",
+            "x": -190,
+            "y": -230,
+            "width": 520,
+            "height": 300,
+            "rotate": -2.5,
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "clipping-reveal",
+              "startFrame": 0,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f5-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-05-hacked-lock.jpg",
+            "x": 115,
+            "y": 175,
+            "width": 690,
+            "height": 550,
+            "rotate": 2,
+            "tape": true,
+            "dark": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 10,
+              "duration": 16
+            }
+          },
+          {
+            "id": "f5-pin",
+            "kind": "shape",
+            "shape": "pin",
+            "x": -405,
+            "y": -345,
+            "width": 44,
+            "height": 44,
+            "accentColor": "#dc2626",
+            "zIndex": 30
+          }
+        ],
+        "camera": [
+          {
+            "type": "focus-zoom",
+            "startFrame": 0,
+            "duration": 48,
+            "from": 1,
+            "to": 1.2,
+            "focusX": -160,
+            "focusY": -210
+          },
+          {
+            "type": "focus-zoom",
+            "startFrame": 50,
+            "duration": 48,
+            "from": 1,
+            "to": 1.12,
+            "focusX": 110,
+            "focusY": 160
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "ঝুঁকি #১: নিয়ন্ত্রণ হারানো"
+      }
+    },
+    {
+      "id": "fb06-hack-slam",
+      "startSec": 21.38,
+      "endSec": 23.82,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f6-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-05-hacked-lock.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 880,
+            "height": 740,
+            "rotate": -1.6,
+            "tape": true,
+            "dark": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "zoom-snap",
+              "startFrame": 0,
+              "duration": 12
+            }
+          },
+          {
+            "id": "f6-s",
+            "kind": "note",
+            "text": "PAGE HACK!",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 220,
+            "rotate": 4.5,
+            "bgColor": "#dc2626",
+            "dark": true,
+            "zIndex": 26,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 14,
+              "duration": 12
+            }
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 73,
+          "from": 1,
+          "to": 1.11
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Page Hack হলে!"
+      }
+    },
+    {
+      "id": "fb07-disable-pair",
+      "startSec": 23.82,
+      "endSec": 26.62,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "notification",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f7-a",
+            "kind": "note",
+            "text": "DISABLED!",
+            "x": -120,
+            "y": -230,
+            "width": 620,
+            "height": 230,
+            "rotate": -3.2,
+            "bgColor": "#292524",
+            "dark": true,
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 0,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f7-b",
+            "kind": "note",
+            "text": "ADMIN\nACCESS LOST",
+            "x": 115,
+            "y": 185,
+            "width": 640,
+            "height": 270,
+            "rotate": 2.6,
+            "bgColor": "#b91c1c",
+            "dark": true,
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 24,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "parallax-drift",
+          "startFrame": 0,
+          "duration": 84,
+          "from": -14,
+          "to": 14
+        },
+        "marks": [
+          {
+            "type": "bracket",
+            "target": "f7-b",
+            "startFrame": 40,
+            "duration": 16,
+            "color": "#fde047"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Disable বা Admin Access হারানো"
+      }
+    },
+    {
+      "id": "fb08-orders-morph",
+      "startSec": 26.62,
+      "endSec": 32,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f8-lock",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-05-hacked-lock.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 820,
+            "height": 640,
+            "rotate": -1.4,
+            "dark": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "fade",
+              "startFrame": 0,
+              "duration": 10
+            }
+          },
+          {
+            "id": "f8-ord",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-06-lost-orders.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 860,
+            "height": 690,
+            "rotate": 1.2,
+            "tape": true,
+            "dark": true,
+            "zIndex": 22
+          },
+          {
+            "id": "f8-tag",
+            "kind": "note",
+            "text": "Order নেওয়া বন্ধ!",
+            "x": -120,
+            "y": 400,
+            "width": 620,
+            "height": 150,
+            "rotate": -2,
+            "bgColor": "#fde047",
+            "zIndex": 26,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 62,
+              "duration": 16
+            }
+          }
+        ],
+        "transforms": [
+          {
+            "type": "zoom-morph",
+            "fromTarget": "f8-lock",
+            "toTarget": "f8-ord",
+            "alignMode": "match-center",
+            "layering": "to-on-top",
+            "startFrame": 22,
+            "duration": 22
+          }
+        ],
+        "camera": {
+          "type": "pull-out",
+          "startFrame": 0,
+          "duration": 161,
+          "from": 1.12,
+          "to": 1
+        },
+        "marks": [
+          {
+            "type": "underline",
+            "target": "f8-tag",
+            "startFrame": 84,
+            "duration": 20,
+            "color": "#b91c1c"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "যোগাযোগ ও Order বন্ধ!"
+      }
+    },
+    {
+      "id": "fb09-risk2-wall",
+      "startSec": 32,
+      "endSec": 35.52,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "slide-whoosh",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f9-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-07-algo-wall.jpg",
+            "x": 150,
+            "y": 10,
+            "width": 600,
+            "height": 740,
+            "rotate": 1.8,
+            "tape": true,
+            "dark": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-tear",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f9-d",
+            "kind": "document",
+            "text": "ঝুঁকি #০২",
+            "subtext": "পৌঁছানোর সীমা",
+            "x": -250,
+            "y": -160,
+            "width": 390,
+            "height": 260,
+            "rotate": -3,
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "clipping-reveal",
+              "startFrame": 12,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f9-t",
+            "kind": "note",
+            "text": "LIMITED\nREACH",
+            "x": -250,
+            "y": 195,
+            "width": 380,
+            "height": 190,
+            "rotate": 2.2,
+            "bgColor": "#dc2626",
+            "dark": true,
+            "zIndex": 25,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 32,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "pan-right",
+          "startFrame": 0,
+          "duration": 106,
+          "from": -18,
+          "to": 18
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "ঝুঁকি #২: পৌঁছানোর সীমা"
+      }
+    },
+    {
+      "id": "fb10-reach-chart",
+      "startSec": 35.52,
+      "endSec": 40.62,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "shutter",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f10-chart",
+            "kind": "chart",
+            "text": "১০,০০০ Follower → কতজন দেখে?",
+            "x": 0,
+            "y": -275,
+            "width": 880,
+            "height": 420,
+            "rotate": -1.2,
+            "zIndex": 22,
+            "chartData": [
+              {
+                "label": "Follower",
+                "value": 100,
+                "color": "#fde047"
+              },
+              {
+                "label": "পৌঁছায়",
+                "value": 14,
+                "color": "#dc2626"
+              }
+            ],
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f10-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-07-algo-wall.jpg",
+            "x": -90,
+            "y": 270,
+            "width": 700,
+            "height": 460,
+            "rotate": 2,
+            "tape": true,
+            "dark": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 20,
+              "duration": 18
+            }
+          }
+        ],
+        "camera": {
+          "type": "parallax-drift",
+          "startFrame": 0,
+          "duration": 153,
+          "from": -12,
+          "to": 12
+        },
+        "marks": [
+          {
+            "type": "highlighter-sweep",
+            "target": "f10-chart",
+            "startFrame": 38,
+            "duration": 20,
+            "color": "rgba(253,224,71,0.4)"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "সব Post সবার কাছে পৌঁছায় না!"
+      }
+    },
+    {
+      "id": "fb11-algo-sliders",
+      "startSec": 40.62,
+      "endSec": 47.7,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "tape-stick",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f11-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-08-algo-sliders.jpg",
+            "x": 0,
+            "y": -20,
+            "width": 880,
+            "height": 730,
+            "rotate": 1,
+            "tape": true,
+            "dark": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f11-n",
+            "kind": "note",
+            "text": "Algorithm ঠিক করে কে দেখবে!",
+            "x": -95,
+            "y": 375,
+            "width": 690,
+            "height": 165,
+            "rotate": -2.4,
+            "bgColor": "#fde047",
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 62,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 212,
+          "from": 1,
+          "to": 1.18,
+          "focusX": -60,
+          "focusY": 160
+        },
+        "marks": [
+          {
+            "type": "red-circle",
+            "target": "f11-n",
+            "startFrame": 96,
+            "duration": 22,
+            "color": "#b91c1c"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Facebook Algorithm"
+      }
+    },
+    {
+      "id": "fb12-google-map",
+      "startSec": 47.7,
+      "endSec": 52.1,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "paper-flip",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f12-map",
+            "kind": "map",
+            "text": "Google Local Search",
+            "x": 0,
+            "y": 0,
+            "width": 840,
+            "height": 640,
+            "rotate": -1.6,
+            "zIndex": 16,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f12-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-09-google-miss.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 860,
+            "height": 690,
+            "rotate": 1.2,
+            "tape": true,
+            "dark": true,
+            "zIndex": 22
+          }
+        ],
+        "transforms": [
+          {
+            "type": "peel-swap",
+            "fromTarget": "f12-map",
+            "toTarget": "f12-img",
+            "alignMode": "match-center",
+            "layering": "from-on-top-peel",
+            "startFrame": 46,
+            "duration": 20
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 132,
+          "from": 0.98,
+          "to": 1.09
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "ঝুঁকি #৩: Google Customer Miss"
+      }
+    },
+    {
+      "id": "fb13-google-board",
+      "startSec": 52.1,
+      "endSec": 58.18,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "shutter",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f13-c",
+            "kind": "clipping",
+            "text": "Google-এ এলাকার Service খুঁজলে...",
+            "x": 145,
+            "y": -355,
+            "width": 570,
+            "height": 190,
+            "rotate": 2.8,
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "clipping-reveal",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "f13-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-09-google-miss.jpg",
+            "x": -95,
+            "y": 110,
+            "width": 710,
+            "height": 560,
+            "rotate": -2,
+            "tape": true,
+            "dark": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-tear",
+              "startFrame": 12,
+              "duration": 18
+            }
+          }
+        ],
+        "camera": [
+          {
+            "type": "focus-zoom",
+            "startFrame": 0,
+            "duration": 75,
+            "from": 1,
+            "to": 1.22,
+            "focusX": 120,
+            "focusY": -260
+          },
+          {
+            "type": "focus-zoom",
+            "startFrame": 78,
+            "duration": 95,
+            "from": 1,
+            "to": 1.12,
+            "focusX": -80,
+            "focusY": 110
+          }
+        ],
+        "marks": [
+          {
+            "type": "red-arrow",
+            "target": "f13-img",
+            "startFrame": 62,
+            "duration": 20,
+            "color": "#fde047"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Google-এ তথ্য না পেলে..."
+      }
+    },
+    {
+      "id": "fb14-competitor",
+      "startSec": 58.18,
+      "endSec": 61.34,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "paper-tear",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f14-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-09-google-miss.jpg",
+            "x": 0,
+            "y": -40,
+            "width": 820,
+            "height": 600,
+            "rotate": -1.6,
+            "tape": true,
+            "dark": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "zoom-snap",
+              "startFrame": 0,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f14-n",
+            "kind": "note",
+            "text": "অন্য ব্যবসার কাছে চলে যায়!",
+            "x": 80,
+            "y": 365,
+            "width": 720,
+            "height": 190,
+            "rotate": 2.2,
+            "bgColor": "#dc2626",
+            "dark": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 18,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 95,
+          "from": 1,
+          "to": 1.09
+        },
+        "marks": [
+          {
+            "type": "cross-out",
+            "target": "f14-img",
+            "startFrame": 30,
+            "duration": 18,
+            "color": "#dc2626"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Customer হারানোর ঝুঁকি!"
+      }
+    },
+    {
+      "id": "fb15-calm",
+      "startSec": 61.34,
+      "endSec": 67.56,
+      "mood": "solution",
+      "transition": "blur-in",
+      "sfx": "success",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f15-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-02-hook-listen.jpg",
+            "x": 155,
+            "y": 0,
+            "width": 580,
+            "height": 730,
+            "rotate": 1.8,
+            "tape": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f15-a",
+            "kind": "note",
+            "text": "Facebook\nবন্ধ নয়!",
+            "x": -245,
+            "y": -175,
+            "width": 380,
+            "height": 220,
+            "rotate": -2.6,
+            "bgColor": "#fef9c3",
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 16,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f15-b",
+            "kind": "note",
+            "text": "✓ শুধু সচেতন\nথাকুন",
+            "x": -240,
+            "y": 175,
+            "width": 380,
+            "height": 220,
+            "rotate": 2,
+            "bgColor": "#dcfce7",
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 66,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "pull-out",
+          "startFrame": 0,
+          "duration": 187,
+          "from": 1.08,
+          "to": 1
+        },
+        "marks": [
+          {
+            "type": "underline",
+            "target": "f15-b",
+            "startFrame": 96,
+            "duration": 20,
+            "color": "#15803d"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Facebook বন্ধ নয় — সচেতন হোন"
+      }
+    },
+    {
+      "id": "fb16-audit",
+      "startSec": 67.56,
+      "endSec": 75.36,
+      "mood": "solution",
+      "transition": "slide-left",
+      "sfx": "marker-sweep",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f16-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-10-audit-checklist.jpg",
+            "x": 0,
+            "y": -30,
+            "width": 860,
+            "height": 700,
+            "rotate": -1.2,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f16-q",
+            "kind": "note",
+            "text": "সব তথ্য কি শুধু Facebook-এই?",
+            "x": -65,
+            "y": 385,
+            "width": 760,
+            "height": 170,
+            "rotate": 2,
+            "bgColor": "#fde047",
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 96,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "focus-zoom",
+          "startFrame": 0,
+          "duration": 234,
+          "from": 1,
+          "to": 1.15,
+          "focusX": -40,
+          "focusY": 160
+        },
+        "marks": [
+          {
+            "type": "bracket",
+            "target": "f16-q",
+            "startFrame": 120,
+            "duration": 20,
+            "color": "#b91c1c"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "আজই নিজের ব্যাকআপ চেক করুন"
+      }
+    },
+    {
+      "id": "fb17-pillars",
+      "startSec": 75.36,
+      "endSec": 80.56,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "tape-stick",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f17-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-11-three-pillars.jpg",
+            "x": 0,
+            "y": 20,
+            "width": 880,
+            "height": 670,
+            "rotate": 0.9,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "paper-unfold",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f17-t",
+            "kind": "clipping",
+            "text": "৩টি শক্ত বিকল্প ব্যবস্থা",
+            "x": 110,
+            "y": -385,
+            "width": 620,
+            "height": 160,
+            "rotate": -2.5,
+            "tape": true,
+            "zIndex": 24,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 16,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "push-in",
+          "startFrame": 0,
+          "duration": 156,
+          "from": 0.98,
+          "to": 1.07
+        },
+        "marks": [
+          {
+            "type": "highlighter-sweep",
+            "target": "f17-t",
+            "startFrame": 32,
+            "duration": 18,
+            "color": "rgba(253,224,71,0.45)"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "নিজের বিকল্প ব্যবস্থা"
+      }
+    },
+    {
+      "id": "fb18-3steps-diag",
+      "startSec": 80.56,
+      "endSec": 88.36,
+      "mood": "growth",
+      "transition": "slide-up",
+      "sfx": "stamp",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f18-1",
+            "kind": "note",
+            "text": "০১\nনিজের Website",
+            "x": -165,
+            "y": -305,
+            "width": 540,
+            "height": 220,
+            "rotate": -2.8,
+            "bgColor": "#fef9c3",
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 0,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f18-2",
+            "kind": "note",
+            "text": "০২\nGoogle Profile",
+            "x": 115,
+            "y": -20,
+            "width": 560,
+            "height": 220,
+            "rotate": 2.2,
+            "bgColor": "#dcfce7",
+            "tape": true,
+            "zIndex": 21,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 54,
+              "duration": 14
+            }
+          },
+          {
+            "id": "f18-3",
+            "kind": "note",
+            "text": "০৩\nSafe Customer Data",
+            "x": -85,
+            "y": 280,
+            "width": 610,
+            "height": 230,
+            "rotate": -1.8,
+            "bgColor": "#dbeafe",
+            "tape": true,
+            "zIndex": 22,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 114,
+              "duration": 14
+            }
+          }
+        ],
+        "camera": {
+          "type": "parallax-drift",
+          "startFrame": 0,
+          "duration": 234,
+          "from": -12,
+          "to": 12
+        },
+        "marks": [
+          {
+            "type": "underline",
+            "target": "f18-3",
+            "startFrame": 142,
+            "duration": 20,
+            "color": "#15803d"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "Website • Google Profile • Safe Data"
+      }
+    },
+    {
+      "id": "fb19-keys-hero",
+      "startSec": 88.36,
+      "endSec": 96.94,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "shutter",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f19-img",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-12-owner-keys.jpg",
+            "x": 0,
+            "y": 0,
+            "width": 880,
+            "height": 730,
+            "rotate": -0.9,
+            "tape": true,
+            "zIndex": 18,
+            "enter": {
+              "type": "zoom-snap",
+              "startFrame": 0,
+              "duration": 18
+            }
+          },
+          {
+            "id": "f19-n",
+            "kind": "note",
+            "text": "ব্যবসা আপনার — নিয়ন্ত্রণও আপনার!",
+            "x": 0,
+            "y": 405,
+            "width": 820,
+            "height": 155,
+            "rotate": 1.4,
+            "bgColor": "#fde047",
+            "zIndex": 24,
+            "enter": {
+              "type": "stamp-drop",
+              "startFrame": 78,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "pull-out",
+          "startFrame": 0,
+          "duration": 257,
+          "from": 1.14,
+          "to": 1
+        },
+        "marks": [
+          {
+            "type": "red-circle",
+            "target": "f19-img",
+            "startFrame": 62,
+            "duration": 22,
+            "color": "#15803d"
+          }
+        ]
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "ব্যবসা আপনার — নিয়ন্ত্রণও আপনার!"
+      }
+    },
+    {
+      "id": "fb20-duo",
+      "startSec": 96.94,
+      "endSec": 101.28,
+      "mood": "growth",
+      "transition": "slide-left",
+      "sfx": "tape-stick",
+      "motionSequence": {
+        "composition": [
+          {
+            "id": "f20-a",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-11-three-pillars.jpg",
+            "x": -165,
+            "y": -170,
+            "width": 590,
+            "height": 440,
+            "rotate": -3.2,
+            "tape": true,
+            "zIndex": 16,
+            "enter": {
+              "type": "peel-in",
+              "startFrame": 0,
+              "duration": 16
+            }
+          },
+          {
+            "id": "f20-b",
+            "kind": "photo",
+            "src": "asset:paper-vox/v2-12-owner-keys.jpg",
+            "x": 155,
+            "y": 170,
+            "width": 590,
+            "height": 440,
+            "rotate": 2.8,
+            "tape": true,
+            "zIndex": 20,
+            "enter": {
+              "type": "slide-card",
+              "startFrame": 16,
+              "duration": 16
+            }
+          }
+        ],
+        "camera": {
+          "type": "parallax-drift",
+          "startFrame": 0,
+          "duration": 130,
+          "from": -10,
+          "to": 10
+        }
+      },
+      "data": {
+        "type": "spotlight",
+        "title": "আরও নিরাপদ ব্যবসা"
+      }
+    },
+    {
+      "id": "fb21-cta",
+      "startSec": 101.28,
+      "endSec": 104.8,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "data": {
+        "type": "cta",
+        "agencyName": "Alixia Software Agency",
+        "headline": "ভালো থাকুন, এগিয়ে যান!",
+        "subtext": "আরও Business Tips পেতে Follow করুন।",
+        "buttonText": "Follow করুন",
+        "handle": "Alixia Software Agency"
+      }
+    }
+  ]
+}

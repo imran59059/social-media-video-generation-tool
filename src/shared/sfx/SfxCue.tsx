@@ -8,6 +8,14 @@ export const SFX_FILES: Record<SfxKind, string> = {
   click: 'sfx/click.wav',
   notification: 'sfx/notification.wav',
   success: 'sfx/success.wav',
+  'paper-flip': 'sfx/paper-flip.wav',
+  'paper-tear': 'sfx/paper-tear.wav',
+  'tape-stick': 'sfx/tape-stick.wav',
+  stamp: 'sfx/stamp.wav',
+  'marker-sweep': 'sfx/marker-sweep.wav',
+  shutter: 'sfx/shutter.wav',
+  'slide-whoosh': 'sfx/slide-whoosh.wav',
+  riser: 'sfx/riser.wav',
 };
 
 export const SfxCue: React.FC<{

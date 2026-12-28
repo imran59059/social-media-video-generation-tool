@@ -1,6 +1,6 @@
 import type React from 'react';
 import type { Caption } from '@remotion/captions';
-import type { VideoConfig } from './project';
+import type { AssetStrategy, VideoConfig } from './project';
 
 export type StockManifestItem = {
   file: string;
@@ -20,13 +20,23 @@ export type StyleRuntimeProps = {
   bgMusicFile?: string;
   agencyName?: string;
   availableSfx: Record<string, boolean>;
+  /** Verified project-local SFX files under public/projects/<name>/assets/sfx/ keyed by filename */
+  availableProjectSfx?: Record<string, boolean>;
   stockManifest: Record<string, StockManifestItem>;
+  /** Verified existing style-specific generated images keyed by scene id (or index fallback) */
+  resolvedStyleAssets?: Record<string, string>;
 };
 
 export type AssetCapabilities = {
+  /** Primary asset strategy for this style */
+  primaryAsset: AssetStrategy;
+  /** Fallback strategies supported by this style */
+  supportedAssets: AssetStrategy[];
   /** 'none' = never fetch stock, 'explicit' = only stock/composed scenes, 'all' = every scene with stockQuery */
   needsStock: 'none' | 'explicit' | 'all';
   needsAutoSvg: boolean;
+  /** true = expects locally generated AI images under public/projects/<name>/assets/<styleId>/ */
+  needsGeneratedImages?: boolean;
 };
 
 export type StyleConfig = {

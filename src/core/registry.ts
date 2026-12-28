@@ -7,6 +7,10 @@ import { PaperVoxReel } from '../styles/paper-vox';
 import { PAPER_VOX_META } from '../styles/paper-vox/config';
 import { Story2dReel } from '../styles/story-2d';
 import { STORY_2D_META } from '../styles/story-2d/config';
+import { Holo3dReel } from '../styles/holo-3d';
+import { HOLO_3D_META } from '../styles/holo-3d/config';
+import { MotionGraphicsReel } from '../styles/motion-graphics';
+import { MOTION_GRAPHICS_META } from '../styles/motion-graphics/config';
 import type { StylePlugin, StyleRuntimeProps } from '../types/style';
 
 const DarkNeonAdapter: React.FC<StyleRuntimeProps> = (props) =>
@@ -36,6 +40,14 @@ export const STYLE_PLUGINS: StylePlugin[] = [
   {
     meta: STORY_2D_META,
     component: Story2dReel,
+  },
+  {
+    meta: HOLO_3D_META,
+    component: Holo3dReel,
+  },
+  {
+    meta: MOTION_GRAPHICS_META,
+    component: MotionGraphicsReel,
   },
 ];
 

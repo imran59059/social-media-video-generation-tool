@@ -10,8 +10,11 @@ export const DARK_NEON_META: StyleConfig = {
   fps: 30,
   defaultDurationSec: 25,
   assetCapabilities: {
+    primaryAsset: 'icons',
+    supportedAssets: ['icons', 'ui', 'stock'],
     needsStock: 'explicit',
     needsAutoSvg: true,
+    needsGeneratedImages: false,
   },
 };
 

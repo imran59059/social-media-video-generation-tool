@@ -166,19 +166,20 @@ export const HighlighterSpan: React.FC<{
       style={{
         position: 'relative',
         display: 'inline-block',
-        padding: '2px 12px',
+        padding: '10px 18px 8px',
         color: textColor,
+        lineHeight: 1.4,
       }}
     >
       <span
         style={{
           position: 'absolute',
           left: 0,
-          top: '8%',
+          top: '4%',
           bottom: '4%',
           width: `${Math.min(100, sweep * 100)}%`,
           backgroundColor: color,
-          borderRadius: 6,
+          borderRadius: 8,
           zIndex: 0,
           transform: 'rotate(-0.6deg)',
         }}
@@ -248,30 +249,76 @@ export const PaperHeadline: React.FC<{
 };
 
 /**
- * Tactile paper scene transition (crisp snap + slight tilt).
+ * Tactile paper scene transition supporting multiple TransitionKind presets.
  */
 export const PaperTransition: React.FC<{
   children: React.ReactNode;
-}> = ({ children }) => {
+  transition?: 'scale-pop' | 'slide-up' | 'slide-left' | 'blur-in' | 'fade';
+}> = ({ children, transition = 'slide-up' }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
-  const enter = spring({ frame, fps, config: { damping: 17, stiffness: 185 } });
+  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 195 } });
   const exit = interpolate(
     frame,
-    [Math.max(0, durationInFrames - 8), durationInFrames],
+    [Math.max(0, durationInFrames - 7), durationInFrames],
     [0, 1],
     { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' },
   );
 
+  const opacity = Math.min(enter * 1.25, 1 - exit);
+
+  let transform = '';
+  let filter: string | undefined;
+
+  switch (transition) {
+    case 'scale-pop':
+      transform = `scale(${interpolate(enter, [0, 1], [0.88, 1]) - exit * 0.04}) rotate(${interpolate(enter, [0, 1], [-1.2, 0])}deg)`;
+      break;
+    case 'slide-left':
+      transform = `translateX(${interpolate(enter, [0, 1], [90, 0]) - exit * 50}px) rotate(${interpolate(enter, [0, 1], [1.4, 0])}deg)`;
+      break;
+    case 'blur-in':
+      transform = `scale(${interpolate(enter, [0, 1], [1.05, 1])})`;
+      filter = `blur(${interpolate(enter, [0, 1], [10, 0]) + exit * 4}px)`;
+      break;
+    case 'fade':
+      transform = `scale(${1 - exit * 0.02})`;
+      break;
+    case 'slide-up':
+    default:
+      transform = `translateY(${interpolate(enter, [0, 1], [34, 0]) - exit * 22}px)`;
+      break;
+  }
+
+  // Subtle torn archival paper wipe across the frame on scene entrances
+  const wipeX = interpolate(enter, [0, 1], [0, 118]);
+
   return (
     <AbsoluteFill
       style={{
-        opacity: Math.min(enter * 1.2, 1 - exit),
-        transform: `translateY(${interpolate(enter, [0, 1], [28, 0]) - exit * 20}px)`,
+        opacity,
+        transform,
+        filter,
       }}
     >
       {children}
+      {enter < 0.96 ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            bottom: 0,
+            left: `${wipeX}%`,
+            width: '100%',
+            backgroundColor: '#efe6d3',
+            boxShadow: '-14px 0 32px rgba(45, 34, 20, 0.25)',
+            borderLeft: '6px dashed rgba(120, 102, 74, 0.22)',
+            pointerEvents: 'none',
+            zIndex: 60,
+          }}
+        />
+      ) : null}
     </AbsoluteFill>
   );
 };

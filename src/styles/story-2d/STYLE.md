@@ -1,24 +1,12 @@
 # Style: `story-2d` (`Story2D`)
 
-2D Flat-Vector Character Storytelling & Narrative Motion style (`1080 × 1920`, `30 FPS`).
+Minimalist Flat-Vector 2D Puppet Storytelling (`1080 × 1920`, `30 FPS`).
 
-## Visual Identity & Rules
-- **Viewfinder Frame:** Crisp white corner L-brackets (`┌ ┐ └ ┘`) + centered letter-spaced brand masthead at top.
-- **NO Bottom Caption Box:** The bottom 68% of the canvas is 100% reserved for 2D illustrated scenes, animated characters, and props.
-- **Top-Third Narrative Typography:**
-  - Live `subtitles.srt` lines appear in the upper-third (`top: 150px`): smaller white setup line + bold colored highlight line (`#fbbf24`, `#38bdf8`, `#fb7185`, `#34d399`).
-  - Centered **Pill Tag** (`badge` / scene label) sits right below the narrative text.
-- **Atmospheric Backdrops (driven by `mood`):**
-  - `problem`: `sunset` / dramatic warm warning sky with twinkling stars
-  - `solution`: `night` / starry sky
-  - `growth`: `day` / crisp slate horizon
-  - `brand`: `indoor` / warm wooden plank room backdrop
-
-## Automatic `scenes.json` → 2D Character & Scene Translation
-`scenes.json` stays 100% topic-only (never hardcode 2D character names in `scenes.json`). `Story2D` automatically translates any scene:
-- **`hook`:** Protagonist (`Character2D`, holding phone + talking + blinking) standing next to `ShopFront2D`.
-- **`spotlight`:** Character (`worried`/`happy`) + `GiantPhone2D` synced to `beats[]`.
-- **`ui`:** Character (`shocked`/`worried` on `problem`, `happy` on `solution`) + `GiantPhone2D` + `ShopFront2D` (locked on `problem`).
-- **`comparison`:** Protagonist + walking `Customer` (`walk-across` bounce) between the two option cards.
-- **`flow`:** Character pointing/talking at `DeskSetup2D` + `GiantPhone2D` ticking off each step (`DONE ✓`).
-- **`mockup` / `stats` / `cta`:** Happy character waving/pointing next to glowing `ShopFront2D` (`OPEN`) or `GiantPhone2D`.
+## Layout Zones (Non-Overlapping)
+- **Viewfinder Frame:** Crisp white corner L-brackets + centered letter-spaced masthead.
+- **Top-Third Narrative (`y: 158 → 468`):** Smaller crisp white setup line + bold mood-colored highlight line + centered rounded pill tag.
+- **Puppet World Stage (`y: 475 → 1920`, `overflow: hidden`):**
+  - **Floating Cream Info Card (`top: 24`):** Clean topic-accurate summary/rows/bars/checklists driven directly by `scenes.json` (never chops Bengali text).
+  - **Articulated `Puppet2D` Characters (`bottom: 245`):** Standing on the ground strip with exact SVG width/height sizing (no CSS `scale()` layout overlap), blinking eyes, talking lip-sync, breathing, walking, waving, pointing, holding phone/cup.
+  - **Environments (`StoryWorlds2D`):** `night-village` (stars + palms), `sunset-city` (warm skyline + sun), `indoor-room` (wood planks + moon window), `day-street`.
+  - **Camera Push-In & Scene Transitions:** Smooth slow zoom-in + `scale-pop` / `slide-up` / `slide-left` / `blur-in` / `fade`.

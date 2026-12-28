@@ -20,7 +20,62 @@ export type MoodKind = 'problem' | 'solution' | 'growth' | 'brand';
 
 export type TransitionKind = 'scale-pop' | 'slide-up' | 'slide-left' | 'blur-in' | 'fade';
 
-export type SfxKind = 'pop' | 'whoosh' | 'click' | 'notification' | 'success';
+export type SfxKind =
+  | 'pop'
+  | 'whoosh'
+  | 'click'
+  | 'notification'
+  | 'success'
+  | 'paper-flip'
+  | 'paper-tear'
+  | 'tape-stick'
+  | 'stamp'
+  | 'marker-sweep'
+  | 'shutter'
+  | 'slide-whoosh'
+  | 'riser';
+
+export type AssetStrategy =
+  | 'icons'
+  | 'ui'
+  | 'stock'
+  | 'ai-image-2d'
+  | 'ai-image-3d';
+
+export type MotionPreset =
+  | 'ken-burns-in'
+  | 'ken-burns-out'
+  | 'pan-left'
+  | 'pan-right'
+  | 'float'
+  | 'pop'
+  | 'static';
+
+export type BackgroundMood =
+  | 'auto'
+  | 'dark'
+  | 'light'
+  | 'warm'
+  | 'sunset'
+  | 'indoor'
+  | 'night';
+
+export type SceneDirection = {
+  /** Style-agnostic visual description of what the scene should show */
+  visualIntent?: string;
+  /** Keywords for stock fetching, icon matching, or AI image prompting */
+  keywords?: string[];
+  /** Optional background mood direction */
+  bgHint?: BackgroundMood;
+  /** Optional camera / motion preset */
+  motionHint?: MotionPreset;
+  /** Optional typography feel */
+  fontHint?: 'bold' | 'editorial' | 'minimal' | 'story';
+  /** Preferred asset strategies in priority order */
+  preferredAssets?: AssetStrategy[];
+  /** Style-keyed generated/custom asset paths relative to project root (e.g. { "story-2d": "assets/story-2d/scene-1.png" }) */
+  styleAssets?: Record<string, string>;
+};
 
 export type BuiltInIllustrationName =
   | 'web-layout'
@@ -79,6 +134,178 @@ export type AssetLayer = {
   delaySec?: number;
 };
 
+export type FrameTiming = {
+  /** Frame index relative to the start of the active beat/scene */
+  startFrame: number;
+  /** Duration in frames */
+  duration: number;
+  /** Optional extra delay in frames */
+  delay?: number;
+  /** Optional target CompositionObject id */
+  target?: string;
+};
+
+export type ObjectKeyframe = {
+  /** Frame index relative to the start of the active beat/scene */
+  frame: number;
+  x?: number;
+  y?: number;
+  scale?: number;
+  rotate?: number;
+  opacity?: number;
+};
+
+export type CompositionObjectKind =
+  | 'image'
+  | 'photo'
+  | 'clipping'
+  | 'newspaper'
+  | 'document'
+  | 'map'
+  | 'chart'
+  | 'note'
+  | 'svg'
+  | 'shape'
+  | 'stamp'
+  | 'string-network'
+  | 'route'
+  | 'unit-grid'
+  | 'group';
+
+export type EnterPrimitiveKind =
+  | 'paper-unfold'
+  | 'paper-tear'
+  | 'clipping-reveal'
+  | 'slide-card'
+  | 'stamp-drop'
+  | 'peel-in'
+  | 'zoom-snap'
+  | 'fade';
+
+export type ExitPrimitiveKind =
+  | 'fade'
+  | 'tear-away'
+  | 'fold-away'
+  | 'slide-out'
+  | 'drop-out';
+
+export type CameraMoveKind =
+  | 'push-in'
+  | 'pull-out'
+  | 'pan-left'
+  | 'pan-right'
+  | 'parallax-drift'
+  | 'focus-zoom'
+  | 'static';
+
+export type HandDrawnMarkKind =
+  | 'red-circle'
+  | 'red-arrow'
+  | 'underline'
+  | 'highlighter-sweep'
+  | 'cross-out'
+  | 'bracket';
+
+export type ObjectTransformKind =
+  | 'tear-reveal'
+  | 'peel-swap'
+  | 'unfold-into'
+  | 'cross-dissolve'
+  | 'zoom-morph';
+
+export type EnterPrimitive = FrameTiming & {
+  type: EnterPrimitiveKind | (string & {});
+};
+
+export type ExitPrimitive = FrameTiming & {
+  type: ExitPrimitiveKind | (string & {});
+};
+
+export type CameraMove = FrameTiming & {
+  type: CameraMoveKind | (string & {});
+  from?: number;
+  to?: number;
+  /** Optional target center-offset X (px) for coordinate focus-zoom panning */
+  focusX?: number;
+  /** Optional target center-offset Y (px) for coordinate focus-zoom panning */
+  focusY?: number;
+};
+
+export type HandDrawnMark = FrameTiming & {
+  type: HandDrawnMarkKind | (string & {});
+  direction?: 'ltr' | 'rtl' | 'ttb';
+  color?: string;
+  strokeWidth?: number;
+};
+
+export type ObjectTransform = FrameTiming & {
+  type: ObjectTransformKind | (string & {});
+  fromTarget: string;
+  toTarget: string;
+  alignMode?: 'match-center' | 'match-bounds' | 'independent';
+  layering?: 'to-on-top' | 'from-on-top-peel';
+  easing?: 'linear' | 'ease-out' | 'spring';
+};
+
+export type CompositionObject = {
+  id: string;
+  kind: CompositionObjectKind;
+  /** Asset reference e.g. "asset:paper-vox/clipping.jpg" */
+  src?: IllustrationRef;
+  /** Headline or body text for note / clipping / newspaper / document */
+  text?: string;
+  subtext?: string;
+  /** Raw inline SVG markup when kind === 'svg' */
+  svg?: string;
+  /** Data rows when kind === 'chart' */
+  chartData?: { label: string; value: number; color?: string }[];
+  /** Built-in editorial shape when kind === 'shape' */
+  shape?: 'rect' | 'circle' | 'pill' | 'tape' | 'pin';
+  /** Pushpin nodes (relative px offsets from object center) when kind === 'string-network' */
+  pins?: { x: number; y: number; color?: string }[];
+  /** Pin index pairs connected by taut red string when kind === 'string-network' */
+  edges?: [number, number][];
+  /** Route waypoints (relative px offsets from object center) when kind === 'route' */
+  points?: { x: number; y: number }[];
+  /** Total cutout units & active highlighted units when kind === 'unit-grid' */
+  totalUnits?: number;
+  activeUnits?: number;
+  gridCols?: number;
+  /** Nested children when kind === 'group' */
+  children?: CompositionObject[];
+  /** Center offset in px relative to the stage center */
+  x?: number;
+  y?: number;
+  width: number;
+  height?: number;
+  rotate?: number;
+  scale?: number;
+  opacity?: number;
+  zIndex?: number;
+  tape?: boolean;
+  dark?: boolean;
+  bgColor?: string;
+  accentColor?: string;
+  enter?: EnterPrimitive;
+  exit?: ExitPrimitive;
+  keyframes?: ObjectKeyframe[];
+};
+
+export type MotionSequence = {
+  /** Layer 1: Multi-object & nested group composition */
+  composition?: CompositionObject[];
+  /** Layer 2: Default stage entrance (optional when objects define their own enter) */
+  enter?: EnterPrimitive;
+  /** Layer 3: Single or beat-level stacked camera moves */
+  camera?: CameraMove | CameraMove[];
+  /** Layer 4: Target-based hand-drawn marks */
+  marks?: HandDrawnMark[];
+  /** Layer 5: Object-to-object visual transformations */
+  transforms?: ObjectTransform[];
+  /** Layer 6: Default stage exit (optional when objects define their own exit) */
+  exit?: ExitPrimitive;
+};
+
 export type VisualBeat = {
   /** Offset in seconds relative to the start of the scene */
   offsetSec: number;
@@ -93,6 +320,8 @@ export type VisualBeat = {
   label?: string;
   variant?: SpotlightVariant;
   sfx?: SfxKind;
+  /** Optional 6-layer composable motion sequence (SRT-anchored beat timing) */
+  motionSequence?: MotionSequence;
 };
 
 export type HookSceneData = {
@@ -106,6 +335,7 @@ export type HookSceneData = {
   diagram?: DynamicDiagramData;
   layers?: AssetLayer[];
   svg?: string;
+  beats?: VisualBeat[];
 };
 
 export type SpotlightSceneData = {
@@ -284,6 +514,11 @@ export type TimedScene = {
   accentColor?: string;
   transition?: TransitionKind;
   sfx?: SfxKind;
+  /** Optional per-scene background music volume override (e.g. 0.04 for tense problem, 0.09 for CTA) */
+  bgMusicVolume?: number;
+  /** Optional 6-layer composable motion sequence for scene-level orchestration */
+  motionSequence?: MotionSequence;
+  direction?: SceneDirection;
   data?: ScenePayload;
 } & Partial<ScenePayload>;
 

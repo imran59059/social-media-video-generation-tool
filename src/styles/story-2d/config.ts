@@ -4,14 +4,17 @@ export const STORY_2D_META: StyleConfig = {
   id: 'story-2d',
   compositionId: 'Story2D',
   displayName: 'Story 2D',
-  description: '2D Flat-Vector Storytelling: Viewfinder frame, Top-Third captions & dynamic SVG layers',
+  description: 'Minimalist Flat-Vector 2D Puppet Storytelling: Viewfinder frame, Top-Third captions & animated puppets',
   width: 1080,
   height: 1920,
   fps: 30,
   defaultDurationSec: 105,
   assetCapabilities: {
+    primaryAsset: 'icons',
+    supportedAssets: ['icons', 'ui', 'ai-image-2d'],
     needsStock: 'none',
-    needsAutoSvg: true,
+    needsAutoSvg: false,
+    needsGeneratedImages: false,
   },
 };
 

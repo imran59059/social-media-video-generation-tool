@@ -4,4 +4,8 @@ out
 public/stock/*.mp4
 public/stock/*.jpg
 public/vidssave.com*.mp4
+public/*.mp4
+public/projects/**/assets/**/*.png
+public/projects/**/assets/**/*.jpg
+public/projects/**/assets/**/*.jpeg
 public/_archive

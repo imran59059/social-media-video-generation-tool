@@ -49,14 +49,23 @@ export function discoverStyles() {
     const src = fs.readFileSync(configPath, 'utf8');
     const idMatch = /id:\s*['"]([^'"]+)['"]/.exec(src);
     const compMatch = /compositionId:\s*['"]([^'"]+)['"]/.exec(src);
+    const primaryMatch = /primaryAsset:\s*['"]([^'"]+)['"]/.exec(src);
+    const supportedMatch = /supportedAssets:\s*\[([^\]]*)\]/.exec(src);
     const stockMatch = /needsStock:\s*['"](none|explicit|all)['"]/.exec(src);
     const svgMatch = /needsAutoSvg:\s*(true|false)/.exec(src);
+    const genImgMatch = /needsGeneratedImages:\s*(true|false)/.exec(src);
 
     const id = idMatch ? idMatch[1] : entry.name;
     const compositionId = compMatch ? compMatch[1] : entry.name;
+    const supportedAssets = supportedMatch
+      ? [...supportedMatch[1].matchAll(/['"]([^'"]+)['"]/g)].map((m) => m[1])
+      : [];
     const assetCapabilities = {
+      primaryAsset: primaryMatch ? primaryMatch[1] : 'icons',
+      supportedAssets,
       needsStock: stockMatch ? stockMatch[1] : 'all',
       needsAutoSvg: svgMatch ? svgMatch[1] === 'true' : true,
+      needsGeneratedImages: genImgMatch ? genImgMatch[1] === 'true' : false,
     };
 
     map.set(id.toLowerCase(), { id, compositionId, assetCapabilities });
@@ -121,5 +130,36 @@ export function runStyleAssetPrefetch(styleInfo, project) {
       stdio: 'inherit',
       shell: true,
     });
+  }
+  if (styleInfo.assetCapabilities?.needsGeneratedImages) {
+    const projectDir = path.join(process.cwd(), 'public', 'projects', project);
+    const scenesPath = path.join(projectDir, 'scenes.json');
+    if (fs.existsSync(scenesPath)) {
+      try {
+        const config = JSON.parse(fs.readFileSync(scenesPath, 'utf8'));
+        const missing = [];
+        for (let i = 0; i < (config.scenes ?? []).length; i++) {
+          const sc = config.scenes[i];
+          const key = sc.id ?? `scene-${i + 1}`;
+          const explicitRel = sc.direction?.styleAssets?.[styleInfo.id];
+          const convRel = path.join('assets', styleInfo.id, `${key}.png`);
+          const hasExplicit = explicitRel && fs.existsSync(path.join(projectDir, explicitRel));
+          const hasConv = ['png', 'jpg', 'jpeg', 'webp'].some((ext) =>
+            fs.existsSync(path.join(projectDir, 'assets', styleInfo.id, `${key}.${ext}`)),
+          );
+          if (!hasExplicit && !hasConv) missing.push(key);
+        }
+        if (missing.length > 0) {
+          console.log(
+            `[assets] Style "${styleInfo.id}" supports local AI images. Missing (${missing.length}): ${missing.join(', ')}`,
+          );
+          console.log(
+            `[assets] Expected path: public/projects/${project}/assets/${styleInfo.id}/<sceneId>.(png|jpg|webp) (fallback cards will render for missing scenes).`,
+          );
+        }
+      } catch {
+        // Ignore parse issues; Remotion loader will report them.
+      }
+    }
   }
 }

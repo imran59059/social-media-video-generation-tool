@@ -10,8 +10,11 @@ export const LIQUID_GLASS_META: StyleConfig = {
   fps: 30,
   defaultDurationSec: 115,
   assetCapabilities: {
+    primaryAsset: 'ui',
+    supportedAssets: ['ui', 'icons'],
     needsStock: 'none',
     needsAutoSvg: false,
+    needsGeneratedImages: false,
   },
 };
 

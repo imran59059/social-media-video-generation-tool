@@ -1,0 +1,543 @@
+{
+  "agencyName": "Alixia Software Agency",
+  "audioFile": "voiceover.mp3",
+  "srtFile": "subtitles.srt",
+  "bgMusicFile": "bg-music.mp3",
+  "bgMusicVolume": 0.14,
+  "scenes": [
+    {
+      "id": "mg01-sweet-shop-hook",
+      "startSec": 0,
+      "endSec": 5.24,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "whoosh",
+      "shots": [
+        {
+          "id": "s01a",
+          "asset": "mg01-sweet-shop-hook.png",
+          "atSec": 0,
+          "endSec": 2.6,
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.65, "scale": 1.0, "rotateX": 12, "rotateY": -10, "rotateZ": -2 },
+            { "atSec": 1.3, "durationSec": 0.55, "scale": 1.24, "y": -14, "rotateX": 4, "rotateY": 6, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 50, "size": 300, "label": "মিষ্টির দোকান", "color": "#f97316", "delaySec": 0.35 }
+        },
+        {
+          "id": "s01b",
+          "asset": "s01b-sweets-closeup.png",
+          "atSec": 2.6,
+          "endSec": 5.24,
+          "transition": "whip-pan",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.08, "rotateX": 8, "rotateY": 8 },
+            { "atSec": 1.1, "durationSec": 0.5, "scale": 1.38, "y": -18, "rotateX": 2, "rotateY": -4, "flash": true }
+          ],
+          "highlight": { "kind": "loupe-zoom", "xPct": 54, "yPct": 48, "size": 250, "label": "সেরা!", "color": "#f59e0b", "delaySec": 0.45 }
+        }
+      ],
+      "data": { "type": "hook", "headline": "পাড়ার সেরা মিষ্টির দোকান" }
+    },
+    {
+      "id": "mg02-shutter-stuck",
+      "startSec": 5.24,
+      "endSec": 10.12,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "stamp",
+      "shots": [
+        {
+          "id": "s02a",
+          "asset": "mg02-shutter-stuck.png",
+          "atSec": 0,
+          "endSec": 1.66,
+          "transition": "flash-cut",
+          "stampLabel": "STUCK",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.02, "rotateX": 8, "rotateY": -8 },
+            { "atSec": 0.7, "durationSec": 0.4, "scale": 1.44, "y": -32, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 54, "size": 290, "label": "শাটার জ্যাম", "color": "#ef4444", "delaySec": 0.2 }
+        },
+        {
+          "id": "s02b",
+          "asset": "s02b-stopwatch-10s.png",
+          "atSec": 1.66,
+          "endSec": 3.31,
+          "transition": "zoom-morph",
+          "heroStat": "10s",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.0, "rotateX": 10, "rotateY": 10 },
+            { "atSec": 0.75, "durationSec": 0.4, "scale": 1.38, "rotateX": 2, "rotateY": -6, "flash": true }
+          ],
+          "highlight": { "kind": "stat-slam", "xPct": 50, "yPct": 50, "label": "10s WAIT", "color": "#ef4444", "delaySec": 0.35 }
+        },
+        {
+          "id": "s02c",
+          "asset": "s02c-waiting-customer.png",
+          "atSec": 3.31,
+          "endSec": 4.88,
+          "transition": "slide-snap",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 1.02, "rotateX": 6, "rotateY": -8 },
+            { "atSec": 0.7, "durationSec": 0.4, "scale": 1.34, "x": 14, "y": -10 }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 58, "yPct": 44, "label": "দাঁড়াবেন?", "color": "#ef4444", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "spotlight", "title": "১০ সেকেন্ড আটকে" }
+    },
+    {
+      "id": "mg03-walk-away",
+      "startSec": 10.12,
+      "endSec": 14.76,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "slide-whoosh",
+      "shots": [
+        {
+          "id": "s03a",
+          "asset": "mg03-walk-away.png",
+          "atSec": 0,
+          "endSec": 2.48,
+          "transition": "whip-pan",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 1.02, "x": -18, "rotateY": -12 },
+            { "atSec": 1.0, "durationSec": 0.45, "scale": 1.36, "x": 20, "rotateY": 8, "flash": true }
+          ],
+          "highlight": { "kind": "stamp-hit", "xPct": 52, "yPct": 34, "label": "NOPE!", "color": "#ef4444", "delaySec": 0.35 }
+        },
+        {
+          "id": "s03b",
+          "asset": "s03b-next-shop-open.png",
+          "atSec": 2.48,
+          "endSec": 4.64,
+          "mood": "solution",
+          "transition": "blur-swap",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 10, "rotateY": 8 },
+            { "atSec": 1.0, "durationSec": 0.45, "scale": 1.32, "y": -16, "rotateY": -4, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 48, "size": 280, "label": "পাশের দোকান", "color": "#22c55e", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "flow", "title": "সোজা পাশের দোকানে", "steps": [] }
+    },
+    {
+      "id": "mg04-website-same",
+      "startSec": 14.76,
+      "endSec": 18.68,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "click",
+      "shots": [
+        {
+          "id": "s04a",
+          "asset": "mg04-website-same.png",
+          "atSec": 0,
+          "endSec": 2.04,
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.98, "rotateX": 12, "rotateY": -10 },
+            { "atSec": 0.9, "durationSec": 0.45, "scale": 1.42, "y": -20, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "SLOW SITE", "color": "#ef4444", "delaySec": 0.2 }
+        },
+        {
+          "id": "s04b",
+          "asset": "s04b-hourglass-lag.png",
+          "atSec": 2.04,
+          "endSec": 3.92,
+          "transition": "flash-cut",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.0, "rotateX": 8, "rotateY": 10 },
+            { "atSec": 0.85, "durationSec": 0.4, "scale": 1.38, "rotateY": -6, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 50, "size": 250, "label": "LAG...", "color": "#ef4444", "delaySec": 0.2 }
+        }
+      ],
+      "data": { "type": "hook", "headline": "আপনার ওয়েবসাইটও ঠিক তাই" }
+    },
+    {
+      "id": "mg05-google-research",
+      "startSec": 18.68,
+      "endSec": 25.1,
+      "mood": "solution",
+      "transition": "blur-in",
+      "sfx": "pop",
+      "shots": [
+        {
+          "id": "s05a",
+          "asset": "mg05-google-research.png",
+          "atSec": 0,
+          "endSec": 3.32,
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.6, "scale": 0.98, "rotateX": 10, "rotateY": -10 },
+            { "atSec": 1.4, "durationSec": 0.5, "scale": 1.34, "x": -12, "y": -14, "rotateY": 6, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 52, "yPct": 44, "label": "GOOGLE DATA", "color": "#22c55e", "delaySec": 0.4 }
+        },
+        {
+          "id": "s05b",
+          "asset": "s05b-mobile-3s-clock.png",
+          "atSec": 3.32,
+          "endSec": 6.42,
+          "mood": "brand",
+          "transition": "whip-pan",
+          "heroStat": ">3s",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.0, "rotateX": 10, "rotateY": 10 },
+            { "atSec": 1.3, "durationSec": 0.5, "scale": 1.42, "y": -16, "rotateY": -6, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "3s LIMIT", "color": "#f97316", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "ui", "uiType": "dashboard", "title": "Google Research" }
+    },
+    {
+      "id": "mg06-53-percent-drop",
+      "startSec": 25.1,
+      "endSec": 31.02,
+      "mood": "problem",
+      "transition": "scale-pop",
+      "sfx": "stamp",
+      "shots": [
+        {
+          "id": "s06a",
+          "asset": "mg06-53-percent-drop.png",
+          "atSec": 0,
+          "endSec": 2.9,
+          "transition": "flash-cut",
+          "heroStat": "53%",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.96, "rotateX": 10, "rotateY": 8 },
+            { "atSec": 1.1, "durationSec": 0.45, "scale": 1.48, "y": -10, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "loupe-zoom", "xPct": 58, "yPct": 52, "size": 240, "label": "53%", "color": "#ef4444", "delaySec": 0.4 }
+        },
+        {
+          "id": "s06b",
+          "asset": "s06b-leaving-crowd.png",
+          "atSec": 2.9,
+          "endSec": 5.92,
+          "transition": "whip-pan",
+          "stampLabel": "EXIT",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.0, "x": -18, "rotateY": -10 },
+            { "atSec": 1.2, "durationSec": 0.5, "scale": 1.38, "x": 16, "rotateY": 8, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 62, "yPct": 48, "size": 260, "label": "বেরিয়ে যাবে", "color": "#ef4444", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "stats", "title": "53% Exit", "stats": [] }
+    },
+    {
+      "id": "mg07-back-button",
+      "startSec": 31.02,
+      "endSec": 35.8,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "click",
+      "shots": [
+        {
+          "id": "s07a",
+          "asset": "mg07-back-button.png",
+          "atSec": 0,
+          "endSec": 2.38,
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 1.0, "rotateX": 14, "rotateY": -12 },
+            { "atSec": 0.9, "durationSec": 0.38, "scale": 1.54, "y": -14, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 48, "size": 280, "label": "← BACK", "color": "#ef4444", "delaySec": 0.25 }
+        },
+        {
+          "id": "s07b",
+          "asset": "s07b-phone-exit.png",
+          "atSec": 2.38,
+          "endSec": 4.78,
+          "transition": "flash-cut",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.45, "scale": 1.02, "rotateX": 8, "rotateY": 10 },
+            { "atSec": 0.95, "durationSec": 0.45, "scale": 1.4, "y": -16, "shake": true }
+          ],
+          "highlight": { "kind": "stamp-hit", "xPct": 52, "yPct": 38, "label": "GONE!", "color": "#ef4444", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "mockup", "title": "Back Button", "device": "phone", "urlOrHeader": "", "headline": "", "bullets": [] }
+    },
+    {
+      "id": "mg08-ads-wasted",
+      "startSec": 35.8,
+      "endSec": 41.06,
+      "mood": "problem",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "shots": [
+        {
+          "id": "s08a",
+          "asset": "mg08-ads-wasted.png",
+          "atSec": 0,
+          "endSec": 2.6,
+          "transition": "slide-snap",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.98, "rotateX": 8, "rotateY": -10 },
+            { "atSec": 1.1, "durationSec": 0.45, "scale": 1.38, "y": 14, "rotateY": 6, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 56, "yPct": 56, "label": "টাকা নষ্ট", "color": "#f59e0b", "delaySec": 0.3 }
+        },
+        {
+          "id": "s08b",
+          "asset": "s08b-closed-door-coins.png",
+          "atSec": 2.6,
+          "endSec": 5.26,
+          "transition": "blur-swap",
+          "stampLabel": "WASTED",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 1.0, "rotateX": 10, "rotateY": 8 },
+            { "atSec": 1.0, "durationSec": 0.45, "scale": 1.44, "y": -10, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 52, "size": 290, "label": "দরজায় লস", "color": "#ef4444", "delaySec": 0.25 }
+        }
+      ],
+      "data": { "type": "comparison", "title": "Ads Wasted", "left": { "title": "", "points": [] }, "right": { "title": "", "points": [] } }
+    },
+    {
+      "id": "mg09-simple-math-1s",
+      "startSec": 41.06,
+      "endSec": 47.06,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "pop",
+      "shots": [
+        {
+          "id": "s09a",
+          "asset": "mg09-simple-math-1s.png",
+          "atSec": 0,
+          "endSec": 3.24,
+          "transition": "zoom-morph",
+          "heroStat": "1s",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.96, "y": 32, "rotateX": 10, "rotateY": -8 },
+            { "atSec": 1.3, "durationSec": 0.5, "scale": 1.38, "y": -34, "rotateX": -4, "rotateY": 6, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "1s SPEED", "color": "#22c55e", "delaySec": 0.3 }
+        },
+        {
+          "id": "s09b",
+          "asset": "s09b-hundred-rupee-3orders.png",
+          "atSec": 3.24,
+          "endSec": 6.0,
+          "transition": "whip-pan",
+          "heroStat": "3x",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.98, "rotateX": 10, "rotateY": 8 },
+            { "atSec": 1.1, "durationSec": 0.45, "scale": 1.36, "y": -16, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 50, "yPct": 44, "label": "3 ORDERS", "color": "#22c55e", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "stats", "title": "1s Fast", "stats": [] }
+    },
+    {
+      "id": "mg10-5s-drop-patience",
+      "startSec": 47.06,
+      "endSec": 55.4,
+      "mood": "problem",
+      "transition": "blur-in",
+      "sfx": "stamp",
+      "shots": [
+        {
+          "id": "s10a",
+          "asset": "s10b-slow-snail-5s.png",
+          "atSec": 0,
+          "endSec": 2.74,
+          "transition": "whip-pan",
+          "heroStat": "5s",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.0, "x": -18, "rotateY": -10 },
+            { "atSec": 1.1, "durationSec": 0.45, "scale": 1.38, "x": 16, "rotateY": 8, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 52, "size": 270, "label": "স্লো সাইট", "color": "#ef4444", "delaySec": 0.25 }
+        },
+        {
+          "id": "s10b",
+          "asset": "mg10-5s-drop-patience.png",
+          "atSec": 2.74,
+          "endSec": 8.34,
+          "transition": "flash-cut",
+          "heroStat": "1/3",
+          "stampLabel": "0% PATIENCE",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.96, "rotateX": 10, "rotateY": 8 },
+            { "atSec": 1.8, "durationSec": 0.5, "scale": 1.46, "x": -14, "y": -8, "shake": true, "flash": true },
+            { "atSec": 3.8, "durationSec": 0.55, "scale": 1.24, "x": 10, "y": 10, "rotateY": -6 }
+          ],
+          "highlight": { "kind": "loupe-zoom", "xPct": 44, "yPct": 52, "size": 250, "label": "ZERO", "color": "#ef4444", "delaySec": 1.4 }
+        }
+      ],
+      "data": { "type": "comparison", "title": "Zero Patience", "left": { "title": "", "points": [] }, "right": { "title": "", "points": [] } }
+    },
+    {
+      "id": "mg11-123-bounce",
+      "startSec": 55.4,
+      "endSec": 62.22,
+      "mood": "problem",
+      "transition": "slide-left",
+      "sfx": "riser",
+      "shots": [
+        {
+          "id": "s11a",
+          "asset": "s11b-ten-sec-crack.png",
+          "atSec": 0,
+          "endSec": 3.2,
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 1.0, "rotateX": 8, "rotateY": -10 },
+            { "atSec": 1.2, "durationSec": 0.4, "scale": 1.48, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "stamp-hit", "xPct": 50, "yPct": 34, "label": "1s → 10s", "color": "#ef4444", "delaySec": 0.3 }
+        },
+        {
+          "id": "s11b",
+          "asset": "mg11-123-bounce.png",
+          "atSec": 3.2,
+          "endSec": 6.82,
+          "transition": "flash-cut",
+          "heroStat": "+123%",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.5, "scale": 0.96, "x": 20, "y": 18, "rotateY": -10 },
+            { "atSec": 1.2, "durationSec": 0.45, "scale": 1.46, "x": -18, "y": -34, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "stat-slam", "xPct": 56, "yPct": 34, "label": "+123%", "color": "#ef4444", "delaySec": 0.4 }
+        }
+      ],
+      "data": { "type": "spotlight", "title": "+123% Bounce" }
+    },
+    {
+      "id": "mg12-deloitte-win",
+      "startSec": 62.22,
+      "endSec": 76.24,
+      "mood": "growth",
+      "transition": "scale-pop",
+      "sfx": "success",
+      "shots": [
+        {
+          "id": "s12a",
+          "asset": "s12b-blink-eye-01s.png",
+          "atSec": 0,
+          "endSec": 4.98,
+          "transition": "blur-swap",
+          "heroStat": "0.1s",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.65, "scale": 0.98, "rotateX": 10, "rotateY": -8 },
+            { "atSec": 2.0, "durationSec": 0.5, "scale": 1.42, "rotateY": 8, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "0.1s BLINK", "color": "#22c55e", "delaySec": 0.5 }
+        },
+        {
+          "id": "s12b",
+          "asset": "s12c-retail-bag-growth.png",
+          "atSec": 4.98,
+          "endSec": 9.28,
+          "transition": "whip-pan",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.6, "scale": 0.98, "rotateX": 8, "rotateY": 10 },
+            { "atSec": 1.8, "durationSec": 0.5, "scale": 1.34, "y": -18, "rotateY": -6, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 48, "size": 290, "label": "RETAIL SALE", "color": "#22c55e", "delaySec": 0.35 }
+        },
+        {
+          "id": "s12c",
+          "asset": "mg12-deloitte-win.png",
+          "atSec": 9.28,
+          "endSec": 14.02,
+          "transition": "zoom-morph",
+          "heroStat": "+8.4%",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.6, "scale": 0.96, "y": 14, "rotateX": 8, "rotateY": -10 },
+            { "atSec": 1.8, "durationSec": 0.5, "scale": 1.42, "y": -26, "rotateY": 8, "flash": true }
+          ],
+          "highlight": { "kind": "stat-slam", "xPct": 50, "yPct": 42, "label": "+8.4%", "color": "#22c55e", "delaySec": 0.4 }
+        }
+      ],
+      "data": { "type": "stats", "title": "+8.4% Growth", "stats": [] }
+    },
+    {
+      "id": "mg13-jammed-door-check",
+      "startSec": 76.24,
+      "endSec": 86.64,
+      "mood": "solution",
+      "transition": "slide-up",
+      "sfx": "pop",
+      "shots": [
+        {
+          "id": "s13a",
+          "asset": "s13b-decorated-store-jam.png",
+          "atSec": 0,
+          "endSec": 5.16,
+          "mood": "problem",
+          "transition": "slide-snap",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.6, "scale": 0.98, "rotateX": 10, "rotateY": -8 },
+            { "atSec": 2.2, "durationSec": 0.5, "scale": 1.4, "y": -10, "shake": true, "flash": true }
+          ],
+          "highlight": { "kind": "callout-arrow", "xPct": 50, "yPct": 54, "label": "দরজা জ্যাম", "color": "#ef4444", "delaySec": 0.4 }
+        },
+        {
+          "id": "s13b",
+          "asset": "mg13-jammed-door-check.png",
+          "atSec": 5.16,
+          "endSec": 10.4,
+          "mood": "solution",
+          "transition": "whip-pan",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 10, "rotateY": 10 },
+            { "atSec": 2.0, "durationSec": 0.5, "scale": 1.4, "y": -14, "rotateY": -6, "flash": true }
+          ],
+          "highlight": { "kind": "laser-scan", "label": "SPEED SCAN", "color": "#22c55e", "delaySec": 0.35 }
+        }
+      ],
+      "data": { "type": "flow", "title": "Check Speed", "steps": [] }
+    },
+    {
+      "id": "mg14-outro-cta",
+      "startSec": 86.64,
+      "endSec": 93.74,
+      "mood": "brand",
+      "transition": "scale-pop",
+      "sfx": "notification",
+      "shots": [
+        {
+          "id": "s14a",
+          "asset": "mg14-outro-cta.png",
+          "atSec": 0,
+          "endSec": 3.56,
+          "transition": "zoom-morph",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 10, "rotateY": -8 },
+            { "atSec": 1.4, "durationSec": 0.45, "scale": 1.36, "rotateY": 6, "flash": true }
+          ],
+          "highlight": { "kind": "corner-bracket", "xPct": 50, "yPct": 50, "size": 280, "label": "COMMENT / DM", "color": "#f97316", "delaySec": 0.3 }
+        },
+        {
+          "id": "s14b",
+          "asset": "s14b-comment-dm-box.png",
+          "atSec": 3.56,
+          "endSec": 7.1,
+          "mood": "solution",
+          "transition": "blur-swap",
+          "cameraBeats": [
+            { "atSec": 0, "durationSec": 0.55, "scale": 0.98, "rotateX": 8, "rotateY": 8 },
+            { "atSec": 1.5, "durationSec": 0.45, "scale": 1.38, "y": -12, "rotateY": -4, "flash": true }
+          ],
+          "highlight": { "kind": "spotlight-beam", "xPct": 50, "yPct": 48, "size": 290, "label": "FREE CHECK", "color": "#22c55e", "delaySec": 0.3 }
+        }
+      ],
+      "data": { "type": "cta", "agencyName": "Alixia Software Agency", "headline": "", "subtext": "", "buttonText": "DM Link" }
+    }
+  ]
+}

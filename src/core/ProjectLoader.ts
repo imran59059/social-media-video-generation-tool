@@ -42,11 +42,58 @@ export async function loadProjectRuntime(
   const hasBgMusic = bgMusicPath ? await fileExists(bgMusicPath) : false;
 
   const availableSfx = await loadAvailableSfx();
+
+  // Verify any project-local SFX files referenced in scenes[].shots[] or layers[]
+  const availableProjectSfx: Record<string, boolean> = {};
+  const projectSfxNames = new Set<string>();
+  for (const sc of config.scenes) {
+    const shots = (sc as unknown as {
+      shots?: { sfxFile?: string; layers?: { sfxFile?: string }[] }[];
+    }).shots;
+    if (!shots) continue;
+    for (const sh of shots) {
+      if (sh.sfxFile) projectSfxNames.add(sh.sfxFile);
+      if (sh.layers) {
+        for (const l of sh.layers) {
+          if (l.sfxFile) projectSfxNames.add(l.sfxFile);
+        }
+      }
+    }
+  }
+  await Promise.all(
+    Array.from(projectSfxNames).map(async (file) => {
+      availableProjectSfx[file] = await fileExists(prefixPath(project, `assets/sfx/${file}`));
+    }),
+  );
+
   const stockManifest = await loadStockManifest(
     (await fileExists(prefixPath(project, 'stock/manifest.json')))
       ? prefixPath(project, 'stock/manifest.json')
       : 'stock/manifest.json',
   );
+
+  const resolvedStyleAssets: Record<string, string> = {};
+  if (meta.assetCapabilities?.needsGeneratedImages) {
+    for (let i = 0; i < config.scenes.length; i++) {
+      const sc = config.scenes[i];
+      const key = sc.id ?? `scene-${i + 1}`;
+      const explicitRel = sc.direction?.styleAssets?.[meta.id];
+      if (explicitRel) {
+        const fullExplicit = prefixPath(project, explicitRel);
+        if (await fileExists(fullExplicit)) {
+          resolvedStyleAssets[key] = fullExplicit;
+          continue;
+        }
+      }
+      for (const ext of ['png', 'jpg', 'jpeg', 'webp']) {
+        const conventionPath = prefixPath(project, `assets/${meta.id}/${key}.${ext}`);
+        if (await fileExists(conventionPath)) {
+          resolvedStyleAssets[key] = conventionPath;
+          break;
+        }
+      }
+    }
+  }
 
   const audioDurationSec = hasVoiceover ? await loadAudioDurationSec(audioPath) : 0;
 
@@ -76,7 +123,9 @@ export async function loadProjectRuntime(
       bgMusicFile: bgMusicPath,
       agencyName: config.agencyName ?? 'Alixia Software Agency',
       availableSfx,
+      availableProjectSfx,
       stockManifest,
+      resolvedStyleAssets,
     },
   };
 }

@@ -121,6 +121,7 @@ const PaperCaptions: React.FC<{
 };
 
 export const PaperVoxReel: React.FC<StyleRuntimeProps> = ({
+  project,
   config,
   captions,
   hasVoiceover,
@@ -129,17 +130,55 @@ export const PaperVoxReel: React.FC<StyleRuntimeProps> = ({
   bgMusicFile,
   agencyName = 'Alixia Software Agency',
   availableSfx = {},
+  resolvedStyleAssets = {},
 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   const currentSec = frame / fps;
+  const baseBgVol = config.bgMusicVolume ?? 0.06;
+
+  const getDynamicBgVolume = (f: number) => {
+    const sec = f / fps;
+    const sc = config.scenes.find((s) => sec >= s.startSec && sec < s.endSec);
+    let target = baseBgVol;
+    if (typeof sc?.bgMusicVolume === 'number') {
+      target = sc.bgMusicVolume;
+    } else if (sc?.mood === 'problem') {
+      target = baseBgVol * 0.72;
+    } else if (sc?.mood === 'growth') {
+      target = baseBgVol * 1.25;
+    } else if (sc?.mood === 'brand') {
+      target = baseBgVol * 1.35;
+    }
+    const fadeIn = Math.min(1, f / Math.max(1, fps * 0.8));
+    const fadeOut = Math.min(1, (durationInFrames - f) / Math.max(1, fps * 1.5));
+    return Math.max(0, target * fadeIn * fadeOut);
+  };
 
   const activeScene = config.scenes.find(
     (sc) => currentSec >= sc.startSec && currentSec < sc.endSec,
   );
   const activeIdx = activeScene ? config.scenes.indexOf(activeScene) : -1;
-  const isDark = activeIdx > 0 && activeScene?.mood === 'problem';
+  // Always keep the authentic warm archival cream desk paper (dramatic tension comes from B&W photos + red string/stamps)
+  const isDark = false;
   const displayAgency = config.agencyName || agencyName;
+
+  // Hide bottom subtitle strip when the active beat is a big middle-screen pen/pencil typography draw
+  const activePayload = activeScene ? ((activeScene.data ?? activeScene) as ScenePayload) : undefined;
+  let hideBottomCaptions = false;
+  if (activeScene && activePayload && (activePayload.type === 'spotlight' || activePayload.type === 'hook')) {
+    const relSec = currentSec - activeScene.startSec;
+    if (activePayload.beats && activePayload.beats.length > 0) {
+      const activeBeat = activePayload.beats.find(
+        (b) => relSec >= b.offsetSec && relSec < b.offsetSec + b.durationSec,
+      );
+      if (activeBeat && (activeBeat.variant === 'typography' || !activeBeat.illustration)) {
+        hideBottomCaptions = true;
+      }
+    } else if (activePayload.type === 'spotlight' && activePayload.variant === 'typography') {
+      hideBottomCaptions = true;
+    }
+  }
 
   return (
     <AbsoluteFill style={{ fontFamily: FONT_FAMILY }}>
@@ -147,14 +186,14 @@ export const PaperVoxReel: React.FC<StyleRuntimeProps> = ({
 
       {hasVoiceover ? <Audio src={staticFile(audioFile)} volume={1} /> : null}
       {hasBgMusic && bgMusicFile ? (
-        <Audio src={staticFile(bgMusicFile)} volume={config.bgMusicVolume ?? 0.06} loop />
+        <Audio src={staticFile(bgMusicFile)} volume={getDynamicBgVolume} loop />
       ) : null}
 
-      {/* Top editorial masthead */}
+      {/* Top editorial masthead — lowered into Reels/Shorts safe zone */}
       <div
         style={{
           position: 'absolute',
-          top: 66,
+          top: 138,
           left: 60,
           right: 60,
           display: 'flex',
@@ -197,19 +236,28 @@ export const PaperVoxReel: React.FC<StyleRuntimeProps> = ({
         const from = Math.max(0, Math.round(scene.startSec * fps));
         const duration = Math.max(1, Math.round((scene.endSec - scene.startSec) * fps));
         const payload = (scene.data ?? scene) as ScenePayload;
-        const sceneDark = idx > 0 && scene.mood === 'problem';
+        const sceneDark = false;
+        const sceneKey = scene.id ?? `scene-${idx + 1}`;
+        const styleAssetPath = resolvedStyleAssets[sceneKey];
 
         return (
           <Sequence key={scene.id ?? `vox-${idx}`} from={from} durationInFrames={duration}>
-            <PaperTransition>
+            <PaperTransition transition={scene.transition}>
               <SfxCue sfx={scene.sfx} availableSfx={availableSfx} volume={0.22} />
-              <PaperSceneRenderer scene={payload} isDark={sceneDark} />
+              <PaperSceneRenderer
+                scene={payload}
+                isDark={sceneDark}
+                project={project}
+                styleAssetPath={styleAssetPath}
+                availableSfx={availableSfx}
+                motionSequence={scene.motionSequence}
+              />
             </PaperTransition>
           </Sequence>
         );
       })}
 
-      <PaperCaptions captions={captions} isDark={isDark} />
+      {/* Bottom subtitles intentionally hidden in paper-vox; key phrases are pencil-sketched in the center */}
     </AbsoluteFill>
   );
 };

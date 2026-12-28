@@ -1,0 +1,26 @@
+{
+  "description": "Tracks spatial layout archetypes used by recent paper-vox videos so every new topic gets a genuinely distinct composition, motion rhythm, and camera grammar.",
+  "recent": [
+    {
+      "project": "google-maps",
+      "archetype": "multi-archetype-focus-zoom (diagonal-flow + asymmetric-left-right + 2x2-grid + inverted-split + evidence-board)",
+      "openingPattern": "diagonal-clipping-photo-note with dual focus-zoom camera",
+      "dominantCamera": "focus-zoom / pan-right / parallax-drift",
+      "note": "Distinct diagonal opening."
+    },
+    {
+      "project": "fb-page-risks",
+      "archetype": "transformation-chain-and-evidence-board (tear-reveal + zoom-morph + peel-swap + inverted-chart + diagonal-cascade)",
+      "openingPattern": "full-center newspaper tear-reveal into shop photo + push-in camera",
+      "dominantCamera": "focus-zoom / pull-out / push-in",
+      "note": "Next topic MUST choose a fresh opening archetype (e.g. minimalist editorial typography or pure asymmetric side-docked collage)."
+    },
+    {
+      "project": "slow-website",
+      "archetype": "asymmetric-editorial-word-cascade (word-by-word transparent PNG buildup + split-half + evidence-board + callback wrap-up)",
+      "openingPattern": "pure asymmetric side-docked dada cutout + neighborhood lane + sweet shop collage with pan-right camera",
+      "dominantCamera": "pan-right / push-in / pull-out / parallax-drift",
+      "note": "Uses 42 unique old-paper transparent PNG cutouts mapped per spoken word. Next topic should try minimalist editorial typography or pure center-grid reveal."
+    }
+  ]
+}
