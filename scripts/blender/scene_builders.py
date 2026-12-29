@@ -35,7 +35,8 @@ def make_material(
     transmission: float = 0.0,
 ) -> Any:
     mat = bpy.data.materials.new(name=name)
-    mat.use_nodes = True
+    if hasattr(mat, "use_nodes") and not mat.use_nodes:
+        mat.use_nodes = True
     bsdf = mat.node_tree.nodes.get("Principled BSDF")
     if bsdf:
         bsdf.inputs["Base Color"].default_value = base_color
@@ -87,7 +88,8 @@ def build_studio_base(bpy: Any, mathutils: Any, accent_hex: str) -> tuple[Any, t
     # World backdrop
     world = bpy.data.worlds.new("StudioWorld")
     scene.world = world
-    world.use_nodes = True
+    if hasattr(world, "use_nodes") and not world.use_nodes:
+        world.use_nodes = True
     bg = world.node_tree.nodes.get("Background")
     if bg:
         bg.inputs[0].default_value = (0.012, 0.018, 0.036, 1.0)
@@ -221,6 +223,8 @@ def add_map_pin(
     bpy.ops.object.empty_add(location=location)
     parent = bpy.context.active_object
     parent.name = f"{name_prefix}_Root"
+    # Update depsgraph so matrix_world reflects `location` before computing inverse
+    bpy.context.view_layer.update()
     for child in (cone, head, core):
         child.parent = parent
         child.matrix_parent_inverse = parent.matrix_world.inverted()

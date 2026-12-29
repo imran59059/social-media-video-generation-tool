@@ -18,6 +18,9 @@ Options:
   --dry-run            Preview render plan with Python 3 (no Blender required)
   --help               Show this help message
 
+Environment:
+  BLENDER_PATH         Optional explicit path to blender(.exe)
+
 Examples:
   npm run blender:render -- google-maps --dry-run
   npm run blender:render -- google-maps --scene=gm01-archival-hook --still
@@ -25,9 +28,50 @@ Examples:
 `);
 }
 
-function hasCommand(cmd) {
-  const probe = spawnSync(cmd, ['--version'], { stdio: 'ignore' });
-  return probe.status === 0;
+function works(cmd) {
+  try {
+    const probe = spawnSync(cmd, ['--version'], { stdio: 'ignore' });
+    return probe.status === 0;
+  } catch {
+    return false;
+  }
+}
+
+function findBlenderExecutable() {
+  const candidates = [];
+  if (process.env.BLENDER_PATH) {
+    candidates.push(process.env.BLENDER_PATH.trim());
+  }
+  candidates.push('blender');
+
+  if (process.platform === 'win32') {
+    const baseDirs = [
+      path.join(process.env.ProgramFiles || 'C:\\Program Files', 'Blender Foundation'),
+      path.join(process.env['ProgramFiles(x86)'] || 'C:\\Program Files (x86)', 'Blender Foundation'),
+    ];
+    for (const base of baseDirs) {
+      if (!fs.existsSync(base)) continue;
+      const entries = fs
+        .readdirSync(base, { withFileTypes: true })
+        .filter((d) => d.isDirectory() && /^Blender/i.test(d.name))
+        .map((d) => d.name)
+        .sort()
+        .reverse();
+      for (const name of entries) {
+        const exe = path.join(base, name, 'blender.exe');
+        if (fs.existsSync(exe)) candidates.push(exe);
+      }
+    }
+  } else if (process.platform === 'darwin') {
+    candidates.push('/Applications/Blender.app/Contents/MacOS/Blender');
+  } else {
+    candidates.push('/usr/bin/blender', '/usr/local/bin/blender', '/snap/bin/blender');
+  }
+
+  for (const cmd of candidates) {
+    if (cmd && works(cmd)) return cmd;
+  }
+  return null;
 }
 
 function main() {
@@ -79,18 +123,29 @@ function main() {
     process.exit(res.status ?? 1);
   }
 
-  if (!hasCommand('blender')) {
+  const blenderExe = findBlenderExecutable();
+  if (!blenderExe) {
     console.error(`
-[blender:render] Blender is not installed or not on PATH on this machine.
+[blender:render] Blender is not installed or could not be found.
+  Checked PATH and standard install folders (e.g. C:\\Program Files\\Blender Foundation\\Blender *\\blender.exe).
+  - Install Blender: https://www.blender.org/download/
+  - Or set BLENDER_PATH=/path/to/blender(.exe) before running this command
   - To inspect the render plan without Blender: npm run blender:render -- ${project} --dry-run
-  - To install Blender: https://www.blender.org/download/ (or \`sudo apt-get install blender\` on Linux)
 `);
     process.exit(1);
   }
 
   const blenderArgs = ['--background', '--python', scriptPath, '--', ...pyArgs];
-  console.log(`Running: blender ${blenderArgs.join(' ')}`);
-  const res = spawnSync('blender', blenderArgs, { stdio: 'inherit' });
+  console.log(`Running: "${blenderExe}" ${blenderArgs.join(' ')}`);
+  const res = spawnSync(blenderExe, blenderArgs, { stdio: 'inherit' });
+
+  const outDir = path.join(projectDir, 'assets', 'blender-3d');
+  if (res.status === 0 && fs.existsSync(outDir)) {
+    const files = fs.readdirSync(outDir).filter((f) => /\.(mp4|webm|png|jpg|jpeg|webp)$/i.test(f));
+    console.log(`\n[blender:render] Done! ${files.length} asset file(s) ready in public/projects/${project}/assets/blender-3d/`);
+    console.log(`[blender:render] Next: npm run studio Blender3D ${project}\n`);
+  }
+
   process.exit(res.status ?? 1);
 }
 
