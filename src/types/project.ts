@@ -40,7 +40,8 @@ export type AssetStrategy =
   | 'ui'
   | 'stock'
   | 'ai-image-2d'
-  | 'ai-image-3d';
+  | 'ai-image-3d'
+  | 'blender-3d';
 
 export type MotionPreset =
   | 'ken-burns-in'
