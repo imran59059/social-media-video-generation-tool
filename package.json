@@ -9,6 +9,7 @@
     "fetch-stock": "node scripts/fetch-stock.mjs",
     "render": "node scripts/render.mjs",
     "render:raw": "remotion render src/index.ts LiquidGlass out/reel.mp4",
+    "blender:render": "node scripts/blender/render.mjs",
     "delete-project": "node scripts/delete-project.mjs",
     "typecheck": "tsc --noEmit"
   },

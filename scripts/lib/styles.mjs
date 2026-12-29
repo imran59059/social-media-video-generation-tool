@@ -144,17 +144,17 @@ export function runStyleAssetPrefetch(styleInfo, project) {
           const explicitRel = sc.direction?.styleAssets?.[styleInfo.id];
           const convRel = path.join('assets', styleInfo.id, `${key}.png`);
           const hasExplicit = explicitRel && fs.existsSync(path.join(projectDir, explicitRel));
-          const hasConv = ['png', 'jpg', 'jpeg', 'webp'].some((ext) =>
+          const hasConv = ['mp4', 'webm', 'png', 'jpg', 'jpeg', 'webp'].some((ext) =>
             fs.existsSync(path.join(projectDir, 'assets', styleInfo.id, `${key}.${ext}`)),
           );
           if (!hasExplicit && !hasConv) missing.push(key);
         }
         if (missing.length > 0) {
           console.log(
-            `[assets] Style "${styleInfo.id}" supports local AI images. Missing (${missing.length}): ${missing.join(', ')}`,
+            `[assets] Style "${styleInfo.id}" supports local style assets. Missing (${missing.length}): ${missing.join(', ')}`,
           );
           console.log(
-            `[assets] Expected path: public/projects/${project}/assets/${styleInfo.id}/<sceneId>.(png|jpg|webp) (fallback cards will render for missing scenes).`,
+            `[assets] Expected path: public/projects/${project}/assets/${styleInfo.id}/<sceneId>.(mp4|webm|png|jpg|webp) (fallback cards will render for missing scenes).`,
           );
         }
       } catch {

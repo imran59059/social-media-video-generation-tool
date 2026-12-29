@@ -11,6 +11,8 @@ import { Holo3dReel } from '../styles/holo-3d';
 import { HOLO_3D_META } from '../styles/holo-3d/config';
 import { MotionGraphicsReel } from '../styles/motion-graphics';
 import { MOTION_GRAPHICS_META } from '../styles/motion-graphics/config';
+import { Blender3dReel } from '../styles/blender-3d';
+import { BLENDER_3D_META } from '../styles/blender-3d/config';
 import type { StylePlugin, StyleRuntimeProps } from '../types/style';
 
 const DarkNeonAdapter: React.FC<StyleRuntimeProps> = (props) =>
@@ -48,6 +50,10 @@ export const STYLE_PLUGINS: StylePlugin[] = [
   {
     meta: MOTION_GRAPHICS_META,
     component: MotionGraphicsReel,
+  },
+  {
+    meta: BLENDER_3D_META,
+    component: Blender3dReel,
   },
 ];
 

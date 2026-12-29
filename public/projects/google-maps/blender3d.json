@@ -1,0 +1,119 @@
+{
+  "project": "google-maps",
+  "style": "blender-3d",
+  "scenes": {
+    "gm01-archival-hook": {
+      "preset": "map_pin_radar",
+      "variant": "hero",
+      "camera": "push-in",
+      "visualNote": "Glowing Google Maps pin floating over pulsing local search radar rings"
+    },
+    "gm02-string-top3": {
+      "preset": "top3_podium",
+      "variant": "rank",
+      "camera": "orbit-right",
+      "visualNote": "Top-3 local search podium pillars rising with glowing ranking pins"
+    },
+    "gm03-missing-stamp": {
+      "preset": "top3_podium",
+      "variant": "missing",
+      "camera": "push-in",
+      "visualNote": "Top-3 podium with muted #1 missing slot in coral problem lighting"
+    },
+    "gm04-competitor-route": {
+      "preset": "competitor_route",
+      "camera": "top-tilt",
+      "visualNote": "Customer orbs diverting away from dim shop toward lit competitor tower"
+    },
+    "gm05-unit-grid-calls": {
+      "preset": "bar_grid_calls",
+      "camera": "orbit-left",
+      "visualNote": "3x3 call volume grid surging high only over the Top-3 ranking zone"
+    },
+    "gm06-noads-stamp": {
+      "preset": "zero_ads_shield",
+      "camera": "push-in",
+      "visualNote": "Metallic emerald organic shield with rotating orbital ring (NO ADS)"
+    },
+    "gm07-4ways-network": {
+      "preset": "hub_network_4",
+      "camera": "pull-out",
+      "visualNote": "Central Maps hub connected by 4 glowing beams to 4 ranking factor nodes"
+    },
+    "gm08-way1-peel": {
+      "preset": "category_stack",
+      "variant": "clean",
+      "camera": "orbit-right",
+      "visualNote": "Hero Primary Category glass card floating cleanly above muted cards"
+    },
+    "gm09-way1-mistake": {
+      "preset": "category_stack",
+      "variant": "messy",
+      "camera": "top-tilt",
+      "visualNote": "Tilted chaotic wrong-category cards under coral warning lighting"
+    },
+    "gm10-way1-tabs": {
+      "preset": "category_stack",
+      "variant": "clean",
+      "camera": "push-in",
+      "visualNote": "Aligned exact-type category cards snapping neatly into focus"
+    },
+    "gm11-way2-photos": {
+      "preset": "photo_frames",
+      "camera": "orbit-left",
+      "visualNote": "3 floating beveled glass photo frames aligning into studio formation"
+    },
+    "gm12-way2-active": {
+      "preset": "map_pin_radar",
+      "variant": "hero",
+      "camera": "orbit-right",
+      "visualNote": "Active verified profile pin radiating crisp cyan pulse rings"
+    },
+    "gm13-way2-twice": {
+      "preset": "photo_frames",
+      "camera": "push-in",
+      "visualNote": "Fresh glass gallery frames floating forward symbolizing 2x/week uploads"
+    },
+    "gm14-way3-reviews": {
+      "preset": "review_stars",
+      "camera": "orbit-left",
+      "visualNote": "5 metallic gold review stars popping in sequentially above reply bar"
+    },
+    "gm15-way3-reply": {
+      "preset": "review_stars",
+      "camera": "push-in",
+      "visualNote": "Highlighted glowing reply pill rising under the 5 gold stars"
+    },
+    "gm16-way3-signal": {
+      "preset": "map_pin_radar",
+      "variant": "hero",
+      "camera": "pull-out",
+      "visualNote": "Strong local ranking signal pulse expanding outward from the business pin"
+    },
+    "gm17-way4-nap": {
+      "preset": "nap_sync_cubes",
+      "camera": "orbit-right",
+      "visualNote": "3 precision glass blocks (Name, Address, Phone) aligning on one sync rail"
+    },
+    "gm18-way4-match": {
+      "preset": "nap_sync_cubes",
+      "camera": "push-in",
+      "visualNote": "NAP blocks locking perfectly level along a glowing cyan beam"
+    },
+    "gm19-growth-zoom": {
+      "preset": "growth_chart",
+      "camera": "orbit-left",
+      "visualNote": "5 rising cyan 3D call-growth bars with upward glowing arrow"
+    },
+    "gm20-save-asym": {
+      "preset": "save_bookmark",
+      "camera": "push-in",
+      "visualNote": "Sculpted amber metallic bookmark floating smoothly in studio light"
+    },
+    "gm21-cta": {
+      "preset": "cta_portal",
+      "camera": "pull-out",
+      "visualNote": "Rotating double-ring golden studio portal hero CTA beacon"
+    }
+  }
+}

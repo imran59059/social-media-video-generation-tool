@@ -85,7 +85,7 @@ export async function loadProjectRuntime(
           continue;
         }
       }
-      for (const ext of ['png', 'jpg', 'jpeg', 'webp']) {
+      for (const ext of ['mp4', 'webm', 'png', 'jpg', 'jpeg', 'webp']) {
         const conventionPath = prefixPath(project, `assets/${meta.id}/${key}.${ext}`);
         if (await fileExists(conventionPath)) {
           resolvedStyleAssets[key] = conventionPath;
